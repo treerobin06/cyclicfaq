@@ -1,0 +1,6611 @@
+{
+  "summary": {
+    "total_connected_k7": 853,
+    "total_2conn_k7": 468,
+    "total_sep_k7": 385,
+    "hard_5core_total": 544,
+    "hard_5core_2conn": 391,
+    "hard_5core_sep": 153,
+    "hard_5core_first_witness": {
+      "C5": 127,
+      "House": 265,
+      "C6": 5,
+      "Gem": 141,
+      "Domino": 6
+    },
+    "hard_5core_2conn_first_witness": {
+      "C5": 102,
+      "House": 194,
+      "C6": 4,
+      "Gem": 87,
+      "Domino": 4
+    },
+    "hard_hhdg_6core_total": 545,
+    "hhdg_free_total": 308,
+    "hhdg_unconditional_upper_total": 275,
+    "hhdg_unconditional_sep_thm3_3a": 232,
+    "hhdg_unconditional_2conn_thm2": 41,
+    "hhdg_unconditional_2conn_thm4b": 2,
+    "hhdg_conditional_thm4a_total": 14,
+    "hhdg_open_undecided_total": 19,
+    "free_total": 309,
+    "free_2conn": 77,
+    "free_2conn_cograph": 57,
+    "free_2conn_thm2_cluster_join": 41,
+    "free_2conn_cograph_with_p3k1": 16,
+    "free_2conn_thm4b": 2,
+    "free_2conn_thm4a_conditional": 14,
+    "free_2conn_induced_p4": 20,
+    "free_2conn_c7": 1,
+    "free_2conn_new_open": 19,
+    "free_sep": 232,
+    "free_sep_cograph": 33,
+    "free_sep_cograph_and_thm3": 14,
+    "free_sep_cograph_thm3a_larger_block": 19,
+    "free_sep_thm4b_p3p3k1": 1,
+    "free_sep_induced_p4": 199,
+    "free_sep_p4_thm3": 95,
+    "free_sep_p4_larger_block": 104,
+    "free_sep_all_thm3": 109,
+    "cograph_2c_depths": {
+      "2": 1,
+      "3": 12,
+      "4": 28,
+      "5": 14,
+      "6": 2
+    },
+    "cograph_sep_depths": {
+      "3": 1,
+      "4": 9,
+      "5": 15,
+      "6": 7,
+      "7": 1
+    },
+    "sep_larger_blocks_seen": {
+      "K2,3": 9,
+      "Open1(K3,3-e)": 2,
+      "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1))": 2,
+      "6v_2c_cograph(m=10:(K1+K1) v (K2+K2))": 2,
+      "K2,3+e": 14,
+      "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))": 3,
+      "6v_2c_cograph(m=10:(K1+K1+K1) v (K1+K2))": 3,
+      "Open4((P3+K1)vK2bar)": 4,
+      "6v_2c_cograph(m=9:(K1+K1+K1) v (K1+K1+K1))": 1,
+      "W4": 7,
+      "6v_2c_cograph(m=12:(K1+K1) v (K1+K1) v (K1+K1))": 1,
+      "6v_2c_cograph(m=11:(K1+K1) v (K1+K1+K1) v K1)": 2,
+      "Open2(m=9)": 4,
+      "K3,1,1": 7,
+      "6v_2c_cograph(m=9:(K1+K1+K1+K1) v K1 v K1)": 1,
+      "K5-P3": 12,
+      "K5-e": 7,
+      "6v_2c_cograph(m=11:(K1+K1) v (K1+K3))": 3,
+      "6v_2c_cograph(m=12:(K1+K1) v K1 v (K1+K2))": 3,
+      "Open3(m=10)": 2,
+      "6v_2c_cograph(m=11:(K1+K2) v (K1+K2))": 2,
+      "6v_2c_cograph(m=10:K1 v K1 v (K1+K1+K2))": 2,
+      "6v_2c_cograph(m=11:K1 v K1 v (K2+K2))": 1,
+      "Open5((P3+K1)vK2)": 3,
+      "6v_2c_cograph(m=13:(K1+K1) v (K1+K1) v K1 v K1)": 1,
+      "6v_2c_cograph(m=12:(K1+K1+K1) v K1 v K1 v K1)": 1,
+      "6v_2c_cograph(m=12:K1 v K1 v (K1+K3))": 2,
+      "6v_2c_cograph(m=13:K1 v K1 v K1 v (K1+K2))": 2,
+      "6v_2c_cograph(m=14:(K1+K1) v K1 v K1 v K1 v K1)": 1
+    },
+    "sep_larger_block_signatures": {
+      "K2 + K2 + K2,3+e": 11,
+      "K2 + K2 + K5-P3": 10,
+      "K2 + K2 + K2,3": 7,
+      "K2 + K2 + W4": 6,
+      "K2 + K2 + K3,1,1": 6,
+      "K2 + K2 + K5-e": 6,
+      "K2 + Open4((P3+K1)vK2bar)": 4,
+      "K2 + Open2(m=9)": 4,
+      "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2)) + K2": 3,
+      "6v_2c_cograph(m=10:(K1+K1+K1) v (K1+K2)) + K2": 3,
+      "K2,3+e + K3": 3,
+      "6v_2c_cograph(m=11:(K1+K1) v (K1+K3)) + K2": 3,
+      "6v_2c_cograph(m=12:(K1+K1) v K1 v (K1+K2)) + K2": 3,
+      "K2 + Open5((P3+K1)vK2)": 3,
+      "K2 + Open1(K3,3-e)": 2,
+      "K2,3 + K3": 2,
+      "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1)) + K2": 2,
+      "6v_2c_cograph(m=10:(K1+K1) v (K2+K2)) + K2": 2,
+      "6v_2c_cograph(m=11:(K1+K1) v (K1+K1+K1) v K1) + K2": 2,
+      "K3 + K5-P3": 2,
+      "K2 + Open3(m=10)": 2,
+      "6v_2c_cograph(m=11:(K1+K2) v (K1+K2)) + K2": 2,
+      "6v_2c_cograph(m=10:K1 v K1 v (K1+K1+K2)) + K2": 2,
+      "6v_2c_cograph(m=12:K1 v K1 v (K1+K3)) + K2": 2,
+      "6v_2c_cograph(m=13:K1 v K1 v K1 v (K1+K2)) + K2": 2,
+      "6v_2c_cograph(m=9:(K1+K1+K1) v (K1+K1+K1)) + K2": 1,
+      "6v_2c_cograph(m=12:(K1+K1) v (K1+K1) v (K1+K1)) + K2": 1,
+      "K3 + W4": 1,
+      "K3 + K3,1,1": 1,
+      "6v_2c_cograph(m=9:(K1+K1+K1+K1) v K1 v K1) + K2": 1,
+      "K3 + K5-e": 1,
+      "6v_2c_cograph(m=11:K1 v K1 v (K2+K2)) + K2": 1,
+      "6v_2c_cograph(m=13:(K1+K1) v (K1+K1) v K1 v K1) + K2": 1,
+      "6v_2c_cograph(m=12:(K1+K1+K1) v K1 v K1 v K1) + K2": 1,
+      "6v_2c_cograph(m=14:(K1+K1) v K1 v K1 v K1 v K1) + K2": 1
+    },
+    "k7_open_2c_p4_gadget_hits": 1,
+    "k7_open_2c_p4_undecided": 19,
+    "workers": 8,
+    "verify_all_masks": true,
+    "self_test": false,
+    "elapsed_s": 595.48
+  },
+  "controls": {
+    "PosCtrl_C5": {
+      "tri_std": {
+        "skeletons": 240,
+        "unique_signed": 384,
+        "trop_hits": 384,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "3": "Ewu",
+            "2": "Vw_unit",
+            "4": "Vu_unit"
+          },
+          "weights": {
+            "u_wu": 1,
+            "u_x1": -2,
+            "u_uv": 1,
+            "v_vw": 1,
+            "v_uv": -1,
+            "w_x0": 2,
+            "w_wu": -1,
+            "w_vw": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "3": "Ewu",
+            "2": "Vw_unit",
+            "4": "Vu_unit"
+          },
+          "nonzero_coeff_cnt": 48
+        },
+        "cpu_time_s": 14.177
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.0
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.098
+      },
+      "elapsed_s": 14.275
+    },
+    "PosCtrl_House": {
+      "tri_std": {
+        "skeletons": 96,
+        "unique_signed": 384,
+        "trop_hits": 384,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "1": "Euv",
+            "2": "Evw",
+            "4": "Ewu",
+            "0": "Vu_unit",
+            "3": "Vw_unit"
+          },
+          "weights": {
+            "u_wu": 1,
+            "u_x0": -2,
+            "u_uv": 1,
+            "v_vw": 1,
+            "v_uv": -1,
+            "w_x1": 2,
+            "w_wu": -1,
+            "w_vw": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "1": "Euv",
+            "2": "Evw",
+            "4": "Ewu",
+            "0": "Vu_unit",
+            "3": "Vw_unit"
+          },
+          "nonzero_coeff_cnt": 48
+        },
+        "cpu_time_s": 7.601
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.0
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.098
+      },
+      "elapsed_s": 7.699
+    },
+    "PosCtrl_Gem": {
+      "tri_std": {
+        "skeletons": 48,
+        "unique_signed": 384,
+        "trop_hits": 384,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "u",
+            "w",
+            "v"
+          ],
+          "roles": {
+            "1": "Euv",
+            "3": "Evw",
+            "4": "Ewu",
+            "0": "Vu_unit",
+            "2": "Vv_unit"
+          },
+          "weights": {
+            "u_wu": 1,
+            "u_x0": -2,
+            "u_uv": 1,
+            "v_x1": 2,
+            "v_vw": -1,
+            "v_uv": -1,
+            "w_vw": 1,
+            "w_wu": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "u",
+            "w",
+            "v"
+          ],
+          "roles": {
+            "1": "Euv",
+            "3": "Evw",
+            "4": "Ewu",
+            "0": "Vu_unit",
+            "2": "Vv_unit"
+          },
+          "nonzero_coeff_cnt": 48
+        },
+        "cpu_time_s": 4.278
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.0
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.097
+      },
+      "elapsed_s": 4.375
+    },
+    "PosCtrl_C6": {
+      "tri_std": {
+        "skeletons": 1152,
+        "unique_signed": 4608,
+        "trop_hits": 4608,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "3": "Ewu",
+            "2": "Vw_unit",
+            "4": "Vu_unit",
+            "5": "Vu_unit"
+          },
+          "weights": {
+            "u_wu": 1,
+            "u_x1": 0,
+            "u_x2": -2,
+            "u_uv": 1,
+            "v_vw": 1,
+            "v_uv": -1,
+            "w_x0": 2,
+            "w_wu": -1,
+            "w_vw": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "3": "Ewu",
+            "2": "Vw_unit",
+            "4": "Vu_unit",
+            "5": "Vu_unit"
+          },
+          "nonzero_coeff_cnt": 48
+        },
+        "cpu_time_s": 138.646
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.0
+      },
+      "c4_1324": {
+        "skeletons": 768,
+        "unique_signed": 2048,
+        "trop_hits": 2048,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "roles": {
+            "0": "E12",
+            "1": "E23",
+            "2": "E34",
+            "4": "E41",
+            "3": "Vd_unit",
+            "5": "Va_unit"
+          },
+          "weights": {
+            "a_41": 1,
+            "a_x1": -2,
+            "a_12": 1,
+            "b_23": 1,
+            "b_12": -1,
+            "c_34": 1,
+            "c_23": -1,
+            "d_x0": 2,
+            "d_41": -1,
+            "d_34": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "roles": {
+            "0": "E12",
+            "1": "E23",
+            "2": "E34",
+            "4": "E41",
+            "3": "Vd_unit",
+            "5": "Va_unit"
+          },
+          "nonzero_coeff_cnt": 144
+        },
+        "cpu_time_s": 86.839
+      },
+      "elapsed_s": 225.485
+    },
+    "PosCtrl_Domino": {
+      "tri_std": {
+        "skeletons": 384,
+        "unique_signed": 3072,
+        "trop_hits": 3072,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "4": "Ewu",
+            "2": "Vw_unit",
+            "3": "Vw_unit",
+            "5": "Vu_unit"
+          },
+          "weights": {
+            "u_wu": 1,
+            "u_x2": -2,
+            "u_uv": 1,
+            "v_vw": 1,
+            "v_uv": -1,
+            "w_x1": 0,
+            "w_wu": -1,
+            "w_x0": 2,
+            "w_vw": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "u",
+            "v",
+            "w"
+          ],
+          "roles": {
+            "0": "Euv",
+            "1": "Evw",
+            "4": "Ewu",
+            "2": "Vw_unit",
+            "3": "Vw_unit",
+            "5": "Vu_unit"
+          },
+          "nonzero_coeff_cnt": 48
+        },
+        "cpu_time_s": 112.376
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 0.0
+      },
+      "c4_1324": {
+        "skeletons": 256,
+        "unique_signed": 2048,
+        "trop_hits": 2048,
+        "cnt_hits": 1,
+        "trop_example": {
+          "perm": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "roles": {
+            "0": "E12",
+            "1": "E23",
+            "2": "E34",
+            "4": "E41",
+            "3": "Vd_unit",
+            "5": "Va_unit"
+          },
+          "weights": {
+            "a_41": 1,
+            "a_x1": -2,
+            "a_12": 1,
+            "b_23": 1,
+            "b_12": -1,
+            "c_34": 1,
+            "c_23": -1,
+            "d_x0": 2,
+            "d_41": -1,
+            "d_34": -1
+          }
+        },
+        "cnt_example": {
+          "perm": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "roles": {
+            "0": "E12",
+            "1": "E23",
+            "2": "E34",
+            "4": "E41",
+            "3": "Vd_unit",
+            "5": "Va_unit"
+          },
+          "nonzero_coeff_cnt": 144
+        },
+        "cpu_time_s": 49.79
+      },
+      "elapsed_s": 162.166
+    },
+    "NegCtrl_Open1_K33e": {
+      "tri_std": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 1.921
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 4.836
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 2.625
+      },
+      "elapsed_s": 9.382
+    },
+    "NegCtrl_Open2_m9": {
+      "tri_std": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 1.934
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 5.084
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 2.779
+      },
+      "elapsed_s": 9.797
+    },
+    "NegCtrl_Open3_m10": {
+      "tri_std": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 2.296
+      },
+      "tri_dup": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 5.588
+      },
+      "c4_1324": {
+        "skeletons": 0,
+        "unique_signed": 0,
+        "trop_hits": 0,
+        "cnt_hits": 0,
+        "trop_example": null,
+        "cnt_example": null,
+        "cpu_time_s": 2.666
+      },
+      "elapsed_s": 10.55
+    }
+  },
+  "cograph_2c_samples": [
+    {
+      "g6": "Fs`zo",
+      "m": 12,
+      "depth": 3,
+      "cotree": "(K1+K1+K1) v (K1+K1+K1+K1)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fs^ro",
+      "m": 14,
+      "depth": 4,
+      "cotree": "(K1+K1+K1) v (K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FsaBw",
+      "m": 10,
+      "depth": 3,
+      "cotree": "(K1+K1) v (K1+K1+K1+K1+K1)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsqbw",
+      "m": 12,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K1+K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fszbw",
+      "m": 14,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1) v (K1+K1)+K1)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fs^~o",
+      "m": 16,
+      "depth": 3,
+      "cotree": "(K1+K1) v (K1+K1) v (K1+K1+K1)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FsbBw",
+      "m": 11,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K1+K1+K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsbbw",
+      "m": 12,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1) v K1+K1+K1)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsqrw",
+      "m": 13,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1) v K1+K2)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "FsrJw",
+      "m": 13,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K1+K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FujRw",
+      "m": 14,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K2+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fs`~o",
+      "m": 13,
+      "depth": 4,
+      "cotree": "(K1+K1+K1+K1) v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsxzo",
+      "m": 14,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1+K1) v (K1+K1+K1)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsbrw",
+      "m": 13,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1+K1) v K1+K1)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fuh~w",
+      "m": 16,
+      "depth": 4,
+      "cotree": "(K1+K1) v K1 v (K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsrjw",
+      "m": 14,
+      "depth": 6,
+      "cotree": "(K1+K1) v (K1+K1 v (K1+K2))",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsp~w",
+      "m": 15,
+      "depth": 4,
+      "cotree": "(K1+K1) v K1 v (K1+K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fspzo",
+      "m": 13,
+      "depth": 4,
+      "cotree": "(K1+K1+K1) v (K1+K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fuh~o",
+      "m": 15,
+      "depth": 4,
+      "cotree": "(K1+K2) v (K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsqfw",
+      "m": 13,
+      "depth": 4,
+      "cotree": "K1 v K1 v (K1+K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fszjw",
+      "m": 15,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1) v K1 v K1+K1)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fu^~o",
+      "m": 17,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K1+K1) v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsx~w",
+      "m": 16,
+      "depth": 5,
+      "cotree": "(K1+K1) v ((K1+K1) v K1+K1) v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fszfw",
+      "m": 15,
+      "depth": 5,
+      "cotree": "((K1+K1) v (K1+K1)+K1) v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsp~o",
+      "m": 14,
+      "depth": 4,
+      "cotree": "(K1+K1+K2) v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FsbFw",
+      "m": 12,
+      "depth": 4,
+      "cotree": "K1 v K1 v (K1+K1+K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsx~o",
+      "m": 15,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1+K1) v (K1+K2)",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsbfw",
+      "m": 13,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1+K1+K1) v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsqvw",
+      "m": 14,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1+K2) v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fs^vg",
+      "m": 15,
+      "depth": 4,
+      "cotree": "(K1+K1+K1) v (K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fs^vw",
+      "m": 16,
+      "depth": 4,
+      "cotree": "(K1+K1+K1) v K1 v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsbvw",
+      "m": 14,
+      "depth": 5,
+      "cotree": "((K1+K1+K1) v K1+K1) v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fuj~w",
+      "m": 17,
+      "depth": 4,
+      "cotree": "K1 v K1 v K1 v (K2+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fu^vw",
+      "m": 17,
+      "depth": 4,
+      "cotree": "K1 v (K1+K2) v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FsrNw",
+      "m": 14,
+      "depth": 4,
+      "cotree": "K1 v K1 v (K1+K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FujVw",
+      "m": 15,
+      "depth": 4,
+      "cotree": "K1 v K1 v (K2+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fut~o",
+      "m": 16,
+      "depth": 4,
+      "cotree": "(K1+K2) v (K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsrnw",
+      "m": 15,
+      "depth": 6,
+      "cotree": "K1 v K1 v (K1+K1 v (K1+K2))",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fsr~w",
+      "m": 16,
+      "depth": 4,
+      "cotree": "K1 v K1 v K1 v (K1+K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "FuvZw",
+      "m": 16,
+      "depth": 4,
+      "cotree": "(K1+K1) v (K1+K4)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fut~w",
+      "m": 17,
+      "depth": 4,
+      "cotree": "(K1+K1) v K1 v (K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsznw",
+      "m": 16,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1 v K1+K1) v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fu^~w",
+      "m": 18,
+      "depth": 4,
+      "cotree": "(K1+K1) v K1 v K1 v (K1+K2)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fsz~w",
+      "m": 17,
+      "depth": 5,
+      "cotree": "((K1+K1) v K1+K1) v K1 v K1 v K1",
+      "p3_k1_free": false
+    },
+    {
+      "g6": "Fuv^w",
+      "m": 17,
+      "depth": 4,
+      "cotree": "K1 v K1 v (K1+K4)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fuv~w",
+      "m": 18,
+      "depth": 4,
+      "cotree": "K1 v K1 v K1 v (K1+K3)",
+      "p3_k1_free": true
+    },
+    {
+      "g6": "Fu~~w",
+      "m": 19,
+      "depth": 4,
+      "cotree": "K1 v K1 v K1 v K1 v (K1+K2)",
+      "p3_k1_free": true
+    }
+  ],
+  "sep_larger_block_samples": [
+    {
+      "g6": "FsOb_",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3"
+      ],
+      "cuts": [
+        1,
+        2
+      ]
+    },
+    {
+      "g6": "FsOr_",
+      "blocks": [
+        "K2",
+        "Open1(K3,3-e)"
+      ],
+      "cuts": [
+        1
+      ]
+    },
+    {
+      "g6": "Fs`oG",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3"
+      ],
+      "cuts": [
+        0,
+        5
+      ]
+    },
+    {
+      "g6": "Fs`@o",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3"
+      ],
+      "cuts": [
+        0,
+        1
+      ]
+    },
+    {
+      "g6": "Fs`B_",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3"
+      ],
+      "cuts": [
+        0,
+        1
+      ]
+    },
+    {
+      "g6": "FsaB_",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3"
+      ],
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "g6": "Fsb@o",
+      "blocks": [
+        "K2,3",
+        "K3"
+      ],
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "g6": "Fs`Bo",
+      "blocks": [
+        "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1))",
+        "K2"
+      ],
+      "cuts": [
+        1
+      ]
+    },
+    {
+      "g6": "FsaBo",
+      "blocks": [
+        "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1))",
+        "K2"
+      ],
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "g6": "FsqbW",
+      "blocks": [
+        "6v_2c_cograph(m=10:(K1+K1) v (K2+K2))",
+        "K2"
+      ],
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "g6": "FspgG",
+      "blocks": [
+        "K2",
+        "K2",
+        "K2,3+e"
+      ],
+      "cuts": [
+        0,
+        5
+      ]
+    },
+    {
+      "g6": "FsQbg",
+      "blocks": [
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))",
+        "K2"
+      ],
+      "cuts": [
+        1
+      ]
+    },
+    {
+      "g6": "FsRBg",
+      "blocks": [
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))",
+        "K2"
+      ],
+      "cuts": [
+        1
+      ]
+    },
+    {
+      "g6": "FsbBg",
+      "blocks": [
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))",
+        "K2"
+      ],
+      "cuts": [
+        0
+      ]
+    },
+    {
+      "g6": "FsZbO",
+      "blocks": [
+        "6v_2c_cograph(m=10:(K1+K1) v (K2+K2))",
+        "K2"
+      ],
+      "cuts": [
+        0
+      ]
+    }
+  ],
+  "open_2c_p4_graphs": [
+    {
+      "g6": "FqGOW",
+      "m": 7,
+      "degs": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 7,
+        "quotient_m": 7,
+        "quotient_name": "7v_m7",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 0,
+        "twin_kinds": []
+      },
+      "induced_6v_conn": {
+        "6v_other_m5": 7
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 1,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            3
+          ],
+          "W_p": [
+            2,
+            4,
+            5,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 2,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            4
+          ],
+          "W_p": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            5
+          ],
+          "W_p": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            2,
+            6
+          ],
+          "W_p": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 2,
+          "N_p": [
+            3,
+            6
+          ],
+          "W_p": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 6,
+          "deg_p": 2,
+          "N_p": [
+            4,
+            5
+          ],
+          "W_p": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_p_edges": 3
+        }
+      ],
+      "is_c7": true,
+      "is_hhdg_free": false,
+      "dh_peel_ops": [],
+      "canon": 44336,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 6132,
+          "unique_signed": 36192,
+          "trop_hits": 36192,
+          "cnt_hits": 1,
+          "trop_example": {
+            "perm": [
+              "u",
+              "v",
+              "w"
+            ],
+            "roles": {
+              "0": "Euv",
+              "1": "Evw",
+              "4": "Ewu",
+              "2": "Vu_unit",
+              "3": "Vw_unit",
+              "5": "Vw_unit",
+              "6": "Vw_unit"
+            },
+            "weights": {
+              "u_wu": 1,
+              "u_x0": -2,
+              "u_uv": 1,
+              "v_vw": 1,
+              "v_uv": -1,
+              "w_x3": 0,
+              "w_wu": -1,
+              "w_x2": 0,
+              "w_x1": 2,
+              "w_vw": -1
+            }
+          },
+          "cnt_example": {
+            "perm": [
+              "u",
+              "v",
+              "w"
+            ],
+            "roles": {
+              "0": "Euv",
+              "1": "Evw",
+              "4": "Ewu",
+              "2": "Vu_unit",
+              "3": "Vw_unit",
+              "5": "Vw_unit",
+              "6": "Vw_unit"
+            },
+            "nonzero_coeff_cnt": 48
+          },
+          "cpu_time_s": 1482.239
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 0.0
+        },
+        "c4_1324": {
+          "skeletons": 4480,
+          "unique_signed": 30720,
+          "trop_hits": 30720,
+          "cnt_hits": 1,
+          "trop_example": {
+            "perm": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "roles": {
+              "0": "E12",
+              "1": "E23",
+              "3": "E34",
+              "4": "E41",
+              "2": "Va_unit",
+              "5": "Vd_unit",
+              "6": "Vd_unit"
+            },
+            "weights": {
+              "a_41": 1,
+              "a_x0": -2,
+              "a_12": 1,
+              "b_23": 1,
+              "b_12": -1,
+              "c_34": 1,
+              "c_23": -1,
+              "d_x2": 0,
+              "d_41": -1,
+              "d_x1": 2,
+              "d_34": -1
+            }
+          },
+          "cnt_example": {
+            "perm": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "roles": {
+              "0": "E12",
+              "1": "E23",
+              "3": "E34",
+              "4": "E41",
+              "2": "Va_unit",
+              "5": "Vd_unit",
+              "6": "Vd_unit"
+            },
+            "nonzero_coeff_cnt": 144
+          },
+          "cpu_time_s": 693.712
+        },
+        "elapsed_s": 2175.951
+      },
+      "gadget_hit": true
+    },
+    {
+      "g6": "Fs`bo",
+      "m": 10,
+      "degs": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "false_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m6": 2,
+        "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1))": 1,
+        "Open1(K3,3-e)": 2,
+        "6v_other_m7": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5,
+            6
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 5,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            0,
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1009164,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.602
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 55.321
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 36.993
+        },
+        "elapsed_s": 105.916
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fs`ro",
+      "m": 11,
+      "degs": [
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "false_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m7": 2,
+        "6v_2c_cograph(m=8:(K1+K1) v (K1+K1+K1+K1))": 1,
+        "6v_2c_cograph(m=9:(K1+K1+K1) v (K1+K1+K1))": 1,
+        "Open1(K3,3-e)": 3
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5,
+            6
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            3
+          ],
+          "W_p": [
+            0,
+            4,
+            6
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            0,
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          4,
+          0
+        ],
+        [
+          "false_twin",
+          4,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1008112,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.647
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 46.457
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 30.766
+        },
+        "elapsed_s": 90.87
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fsoro",
+      "m": 11,
+      "degs": [
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m7": 2,
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))": 1,
+        "Open1(K3,3-e)": 2,
+        "6v_other_m8": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5,
+            6
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            4,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 4,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            1,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 5,
+          "deg_p": 2,
+          "N_p": [
+            2,
+            3
+          ],
+          "W_p": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            0,
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          6,
+          0
+        ],
+        [
+          "true_twin",
+          4,
+          1
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1041923,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 11.046
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 57.387
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 28.638
+        },
+        "elapsed_s": 97.071
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsPuW",
+      "m": 11,
+      "degs": [
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m7": 4,
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))": 1,
+        "Open2(m=9)": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            4,
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            6
+          ],
+          "W_p": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            0,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "false_twin",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2056588,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 11.098
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 48.643
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 29.264
+        },
+        "elapsed_s": 89.005
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fs`fo",
+      "m": 11,
+      "degs": [
+        5,
+        5,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "false_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m6": 2,
+        "6v_2c_cograph(m=9:(K1+K1+K1+K1) v K1 v K1)": 1,
+        "Open2(m=9)": 2,
+        "6v_other_m8": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 5,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2057740,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.456
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 38.888
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 32.6
+        },
+        "elapsed_s": 84.944
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsZrO",
+      "m": 12,
+      "degs": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "false_twin",
+          "true_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "Open2(m=9)": 2,
+        "6v_other_m8": 4,
+        "6v_2c_cograph(m=10:(K1+K1) v (K2+K2))": 1
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            4,
+            6
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 4,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            6
+          ],
+          "W_p": [
+            0,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_p": [
+            4,
+            6
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 6,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p": [
+            0,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          2,
+          1
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1041996,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 12.369
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 35.214
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 31.409
+        },
+        "elapsed_s": 78.992
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fspjo",
+      "m": 12,
+      "degs": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 2,
+        "6v_2c_cograph(m=9:(K1+K1) v (K1+K1+K2))": 1,
+        "Open1(K3,3-e)": 2,
+        "6v_2c_cograph(m=10:(K1+K1+K1) v (K1+K2))": 1,
+        "Open2(m=9)": 1
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5,
+            6
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 4,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 5,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p": [
+            0,
+            3,
+            6
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            0,
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          4,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2056652,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.06
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 65.724
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 32.768
+        },
+        "elapsed_s": 111.552
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsZbg",
+      "m": 12,
+      "degs": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 5,
+        "quotient_m": 5,
+        "quotient_name": "Bull",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 2,
+        "twin_kinds": [
+          "false_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 4,
+        "Open1(K3,3-e)": 1,
+        "Open4((P3+K1)vK2bar)": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            4,
+            6
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "W_p": [
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            0,
+            4
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "true_twin",
+          4,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1831128,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.491
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 47.694
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 34.91
+        },
+        "elapsed_s": 96.095
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fs`vo",
+      "m": 12,
+      "degs": [
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "false_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m7": 2,
+        "6v_2c_cograph(m=9:(K1+K1+K1+K1) v K1 v K1)": 1,
+        "6v_2c_cograph(m=10:(K1+K1+K1) v (K1+K2))": 1,
+        "Open2(m=9)": 3
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            3
+          ],
+          "W_p": [
+            0,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          4,
+          0
+        ],
+        [
+          "false_twin",
+          4,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2056688,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 13.375
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 54.131
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 30.751
+        },
+        "elapsed_s": 98.257
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fsovo",
+      "m": 12,
+      "degs": [
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m7": 2,
+        "6v_2c_cograph(m=10:K1 v K1 v (K1+K1+K2))": 1,
+        "Open2(m=9)": 2,
+        "6v_other_m9": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            4,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 4,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            1,
+            6
+          ],
+          "W_p": [
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 5,
+          "deg_p": 2,
+          "N_p": [
+            2,
+            3
+          ],
+          "W_p": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "W_p_edges": 6
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "true_twin",
+          4,
+          1
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2090499,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 17.883
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 38.449
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 50.66
+        },
+        "elapsed_s": 106.992
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsRuW",
+      "m": 12,
+      "degs": [
+        5,
+        5,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 2,
+        "6v_other_m7": 2,
+        "6v_2c_cograph(m=10:K1 v K1 v (K1+K1+K2))": 1,
+        "Open3(m=10)": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            6
+          ],
+          "W_p": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 5,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "false_twin",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2090508,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 19.747
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 37.659
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 66.044
+        },
+        "elapsed_s": 123.45
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsXvg",
+      "m": 13,
+      "degs": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "false_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "Open1(K3,3-e)": 1,
+        "Open2(m=9)": 2,
+        "6v_2c_cograph(m=11:(K1+K1) v (K1+K1+K1) v K1)": 1,
+        "Open4((P3+K1)vK2bar)": 1,
+        "6v_other_m9": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            4,
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            0,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "false_twin",
+          5,
+          0
+        ],
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 1832710,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 26.412
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 32.903
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 49.188
+        },
+        "elapsed_s": 108.503
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FqjVW",
+      "m": 13,
+      "degs": [
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "true_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 2,
+        "6v_other_m9": 2,
+        "Open3(m=10)": 2,
+        "6v_2c_cograph(m=11:K1 v K1 v (K2+K2))": 1
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            4,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            5
+          ],
+          "W_p": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 6
+        },
+        {
+          "p": 4,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            2,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "W_p": [
+            2,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "true_twin",
+          5,
+          1
+        ],
+        [
+          "pendant",
+          3,
+          1
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2090572,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 14.67
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 33.113
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 41.109
+        },
+        "elapsed_s": 88.892
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fspno",
+      "m": 13,
+      "degs": [
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 2,
+        "6v_2c_cograph(m=10:K1 v K1 v (K1+K1+K2))": 1,
+        "Open2(m=9)": 2,
+        "6v_2c_cograph(m=11:(K1+K2) v (K1+K2))": 1,
+        "Open3(m=10)": 1
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3,
+            4
+          ],
+          "W_p_edges": 1
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 4,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 5,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p": [
+            0,
+            3,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "W_p": [
+            5
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          4,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2089456,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 15.138
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 30.211
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 44.093
+        },
+        "elapsed_s": 89.442
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsZfg",
+      "m": 13,
+      "degs": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 5,
+        "quotient_m": 5,
+        "quotient_name": "Bull",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 2,
+        "twin_kinds": [
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m8": 2,
+        "Open2(m=9)": 1,
+        "Open5((P3+K1)vK2)": 1,
+        "6v_2c_cograph(m=11:(K1+K1) v (K1+K3))": 1,
+        "6v_other_m9": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 4
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 5,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "W_p": [
+            3,
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          6,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "true_twin",
+          4,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2094598,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 19.568
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 31.018
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 44.366
+        },
+        "elapsed_s": 94.952
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsZvW",
+      "m": 14,
+      "degs": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "false_twin",
+          "true_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "Open2(m=9)": 1,
+        "6v_other_m9": 2,
+        "Open5((P3+K1)vK2)": 1,
+        "6v_2c_cograph(m=12:(K1+K1) v K1 v (K1+K2))": 1,
+        "Open3(m=10)": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 4,
+          "deg_p": 3,
+          "N_p": [
+            1,
+            2,
+            6
+          ],
+          "W_p": [
+            0,
+            3,
+            5
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 5,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "true_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2094296,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 15.595
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 29.173
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 34.603
+        },
+        "elapsed_s": 79.371
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "FsZvg",
+      "m": 14,
+      "degs": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "false_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "Open2(m=9)": 3,
+        "6v_2c_cograph(m=12:(K1+K1+K1) v K1 v K1 v K1)": 1,
+        "6v_2c_cograph(m=11:(K1+K1) v (K1+K3))": 1,
+        "6v_other_m10": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 3,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            5,
+            6
+          ],
+          "W_p": [
+            1,
+            2,
+            4
+          ],
+          "W_p_edges": 2
+        },
+        {
+          "p": 4,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            2
+          ],
+          "W_p": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "W_p_edges": 6
+        },
+        {
+          "p": 5,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "W_p": [
+            4
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          3,
+          0
+        ],
+        [
+          "pendant",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2094854,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 10.668
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 30.422
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 26.228
+        },
+        "elapsed_s": 67.318
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fqrmw",
+      "m": 14,
+      "degs": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 5,
+        "quotient_m": 5,
+        "quotient_name": "Bull",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 2,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m9": 4,
+        "Open3(m=10)": 1,
+        "6v_2c_cograph(m=12:K1 v K1 v (K1+K3))": 2
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 2,
+          "N_p": [
+            0,
+            5
+          ],
+          "W_p": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            6
+          ],
+          "W_p": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 5
+        },
+        {
+          "p": 4,
+          "deg_p": 4,
+          "N_p": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "W_p": [
+            2,
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 5,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "W_p": [
+            2
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          5,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          3,
+          0
+        ],
+        [
+          "false_twin",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2095536,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 14.36
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 31.64
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 38.668
+        },
+        "elapsed_s": 84.668
+      },
+      "gadget_hit": false
+    },
+    {
+      "g6": "Fqzmw",
+      "m": 15,
+      "degs": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "twin_quotient": {
+        "quotient_n": 4,
+        "quotient_m": 3,
+        "quotient_name": "P4",
+        "quotient_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "quotient_is_p4_free": false,
+        "twin_steps": 3,
+        "twin_kinds": [
+          "true_twin",
+          "true_twin",
+          "true_twin"
+        ]
+      },
+      "induced_6v_conn": {
+        "6v_other_m10": 2,
+        "Open3(m=10)": 3,
+        "6v_2c_cograph(m=13:K1 v K1 v K1 v (K1+K2))": 1,
+        "6v_2c_cograph(m=12:K1 v K1 v (K1+K3))": 1
+      },
+      "pivots": [
+        {
+          "p": 0,
+          "deg_p": 5,
+          "N_p": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 1,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "W_p": [
+            2
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 2,
+          "deg_p": 3,
+          "N_p": [
+            0,
+            4,
+            5
+          ],
+          "W_p": [
+            1,
+            3,
+            6
+          ],
+          "W_p_edges": 3
+        },
+        {
+          "p": 3,
+          "deg_p": 2,
+          "N_p": [
+            1,
+            6
+          ],
+          "W_p": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "W_p_edges": 6
+        },
+        {
+          "p": 4,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 5,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ],
+          "W_p": [
+            3
+          ],
+          "W_p_edges": 0
+        },
+        {
+          "p": 6,
+          "deg_p": 5,
+          "N_p": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "W_p": [
+            2
+          ],
+          "W_p_edges": 0
+        }
+      ],
+      "is_c7": false,
+      "is_hhdg_free": true,
+      "dh_peel_ops": [
+        [
+          "true_twin",
+          4,
+          0
+        ],
+        [
+          "true_twin",
+          4,
+          0
+        ],
+        [
+          "pendant",
+          2,
+          0
+        ],
+        [
+          "false_twin",
+          2,
+          0
+        ],
+        [
+          "true_twin",
+          1,
+          0
+        ],
+        [
+          "pendant",
+          0,
+          1
+        ]
+      ],
+      "canon": 2096902,
+      "gadget_search": {
+        "tri_std": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 12.325
+        },
+        "tri_dup": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 28.012
+        },
+        "c4_1324": {
+          "skeletons": 0,
+          "unique_signed": 0,
+          "trop_hits": 0,
+          "cnt_hits": 0,
+          "trop_example": null,
+          "cnt_example": null,
+          "cpu_time_s": 32.783
+        },
+        "elapsed_s": 73.12
+      },
+      "gadget_hit": false
+    }
+  ]
+}

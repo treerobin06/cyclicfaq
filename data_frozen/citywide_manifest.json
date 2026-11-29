@@ -1,0 +1,41 @@
+{
+  "split": "frozen",
+  "workloads": {
+    "TLC-W7_1d_citywide": {
+      "file": "TLC-W7_1d_citywide.gbin",
+      "total_rows": 120940,
+      "num_groups": 1,
+      "active_4way_groups": 1,
+      "Ng_min": 120940,
+      "Ng_p50": 120940.0,
+      "Ng_p90": 120940.0,
+      "Ng_p95": 120940.0,
+      "Ng_p99": 120940.0,
+      "Ng_max": 120940,
+      "pct_rows_ge_200": 100.0,
+      "pct_rows_ge_1000": 100.0,
+      "pct_rows_ge_5000": 100.0,
+      "description": "1-Day Full Citywide (High-Resolution Large N_distinct Scaling Stress Test)",
+      "domain": "NYC_TLC",
+      "n_distinct_se": 118760
+    },
+    "BTS-W6_1mo_delayed15_citywide": {
+      "file": "BTS-W6_1mo_delayed15_citywide.gbin",
+      "total_rows": 167818,
+      "num_groups": 1,
+      "active_4way_groups": 1,
+      "Ng_min": 167818,
+      "Ng_p50": 167818.0,
+      "Ng_p90": 167818.0,
+      "Ng_p95": 167818.0,
+      "Ng_p99": 167818.0,
+      "Ng_max": 167818,
+      "pct_rows_ge_200": 100.0,
+      "pct_rows_ge_1000": 100.0,
+      "pct_rows_ge_5000": 100.0,
+      "description": "1-Month Delayed>=15m Nationwide (High-Resolution Large N_distinct Scaling Stress Test)",
+      "domain": "US_BTS",
+      "n_distinct_se": 165695
+    }
+  }
+}

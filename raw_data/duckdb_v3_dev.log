@@ -1,0 +1,533 @@
+[adversarial_suite] PASS (15 checks)
+[provenance] engine_v3_hpp_sha256=2a0df7189b4c bench_v3_cpp_sha256=455e17f1a0b0 build_ext_sh_sha256=18791f9c593e cyclicfaq_ext_cpp_sha256=c4353e10dd69 cyclicfaq_duckdb_shared_hpp_sha256=593804929473 cyclicfaq_duckdb_e2e_cpp_sha256=933d42025750 cost_params={'n_min': 128, 'c_wedge': 1.2, 'c_opp': 0.64, 'c_pure': 1.875} e2e_bin_sha256=5391c695bf6b extension_sha256=cdde832ab014
+
+=== DuckDB 2.0.1 on TLC-W7_1d_citywide (N=110,340) ===
+  [e2e_tbl_ 1t]   131.03 ms (iqr=0.77, scan=4.22, ingest=3.47, core=121.40, emit=0.006) BIT-EXACT
+  [e2e_tbl_ 8t]    57.68 ms (iqr=0.89, scan=4.71, ingest=3.56, core=48.71, emit=0.005) BIT-EXACT
+  [e2e_tbl_16t]    57.24 ms (iqr=0.83, scan=4.50, ingest=3.58, core=48.39, emit=0.005) BIT-EXACT
+  [ext_pq_ 1t ] full= 155.78 ms | proj_c4= 122.98 ms (core=124.78) BIT-EXACT
+  [ext_pq_ 8t ] full=  81.64 ms | proj_c4=  72.67 ms (core=45.64) BIT-EXACT
+  [ext_pq_16t ] full=  80.82 ms | proj_c4=  70.05 ms (core=45.09) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BTS-W6_1mo_delayed15_citywide (N=140,285) ===
+  [e2e_tbl_ 1t]   140.79 ms (iqr=0.08, scan=4.33, ingest=4.26, core=131.40, emit=0.005) BIT-EXACT
+  [e2e_tbl_ 8t]    62.22 ms (iqr=0.32, scan=5.08, ingest=4.33, core=52.22, emit=0.005) BIT-EXACT
+  [e2e_tbl_16t]    62.25 ms (iqr=0.17, scan=4.58, ingest=4.36, core=52.33, emit=0.005) BIT-EXACT
+  [ext_pq_ 1t ] full= 160.76 ms | proj_c4= 130.87 ms (core=130.65) BIT-EXACT
+  [ext_pq_ 8t ] full=  87.56 ms | proj_c4=  75.86 ms (core=48.33) BIT-EXACT
+  [ext_pq_16t ] full=  85.95 ms | proj_c4=  70.07 ms (core=48.68) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BORG-W1_dyn_cellwide (N=62,124) ===
+  [e2e_tbl_ 1t]    19.29 ms (iqr=1.17, scan=3.98, ingest=1.90, core=12.69, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    13.63 ms (iqr=0.45, scan=4.19, ingest=1.94, core=6.75, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]    14.73 ms (iqr=0.23, scan=4.29, ingest=1.95, core=7.85, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  36.89 ms | proj_c4=  31.84 ms (core=12.40) BIT-EXACT
+  [ext_pq_ 8t ] full=  33.55 ms | proj_c4=  32.82 ms (core=4.60) BIT-EXACT
+  [ext_pq_16t ] full=  33.19 ms | proj_c4=  34.38 ms (core=5.01) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=parent_watchdog_kill)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BORG-W2_dyn_by_hw_tier (N=62,124) ===
+  [e2e_tbl_ 1t]    19.74 ms (iqr=1.12, scan=3.96, ingest=2.10, core=12.94, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    12.65 ms (iqr=0.12, scan=4.26, ingest=2.11, core=5.51, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]    14.41 ms (iqr=0.31, scan=4.38, ingest=2.10, core=7.01, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  35.77 ms | proj_c4=  32.86 ms (core=12.47) BIT-EXACT
+  [ext_pq_ 8t ] full=  32.16 ms | proj_c4=  33.66 ms (core=4.04) BIT-EXACT
+  [ext_pq_16t ] full=  34.88 ms | proj_c4=  32.13 ms (core=4.69) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BORG-W3_dyn_by_job (N=62,124) ===
+  [e2e_tbl_ 1t]     7.46 ms (iqr=0.12, scan=3.90, ingest=2.10, core=0.72, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]     8.42 ms (iqr=0.34, scan=4.32, ingest=2.19, core=1.02, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]     8.78 ms (iqr=0.02, scan=4.20, ingest=2.19, core=1.54, emit=0.003) BIT-EXACT
+  [ext_pq_ 1t ] full=  22.49 ms | proj_c4=  22.16 ms (core=0.72) BIT-EXACT
+  [ext_pq_ 8t ] full=  28.20 ms | proj_c4=  29.01 ms (core=0.21) BIT-EXACT
+  [ext_pq_16t ] full=  29.64 ms | proj_c4=  30.44 ms (core=0.25) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ]  1894.21 ms (iqr=14.51, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [wedge_8t        ]  1407.31 ms (iqr=5.92, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [wedge_16t       ]  1410.36 ms (iqr=8.13, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [wedge_opt_1t    ]  1975.28 ms (iqr=6.25, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [wedge_opt_8t    ]  1415.01 ms (iqr=6.72, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [wedge_opt_16t   ]  1435.90 ms (iqr=6.29, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [consolidated_1t ]  7722.35 ms (iqr=69.26, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [consolidated_8t ]  1215.21 ms (iqr=3.47, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [consolidated_16t]   714.01 ms (iqr=11.24, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [timebin_1t      ]  1840.40 ms (iqr=8.86, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [timebin_8t      ]   685.88 ms (iqr=5.84, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+  [timebin_16t     ]   661.62 ms (iqr=6.95, reps=3) BIT-EXACT (total_c4=787,682,848, max_w=6585)
+
+=== DuckDB 2.0.1 on BORG-W4_all_by_machine (N=184,789) ===
+  [e2e_tbl_ 1t]    20.11 ms (iqr=0.05, scan=4.71, ingest=11.66, core=1.94, emit=0.009) BIT-EXACT
+  [e2e_tbl_ 8t]    23.45 ms (iqr=1.15, scan=5.44, ingest=12.83, core=1.60, emit=0.009) BIT-EXACT
+  [e2e_tbl_16t]    22.77 ms (iqr=0.50, scan=5.18, ingest=12.05, core=1.73, emit=0.010) BIT-EXACT
+  [ext_pq_ 1t ] full=  41.02 ms | proj_c4=  34.94 ms (core=1.96) BIT-EXACT
+  [ext_pq_ 8t ] full=  43.61 ms | proj_c4=  45.64 ms (core=0.65) BIT-EXACT
+  [ext_pq_16t ] full=  46.47 ms | proj_c4=  45.06 ms (core=0.54) BIT-EXACT
+  [direct_1t       ]    14.52 ms (iqr=0.15, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [direct_8t       ]    15.83 ms (iqr=0.43, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [direct_16t      ]    15.82 ms (iqr=0.86, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_1t        ]    23.80 ms (iqr=0.72, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_8t        ]    24.16 ms (iqr=1.12, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_16t       ]    28.85 ms (iqr=0.66, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_opt_1t    ]    22.37 ms (iqr=0.04, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_opt_8t    ]    24.73 ms (iqr=0.91, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [wedge_opt_16t   ]    30.52 ms (iqr=1.08, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [consolidated_1t ]    17.27 ms (iqr=0.27, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [consolidated_8t ]    18.48 ms (iqr=0.68, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [consolidated_16t]    26.06 ms (iqr=0.42, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [timebin_1t      ]    58.31 ms (iqr=0.54, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [timebin_8t      ]    35.53 ms (iqr=0.56, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+  [timebin_16t     ]    41.41 ms (iqr=1.75, reps=3) BIT-EXACT (total_c4=80,110, max_w=8102)
+
+=== DuckDB 2.0.1 on TLC-W4_1d_peak_citywide (N=24,623) ===
+  [e2e_tbl_ 1t]    27.80 ms (iqr=0.03, scan=3.80, ingest=0.62, core=22.79, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    17.13 ms (iqr=1.67, scan=4.13, ingest=0.65, core=11.73, emit=0.005) BIT-EXACT
+  [e2e_tbl_16t]    17.88 ms (iqr=0.35, scan=4.51, ingest=0.67, core=12.02, emit=0.003) BIT-EXACT
+  [ext_pq_ 1t ] full=  45.27 ms | proj_c4=  36.88 ms (core=22.18) BIT-EXACT
+  [ext_pq_ 8t ] full=  33.72 ms | proj_c4=  33.41 ms (core=7.25) BIT-EXACT
+  [ext_pq_16t ] full=  35.41 ms | proj_c4=  30.41 ms (core=7.27) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BTS-W1_1d_by_carrier (N=19,307) ===
+  [e2e_tbl_ 1t]    14.23 ms (iqr=0.03, scan=3.72, ingest=0.42, core=9.52, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]     8.62 ms (iqr=0.09, scan=3.88, ingest=0.43, core=3.75, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]     9.97 ms (iqr=0.18, scan=4.18, ingest=0.46, core=4.75, emit=0.003) BIT-EXACT
+  [ext_pq_ 1t ] full=  29.49 ms | proj_c4=  27.82 ms (core=9.41) BIT-EXACT
+  [ext_pq_ 8t ] full=  28.70 ms | proj_c4=  27.04 ms (core=2.69) BIT-EXACT
+  [ext_pq_16t ] full=  30.69 ms | proj_c4=  28.92 ms (core=2.84) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ]  6711.27 ms (iqr=44.27, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [wedge_8t        ]  6621.47 ms (iqr=17.14, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [wedge_16t       ]  6594.04 ms (iqr=7.16, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [wedge_opt_1t    ]  6980.58 ms (iqr=14.46, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [wedge_opt_8t    ]  6869.44 ms (iqr=20.39, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [wedge_opt_16t   ]  6888.39 ms (iqr=7.10, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ]  6646.62 ms (iqr=61.46, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [timebin_8t      ]  1357.35 ms (iqr=113.44, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+  [timebin_16t     ]  1397.92 ms (iqr=20.20, reps=3) BIT-EXACT (total_c4=7,834,265,344, max_w=3374)
+
+=== DuckDB 2.0.1 on BTS-W2_7d_by_carrier (N=129,163) ===
+  [e2e_tbl_ 1t]    89.47 ms (iqr=0.08, scan=4.31, ingest=3.93, core=80.23, emit=0.005) BIT-EXACT
+  [e2e_tbl_ 8t]    35.82 ms (iqr=3.14, scan=4.83, ingest=3.99, core=26.22, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    37.46 ms (iqr=1.07, scan=4.82, ingest=4.10, core=27.30, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full= 111.05 ms | proj_c4=  93.58 ms (core=81.46) BIT-EXACT
+  [ext_pq_ 8t ] full=  56.34 ms | proj_c4=  51.71 ms (core=23.87) BIT-EXACT
+  [ext_pq_16t ] full=  55.25 ms | proj_c4=  49.31 ms (core=21.64) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ]  8237.90 ms (iqr=56.43, reps=3) BIT-EXACT (total_c4=49,075,234,561, max_w=3571)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+=== DuckDB 2.0.1 on BTS-W5_1mo_delayed15_by_carrier (N=140,285) ===
+  [e2e_tbl_ 1t]    91.51 ms (iqr=1.09, scan=4.40, ingest=4.25, core=81.48, emit=0.005) BIT-EXACT
+  [e2e_tbl_ 8t]    40.05 ms (iqr=1.13, scan=4.92, ingest=4.31, core=30.20, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    41.07 ms (iqr=0.86, scan=4.78, ingest=4.28, core=31.09, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full= 112.00 ms | proj_c4=  94.95 ms (core=81.84) BIT-EXACT
+  [ext_pq_ 8t ] full=  60.31 ms | proj_c4=  58.19 ms (core=27.44) BIT-EXACT
+  [ext_pq_16t ] full=  63.14 ms | proj_c4=  57.69 ms (core=28.05) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] 12276.31 ms (iqr=30.20, reps=3) BIT-EXACT (total_c4=6,304,469,801, max_w=5724)
+  [timebin_8t      ]  1635.30 ms (iqr=162.56, reps=3) BIT-EXACT (total_c4=6,304,469,801, max_w=5724)
+  [timebin_16t     ]  1149.00 ms (iqr=13.98, reps=3) BIT-EXACT (total_c4=6,304,469,801, max_w=5724)
+
+=== DuckDB 2.0.1 on TLC-W2_1d_peak_by_PU (N=24,623) ===
+  [e2e_tbl_ 1t]    11.91 ms (iqr=0.03, scan=3.80, ingest=0.65, core=6.91, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]     7.40 ms (iqr=0.25, scan=3.99, ingest=0.68, core=2.13, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]     9.82 ms (iqr=1.66, scan=4.40, ingest=0.72, core=4.44, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  28.55 ms | proj_c4=  28.58 ms (core=6.94) BIT-EXACT
+  [ext_pq_ 8t ] full=  29.51 ms | proj_c4=  26.50 ms (core=1.52) BIT-EXACT
+  [ext_pq_16t ] full=  30.57 ms | proj_c4=  29.42 ms (core=1.50) BIT-EXACT
+  [direct_1t       ]  6692.17 ms (iqr=81.17, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [direct_8t       ]  6773.58 ms (iqr=138.30, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [direct_16t      ]  6664.17 ms (iqr=110.02, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_1t        ]   723.99 ms (iqr=4.66, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_8t        ]   468.68 ms (iqr=1.82, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_16t       ]   469.08 ms (iqr=4.88, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_opt_1t    ]   747.26 ms (iqr=10.01, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_opt_8t    ]   499.68 ms (iqr=4.27, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [wedge_opt_16t   ]   498.63 ms (iqr=2.41, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [consolidated_1t ]  9534.03 ms (iqr=71.59, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [consolidated_8t ]  1407.04 ms (iqr=6.47, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [consolidated_16t]   774.96 ms (iqr=6.05, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [timebin_1t      ]   497.56 ms (iqr=1.72, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [timebin_8t      ]   110.80 ms (iqr=1.80, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+  [timebin_16t     ]   102.76 ms (iqr=3.81, reps=3) BIT-EXACT (total_c4=151,047,004, max_w=67740)
+
+=== DuckDB 2.0.1 on TLC-W6_7d_by_PU (N=679,826) ===
+  [e2e_tbl_ 1t]   541.08 ms (iqr=0.42, scan=7.40, ingest=19.80, core=513.07, emit=0.006) BIT-EXACT
+  [e2e_tbl_ 8t]   101.62 ms (iqr=0.85, scan=10.40, ingest=20.18, core=69.72, emit=0.006) BIT-EXACT
+  [e2e_tbl_16t]    94.04 ms (iqr=17.94, scan=10.62, ingest=20.30, core=62.98, emit=0.006) BIT-EXACT
+  [ext_pq_ 1t ] full= 583.56 ms | proj_c4= 497.96 ms (core=518.08) BIT-EXACT
+  [ext_pq_ 8t ] full= 140.07 ms | proj_c4= 127.13 ms (core=69.82) BIT-EXACT
+  [ext_pq_16t ] full= 134.49 ms | proj_c4= 116.88 ms (core=51.55) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ]  3709.40 ms (iqr=63.59, reps=3) BIT-EXACT (total_c4=1,570,267,140, max_w=71087)
+  [timebin_16t     ]  2848.59 ms (iqr=536.81, reps=3) BIT-EXACT (total_c4=1,570,267,140, max_w=71087)
+
+=== DuckDB 2.0.1 on TLC-W1_1d_by_PU (N=110,340) ===
+  [e2e_tbl_ 1t]    84.50 ms (iqr=0.11, scan=4.18, ingest=4.65, core=74.68, emit=0.004) BIT-EXACT
+  [e2e_tbl_ 8t]    23.04 ms (iqr=0.81, scan=4.65, ingest=4.30, core=12.23, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]    23.42 ms (iqr=5.35, scan=4.68, ingest=4.97, core=13.12, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full= 108.56 ms | proj_c4=  93.42 ms (core=75.49) BIT-EXACT
+  [ext_pq_ 8t ] full=  48.10 ms | proj_c4=  45.65 ms (core=11.86) BIT-EXACT
+  [ext_pq_16t ] full=  46.01 ms | proj_c4=  43.92 ms (core=8.81) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ]  5944.64 ms (iqr=27.56, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [wedge_8t        ]  3014.35 ms (iqr=11.71, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [wedge_16t       ]  3001.08 ms (iqr=0.89, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [wedge_opt_1t    ]  5931.94 ms (iqr=18.08, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [wedge_opt_8t    ]  3118.04 ms (iqr=24.97, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [wedge_opt_16t   ]  3104.23 ms (iqr=16.23, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ]  7768.88 ms (iqr=13.29, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [consolidated_16t]  4403.78 ms (iqr=65.41, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [timebin_1t      ]  2980.70 ms (iqr=16.79, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [timebin_8t      ]   500.89 ms (iqr=18.45, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+  [timebin_16t     ]   371.50 ms (iqr=4.94, reps=3) BIT-EXACT (total_c4=383,728,326, max_w=67740)
+
+=== DuckDB 2.0.1 on BTS-W3_7d_by_origin (N=129,163) ===
+  [e2e_tbl_ 1t]    42.05 ms (iqr=0.05, scan=4.25, ingest=4.60, core=32.55, emit=0.004) BIT-EXACT
+  [e2e_tbl_ 8t]    16.29 ms (iqr=0.30, scan=4.78, ingest=4.71, core=6.06, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    19.61 ms (iqr=1.70, scan=4.78, ingest=5.83, core=8.17, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  61.04 ms | proj_c4=  57.11 ms (core=32.95) BIT-EXACT
+  [ext_pq_ 8t ] full=  39.31 ms | proj_c4=  38.09 ms (core=4.46) BIT-EXACT
+  [ext_pq_16t ] full=  38.81 ms | proj_c4=  38.53 ms (core=4.42) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ]  4961.32 ms (iqr=50.84, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [wedge_8t        ]  2547.23 ms (iqr=45.02, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [wedge_16t       ]  2506.72 ms (iqr=7.02, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [wedge_opt_1t    ]  5048.16 ms (iqr=181.09, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [wedge_opt_8t    ]  2500.70 ms (iqr=3.44, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [wedge_opt_16t   ]  2509.25 ms (iqr=57.75, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ]  7764.27 ms (iqr=178.66, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [consolidated_16t]  4397.89 ms (iqr=97.98, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [timebin_1t      ]  1774.06 ms (iqr=2.03, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [timebin_8t      ]   272.89 ms (iqr=1.81, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+  [timebin_16t     ]   198.72 ms (iqr=2.53, reps=3) BIT-EXACT (total_c4=326,216,726, max_w=2048)
+
+=== DuckDB 2.0.1 on TLC-W5_1mo_airport_by_day (N=234,984) ===
+  [e2e_tbl_ 1t]   189.75 ms (iqr=0.27, scan=4.92, ingest=7.17, core=177.01, emit=0.006) BIT-EXACT
+  [e2e_tbl_ 8t]    44.59 ms (iqr=1.12, scan=6.25, ingest=7.45, core=30.34, emit=0.005) BIT-EXACT
+  [e2e_tbl_16t]    55.70 ms (iqr=0.88, scan=5.66, ingest=7.66, core=41.17, emit=0.005) BIT-EXACT
+  [ext_pq_ 1t ] full= 219.67 ms | proj_c4= 185.52 ms (core=179.12) BIT-EXACT
+  [ext_pq_ 8t ] full=  71.01 ms | proj_c4=  66.63 ms (core=28.82) BIT-EXACT
+  [ext_pq_16t ] full= 103.67 ms | proj_c4= 101.12 ms (core=59.17) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] 14410.45 ms (iqr=35.12, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [wedge_8t        ] 11377.20 ms (iqr=91.60, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] 14431.67 ms (iqr=18.66, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [wedge_opt_8t    ] 11399.03 ms (iqr=159.41, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] 11671.67 ms (iqr=136.71, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [timebin_1t      ]  8708.43 ms (iqr=36.68, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [timebin_8t      ]  1211.29 ms (iqr=29.64, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+  [timebin_16t     ]   751.69 ms (iqr=27.74, reps=3) BIT-EXACT (total_c4=1,027,203,098, max_w=109540)
+
+=== DuckDB 2.0.1 on BTS-W4_7d_by_carrier_origin (N=129,163) ===
+  [e2e_tbl_ 1t]    20.02 ms (iqr=0.07, scan=4.32, ingest=5.38, core=9.53, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    13.64 ms (iqr=0.36, scan=4.81, ingest=5.38, core=2.72, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    15.20 ms (iqr=0.04, scan=5.03, ingest=5.50, core=3.78, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  39.95 ms | proj_c4=  36.62 ms (core=9.65) BIT-EXACT
+  [ext_pq_ 8t ] full=  36.29 ms | proj_c4=  35.06 ms (core=1.40) BIT-EXACT
+  [ext_pq_16t ] full=  37.03 ms | proj_c4=  35.50 ms (core=1.13) BIT-EXACT
+  [direct_1t       ]  1484.13 ms (iqr=50.64, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [direct_8t       ]  1428.11 ms (iqr=35.22, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [direct_16t      ]  1445.66 ms (iqr=4.03, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_1t        ]   427.31 ms (iqr=7.76, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_8t        ]   236.60 ms (iqr=5.45, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_16t       ]   236.72 ms (iqr=0.81, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_opt_1t    ]   421.67 ms (iqr=3.75, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_opt_8t    ]   237.08 ms (iqr=2.99, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [wedge_opt_16t   ]   249.18 ms (iqr=1.61, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [consolidated_1t ]  1717.70 ms (iqr=9.92, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [consolidated_8t ]   293.97 ms (iqr=5.28, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [consolidated_16t]   204.24 ms (iqr=6.60, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [timebin_1t      ]   214.60 ms (iqr=2.83, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [timebin_8t      ]    68.42 ms (iqr=9.33, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+  [timebin_16t     ]    67.24 ms (iqr=4.91, reps=3) BIT-EXACT (total_c4=12,681,660, max_w=1638)
+
+=== DuckDB 2.0.1 on TLC-W3_1d_by_PU_DO (N=110,340) ===
+  [e2e_tbl_ 1t]    13.82 ms (iqr=0.41, scan=4.35, ingest=6.50, core=1.85, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    13.92 ms (iqr=0.59, scan=4.62, ingest=6.63, core=1.35, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    15.41 ms (iqr=1.33, scan=4.61, ingest=7.40, core=2.13, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  34.19 ms | proj_c4=  31.07 ms (core=1.87) BIT-EXACT
+  [ext_pq_ 8t ] full=  39.56 ms | proj_c4=  36.91 ms (core=0.48) BIT-EXACT
+  [ext_pq_16t ] full=  42.12 ms | proj_c4=  37.41 ms (core=0.33) BIT-EXACT
+  [direct_1t       ]    16.17 ms (iqr=2.17, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [direct_8t       ]    15.74 ms (iqr=1.09, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [direct_16t      ]    16.50 ms (iqr=1.86, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_1t        ]    36.36 ms (iqr=0.91, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_8t        ]    23.44 ms (iqr=1.12, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_16t       ]    30.50 ms (iqr=2.31, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_opt_1t    ]    31.05 ms (iqr=1.37, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_opt_8t    ]    22.47 ms (iqr=1.43, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [wedge_opt_16t   ]    27.91 ms (iqr=3.12, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [consolidated_1t ]    22.70 ms (iqr=2.03, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [consolidated_8t ]    20.44 ms (iqr=3.18, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [consolidated_16t]    32.42 ms (iqr=4.20, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [timebin_1t      ]    49.23 ms (iqr=0.99, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [timebin_8t      ]    31.15 ms (iqr=0.68, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+  [timebin_16t     ]    41.42 ms (iqr=2.54, reps=3) BIT-EXACT (total_c4=10,926, max_w=19089)
+
+=== DuckDB 2.0.1 on ENCODE-W1_k562_by_chrom (N=210,533) ===
+  [e2e_tbl_ 1t]    20.17 ms (iqr=0.37, scan=4.81, ingest=6.44, core=7.71, emit=0.003) BIT-EXACT
+  [e2e_tbl_ 8t]    19.15 ms (iqr=0.79, scan=6.07, ingest=7.37, core=3.83, emit=0.003) BIT-EXACT
+  [e2e_tbl_16t]    18.09 ms (iqr=0.26, scan=5.74, ingest=7.00, core=4.25, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  47.00 ms | proj_c4=  41.86 ms (core=7.71) BIT-EXACT
+  [ext_pq_ 8t ] full=  45.40 ms | proj_c4=  46.59 ms (core=2.12) BIT-EXACT
+  [ext_pq_16t ] full=  45.53 ms | proj_c4=  46.74 ms (core=1.91) BIT-EXACT
+  [direct_1t       ]  1668.86 ms (iqr=1.54, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [direct_8t       ]  1671.94 ms (iqr=16.45, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [direct_16t      ]  1705.92 ms (iqr=25.29, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ]  1600.61 ms (iqr=12.73, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [consolidated_8t ]   276.57 ms (iqr=5.63, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [consolidated_16t]   151.82 ms (iqr=0.28, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_1t      ]    61.30 ms (iqr=2.92, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_8t      ]    42.16 ms (iqr=6.86, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_16t     ]    48.51 ms (iqr=6.38, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+
+=== DuckDB 2.0.1 on ENCODE-W2_k562_genome (N=210,533) ===
+  [e2e_tbl_ 1t]    24.12 ms (iqr=0.85, scan=4.86, ingest=6.92, core=11.03, emit=0.004) BIT-EXACT
+  [e2e_tbl_ 8t]    23.12 ms (iqr=0.54, scan=6.30, ingest=7.12, core=9.38, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    23.32 ms (iqr=2.44, scan=5.63, ingest=6.54, core=10.58, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  45.93 ms | proj_c4=  41.96 ms (core=9.44) BIT-EXACT
+  [ext_pq_ 8t ] full=  50.87 ms | proj_c4=  48.81 ms (core=7.01) BIT-EXACT
+  [ext_pq_16t ] full=  47.48 ms | proj_c4=  51.32 ms (core=6.43) BIT-EXACT
+  [direct_1t       ]    48.15 ms (iqr=2.74, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [direct_8t       ]    36.18 ms (iqr=0.84, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [direct_16t      ]    39.62 ms (iqr=1.40, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_1t        ]    68.62 ms (iqr=2.62, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_8t        ]    44.89 ms (iqr=2.06, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_16t       ]    51.20 ms (iqr=2.38, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_opt_1t    ]    62.89 ms (iqr=1.76, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_opt_8t    ]    39.26 ms (iqr=3.07, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [wedge_opt_16t   ]    49.41 ms (iqr=2.60, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [consolidated_1t ]    56.91 ms (iqr=1.00, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [consolidated_8t ]    36.18 ms (iqr=1.72, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [consolidated_16t]    44.64 ms (iqr=8.26, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_1t      ]    86.07 ms (iqr=2.77, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_8t      ]    38.12 ms (iqr=1.68, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+  [timebin_16t     ]    45.68 ms (iqr=2.26, reps=3) BIT-EXACT (total_c4=6,447, max_w=95132)
+
+=== DuckDB 2.0.1 on ENCODE-W3_k562_cis50kb (N=210,533) ===
+  [e2e_tbl_ 1t]    62.35 ms (iqr=0.41, scan=4.87, ingest=6.81, core=49.42, emit=0.004) BIT-EXACT
+  [e2e_tbl_ 8t]    29.08 ms (iqr=0.79, scan=6.16, ingest=7.38, core=14.29, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    30.83 ms (iqr=0.96, scan=5.90, ingest=8.01, core=15.79, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full=  88.05 ms | proj_c4=  83.45 ms (core=50.09) BIT-EXACT
+  [ext_pq_ 8t ] full=  54.39 ms | proj_c4=  55.15 ms (core=11.45) BIT-EXACT
+  [ext_pq_16t ] full=  53.28 ms | proj_c4=  57.37 ms (core=12.03) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] 12420.75 ms (iqr=265.58, reps=3) BIT-EXACT (total_c4=320,013,932, max_w=110155)
+  [timebin_1t      ]  1130.14 ms (iqr=6.06, reps=3) BIT-EXACT (total_c4=320,013,932, max_w=110155)
+  [timebin_8t      ]   251.39 ms (iqr=5.07, reps=3) BIT-EXACT (total_c4=320,013,932, max_w=110155)
+  [timebin_16t     ]   159.35 ms (iqr=0.25, reps=3) BIT-EXACT (total_c4=320,013,932, max_w=110155)
+
+=== DuckDB 2.0.1 on ENCODE-W4_k562_tad500kb (N=143,842) ===
+  [e2e_tbl_ 1t]    74.10 ms (iqr=0.23, scan=4.48, ingest=5.00, core=63.31, emit=0.005) BIT-EXACT
+  [e2e_tbl_ 8t]    23.24 ms (iqr=0.94, scan=4.82, ingest=5.01, core=12.71, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    24.71 ms (iqr=3.03, scan=5.35, ingest=5.92, core=12.45, emit=0.003) BIT-EXACT
+  [ext_pq_ 1t ] full=  95.12 ms | proj_c4=  83.58 ms (core=63.76) BIT-EXACT
+  [ext_pq_ 8t ] full=  49.44 ms | proj_c4=  44.20 ms (core=10.94) BIT-EXACT
+  [ext_pq_16t ] full=  48.27 ms | proj_c4=  43.09 ms (core=7.61) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ]  6804.44 ms (iqr=180.84, reps=3) BIT-EXACT (total_c4=48,770,918,653, max_w=112112)
+  [timebin_16t     ]  7512.03 ms (iqr=606.35, reps=3) BIT-EXACT (total_c4=48,770,918,653, max_w=112112)
+
+=== DuckDB 2.0.1 on ENCODE-W5_k562_cohesin_tad250kb (N=224,802) ===
+  [e2e_tbl_ 1t]   117.94 ms (iqr=0.86, scan=5.30, ingest=7.12, core=103.39, emit=0.006) BIT-EXACT
+  [e2e_tbl_ 8t]    32.11 ms (iqr=4.62, scan=5.29, ingest=7.33, core=18.31, emit=0.004) BIT-EXACT
+  [e2e_tbl_16t]    34.59 ms (iqr=3.33, scan=5.48, ingest=7.87, core=21.32, emit=0.004) BIT-EXACT
+  [ext_pq_ 1t ] full= 145.26 ms | proj_c4= 124.44 ms (core=104.10) BIT-EXACT
+  [ext_pq_ 8t ] full=  58.36 ms | proj_c4=  57.44 ms (core=16.11) BIT-EXACT
+  [ext_pq_16t ] full=  60.09 ms | proj_c4=  57.03 ms (core=15.00) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ]  7550.99 ms (iqr=36.61, reps=3) BIT-EXACT (total_c4=20,155,571,275, max_w=351465)
+  [timebin_8t      ]   961.86 ms (iqr=8.50, reps=3) BIT-EXACT (total_c4=20,155,571,275, max_w=351465)
+  [timebin_16t     ]   538.59 ms (iqr=20.60, reps=3) BIT-EXACT (total_c4=20,155,571,275, max_w=351465)
+
+=== DuckDB 2.0.1 on TLC-W8_3wk_by_PU (N=1,965,995) ===
+  [e2e_tbl_ 1t]  1593.95 ms (iqr=0.00, scan=14.53, ingest=57.62, core=1520.51, emit=0.006) BIT-EXACT
+  [e2e_tbl_ 8t]   274.68 ms (iqr=1.75, scan=17.72, ingest=58.87, core=195.81, emit=0.006) BIT-EXACT
+  [e2e_tbl_16t]   257.88 ms (iqr=69.15, scan=23.70, ingest=58.05, core=174.09, emit=0.007) BIT-EXACT
+  [ext_pq_ 1t ] full=1673.09 ms | proj_c4=1423.15 ms (core=1534.80) BIT-EXACT
+  [ext_pq_ 8t ] full= 353.89 ms | proj_c4= 319.32 ms (core=195.95) BIT-EXACT
+  [ext_pq_16t ] full= 282.78 ms | proj_c4= 263.95 ms (core=132.50) BIT-EXACT
+  [direct_1t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_8t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [direct_16t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_1t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_8t        ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_16t       ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_1t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_8t    ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [wedge_opt_16t   ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_1t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_8t ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [consolidated_16t] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_1t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_8t      ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+  [timebin_16t     ] TIMEOUT (>15000 ms pure SQL, source=in_db_interrupt)
+
+Wrote v3 DuckDB results to raw_data/duckdb_v3_dev.json

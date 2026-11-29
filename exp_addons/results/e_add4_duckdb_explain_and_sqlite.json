@@ -1,0 +1,7272 @@
+{
+  "hardware_platform": "Dual AMD EPYC 9654 96-Core Processor (16 pinned CPU cores)",
+  "system": "Linux",
+  "machine": "x86_64",
+  "engine_v3_hpp_sha256": "c85a3449b843bb71b3fa64f3ba0ddf088c20a569681388eba3f33521705ede6c",
+  "bench_v3_cpp_sha256": "a88b5903a1e3323f54109e091ba156df755637b16f2f0ee0c5421a53d1f62308",
+  "pinned_cores": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+  "sched_affinity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "cpu_hygiene_snapshot": {
+    "selected_cores": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "core_idle_pct": {
+      "1": 100.0,
+      "2": 100.0,
+      "3": 100.0,
+      "4": 100.0,
+      "5": 100.0,
+      "6": 100.0,
+      "7": 98.04,
+      "8": 100.0,
+      "9": 100.0,
+      "10": 100.0,
+      "11": 100.0,
+      "12": 100.0,
+      "13": 100.0,
+      "14": 100.0,
+      "15": 100.0,
+      "16": 100.0
+    },
+    "min_selected_idle_pct": 98.04,
+    "all_selected_ge_95_idle": true,
+    "clean_for_timed_benchmarks": true,
+    "ts_epoch_s": 1795920877.6949294
+  },
+  "cpu_hygiene_pre": {
+    "selected_cores": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "core_idle_pct": {
+      "1": 100.0,
+      "2": 100.0,
+      "3": 100.0,
+      "4": 100.0,
+      "5": 100.0,
+      "6": 100.0,
+      "7": 98.04,
+      "8": 100.0,
+      "9": 100.0,
+      "10": 100.0,
+      "11": 100.0,
+      "12": 100.0,
+      "13": 100.0,
+      "14": 100.0,
+      "15": 100.0,
+      "16": 100.0
+    },
+    "min_selected_idle_pct": 98.04,
+    "all_selected_ge_95_idle": true,
+    "clean_for_timed_benchmarks": true,
+    "ts_epoch_s": 1795920877.6949294
+  },
+  "cpu_hygiene_post": {
+    "selected_cores": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "core_idle_pct": {
+      "1": 100.0,
+      "2": 100.0,
+      "3": 100.0,
+      "4": 100.0,
+      "5": 100.0,
+      "6": 100.0,
+      "7": 100.0,
+      "8": 100.0,
+      "9": 100.0,
+      "10": 100.0,
+      "11": 100.0,
+      "12": 100.0,
+      "13": 100.0,
+      "14": 100.0,
+      "15": 100.0,
+      "16": 100.0
+    },
+    "min_selected_idle_pct": 100.0,
+    "all_selected_ge_95_idle": true,
+    "clean_for_timed_benchmarks": true,
+    "ts_epoch_s": 1795922154.99678
+  },
+  "timestamps": {
+    "pre_ts": 1795920877.6949294,
+    "run_start_ts": 1795920877.6949382,
+    "run_end_ts": 1795922154.4944937,
+    "post_ts": 1795922154.99678
+  },
+  "duckdb_version": null,
+  "python_sqlite_version": "3.53.4",
+  "cli_sqlite_bin": "sqlite3",
+  "cli_sqlite_version": "3.53.2 2026-06-03 19:12:13 d6e03d8c777cfa2d35e3b60d8ec3e0187f3e9f99d8e2ee9cac695fd6fcdf1a24 (64-bit)",
+  "timeout_sec": 15.0,
+  "sqlite_progress_steps": 25000,
+  "duckdb_explain_skipped": true,
+  "sqlite3_comparison_skipped": false,
+  "duckdb_explain_note": "Skipped on this run (--skip-duck-explain); Platform A DuckDB EXPLAIN/ANALYZE lives in e_add4_duckdb_explain_yao_1t.json.",
+  "sqlite3_comparison": {
+    "TLC-W7_1d_citywide": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W6_1mo_delayed15_citywide": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BORG-W1_dyn_cellwide": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BORG-W2_dyn_by_hw_tier": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BORG-W3_dyn_by_job": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 9479.234,
+        "active_c4_groups": 8,
+        "total_c4": "16199004",
+        "global_trop": 2564,
+        "c4_hash": "7787491393276662968",
+        "trop_hash": "1634751482225239733",
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "consolidated_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 7692.99,
+        "active_c4_groups": 8,
+        "total_c4": "16199004",
+        "global_trop": 2564,
+        "c4_hash": "7787491393276662968",
+        "trop_hash": "1634751482225239733",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BORG-W4_all_by_machine": {
+      "direct_raw": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 100.499,
+        "active_c4_groups": 1534,
+        "total_c4": "33674",
+        "global_trop": 6542,
+        "c4_hash": "4028429986499394206",
+        "trop_hash": "9141182117068506658",
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "direct_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 73.443,
+        "active_c4_groups": 1534,
+        "total_c4": "33674",
+        "global_trop": 6542,
+        "c4_hash": "4028429986499394206",
+        "trop_hash": "9141182117068506658",
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "consolidated_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 80.453,
+        "active_c4_groups": 1534,
+        "total_c4": "33674",
+        "global_trop": 6542,
+        "c4_hash": "4028429986499394206",
+        "trop_hash": "9141182117068506658",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "wedge_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 132.327,
+        "active_c4_groups": 1534,
+        "total_c4": "33674",
+        "global_trop": 6542,
+        "c4_hash": "4028429986499394206",
+        "trop_hash": "9141182117068506658",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      }
+    },
+    "TLC-W4_1d_peak_citywide": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W1_1d_by_carrier": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W2_7d_by_carrier": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W5_1mo_delayed15_by_carrier": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "TLC-W2_1d_peak_by_PU": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 12952.101,
+        "active_c4_groups": 64,
+        "total_c4": "131677411",
+        "global_trop": 45840,
+        "c4_hash": "16024561544630240942",
+        "trop_hash": "13600547335526287094",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      }
+    },
+    "TLC-W6_7d_by_PU": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "TLC-W1_1d_by_PU": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W3_7d_by_origin": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "TLC-W5_1mo_airport_by_day": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "BTS-W4_7d_by_carrier_origin": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 8194.33,
+        "active_c4_groups": 156,
+        "total_c4": "19974623",
+        "global_trop": 2501,
+        "c4_hash": "9012659301269161633",
+        "trop_hash": "1921734752465708410",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      }
+    },
+    "TLC-W3_1d_by_PU_DO": {
+      "direct_raw": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 197.051,
+        "active_c4_groups": 41,
+        "total_c4": "752",
+        "global_trop": 14330,
+        "c4_hash": "114967982467626878",
+        "trop_hash": "10547343520803671833",
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "direct_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 19.655,
+        "active_c4_groups": 41,
+        "total_c4": "752",
+        "global_trop": 14330,
+        "c4_hash": "114967982467626878",
+        "trop_hash": "10547343520803671833",
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "consolidated_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 173.782,
+        "active_c4_groups": 41,
+        "total_c4": "752",
+        "global_trop": 14330,
+        "c4_hash": "114967982467626878",
+        "trop_hash": "10547343520803671833",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "wedge_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 121.297,
+        "active_c4_groups": 41,
+        "total_c4": "752",
+        "global_trop": 14330,
+        "c4_hash": "114967982467626878",
+        "trop_hash": "10547343520803671833",
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      }
+    },
+    "ENCODE-W1_k562_by_chrom": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "error": null,
+        "ms": 11233.746,
+        "active_c4_groups": 11,
+        "total_c4": "4509",
+        "global_trop": 99449,
+        "c4_hash": "16618355694498102610",
+        "trop_hash": "17146043230652614779",
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": true
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "ENCODE-W2_k562_genome": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "TLC-W8_3wk_by_PU": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "ENCODE-W3_k562_cis50kb": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "ENCODE-W4_k562_tad500kb": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    },
+    "ENCODE-W5_k562_cohesin_tad250kb": {
+      "direct_raw": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            11,
+            0,
+            216,
+            "SCAN a"
+          ],
+          [
+            20,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            37,
+            0,
+            53,
+            "SEARCH b USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            57,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            74,
+            0,
+            53,
+            "SEARCH c USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            94,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            111,
+            0,
+            53,
+            "SEARCH d USING AUTOMATIC PARTIAL COVERING INDEX (grp=?)"
+          ],
+          [
+            135,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "direct_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            15,
+            0,
+            229,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            23,
+            0,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            42,
+            0,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            67,
+            0,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "consolidated_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE c0"
+          ],
+          [
+            9,
+            2,
+            225,
+            "SCAN r0 USING INDEX idx_r0_gse"
+          ],
+          [
+            54,
+            0,
+            0,
+            "MATERIALIZE c1"
+          ],
+          [
+            62,
+            54,
+            225,
+            "SCAN r1 USING INDEX idx_r1_gse"
+          ],
+          [
+            112,
+            0,
+            0,
+            "MATERIALIZE c2"
+          ],
+          [
+            120,
+            112,
+            225,
+            "SCAN r2 USING INDEX idx_r2_gse"
+          ],
+          [
+            170,
+            0,
+            0,
+            "MATERIALIZE c3"
+          ],
+          [
+            178,
+            170,
+            225,
+            "SCAN r3 USING INDEX idx_r3_gse"
+          ],
+          [
+            230,
+            0,
+            82,
+            "SCAN a"
+          ],
+          [
+            237,
+            0,
+            0,
+            "BLOOM FILTER ON b (grp=?)"
+          ],
+          [
+            250,
+            0,
+            47,
+            "SEARCH b USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            267,
+            0,
+            0,
+            "BLOOM FILTER ON c (grp=?)"
+          ],
+          [
+            280,
+            0,
+            47,
+            "SEARCH c USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            297,
+            0,
+            0,
+            "BLOOM FILTER ON d (grp=?)"
+          ],
+          [
+            310,
+            0,
+            47,
+            "SEARCH d USING AUTOMATIC COVERING INDEX (grp=?)"
+          ],
+          [
+            329,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      },
+      "wedge_indexed": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "in_db_progress_interrupt",
+        "error": "TIMEOUT",
+        "ms": 15000.0,
+        "query_plan": [
+          [
+            2,
+            0,
+            0,
+            "CO-ROUTINE w1"
+          ],
+          [
+            14,
+            2,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            22,
+            2,
+            51,
+            "SEARCH b USING INDEX idx_r1_gse (grp=? AND s<?)"
+          ],
+          [
+            41,
+            2,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            63,
+            2,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            113,
+            0,
+            0,
+            "MATERIALIZE w2"
+          ],
+          [
+            126,
+            113,
+            225,
+            "SCAN a USING INDEX idx_r0_gse"
+          ],
+          [
+            134,
+            113,
+            51,
+            "SEARCH d USING INDEX idx_r3_gse (grp=? AND s<?)"
+          ],
+          [
+            153,
+            113,
+            51,
+            "SEARCH c USING INDEX idx_r2_gse (grp=? AND s<?)"
+          ],
+          [
+            175,
+            113,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ],
+          [
+            237,
+            0,
+            84,
+            "SCAN w1"
+          ],
+          [
+            240,
+            0,
+            61,
+            "SEARCH a USING INDEX idx_r0_id (id=?)"
+          ],
+          [
+            255,
+            0,
+            61,
+            "SEARCH c USING INDEX idx_r2_id (id=?)"
+          ],
+          [
+            274,
+            0,
+            0,
+            "BLOOM FILTER ON w2 (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            287,
+            0,
+            47,
+            "SEARCH w2 USING AUTOMATIC COVERING INDEX (cid=? AND aid=? AND grp=?)"
+          ],
+          [
+            298,
+            0,
+            0,
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        ],
+        "bit_exact_vs_cyclicfaq": false
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+[V3-ATLAS-143] Exact enumeration of all 143 connected |V|<=6 graphs (1,1,2,6,21,112): fails=0/143
+  [V3-ATLAS-BREAKDOWN] 42 hard first-witness counts: C5=8 House=18 Gem=14 C6=1 Domino=1
+  [V3-BCT-CLOSURE] 101 HHDG-free = 58 Thm3{K2,Kr,C4,K4-e} (1,1,2,6,12,36) + 43 BlockClosure (6 5v2c + 14 5v+K2 + 23 6v2c_nonK6); checked_3to5_subsets=3313
+[V3-ATLAS-24-32] 56 2-conn (24 vs 32), 143 total (101 vs 42 = 58 Thm3 + 43 BlockClosure), 0 3..5-vtx P4 blocks: fails=0/56
+[V3-HEREDITARY-42-CNT] Corollary 3.1: 32-call Counting (all-5 per-shift & empty/m=0/n=1) across ALL 42 hard graphs: fails=0/630
+[V3-HEREDITARY-42-TROP] Corollary 3.1: 1-call Weighted Tropical BIT-EXACT slack across ALL 42 hard graphs (pos=474, zero_tri=576, neg_slack=337, -inf=239): fails=0/1050
+[V3-C5-CNT] Lower-Bound Thm 3A: 32-call Counting -> C_5: fails=0/60
+[V3-C5-TROP] Lower-Bound Thm 3B: 1-call Exact-Slack Tropical -> C_5: fails=0/60
+[V3-C6-CNT] Lower-Bound Thm 3A: 32-call Counting -> C_6: fails=0/60
+[V3-C6-TROP] Lower-Bound Thm 3B: 1-call Exact-Slack Tropical -> C_6: fails=0/60
+[V3-C7-CNT] Lower-Bound Thm 3A: 32-call Counting -> C_7: fails=0/40
+[V3-C7-TROP] Lower-Bound Thm 3B: 1-call Exact-Slack Tropical -> C_7: fails=0/40
+[V3-C8-CNT] Lower-Bound Thm 3A: 32-call Counting -> C_8: fails=0/40
+[V3-C8-TROP] Lower-Bound Thm 3B: 1-call Exact-Slack Tropical -> C_8: fails=0/40
+[V3-C9-CNT] Lower-Bound Thm 3A: 32-call Counting -> C_9: fails=0/40
+[V3-C9-TROP] Lower-Bound Thm 3B: 1-call Exact-Slack Tropical -> C_9: fails=0/40
+[V3-C4TO6-CNT] Lower-Bound Thm 3C: 64-call 4-Partite #C4^{ord} -> C_{6..9}, Domino, 6/7-vtx lifts & counterexamples (incl. per-shift & m=0): fails=0/205
+[V3-C4-UNCOLORED] Thm 3C linear reduction from general uncolored #C4(H) via G_H & closed-4-walk formula (incl. H_cex, K5, C5, K4, K23, K14, m=0): fails=0/69
+[V3-OPP-C4-CNT] Sparse Tri -> 4-call Unweighted C4(R0.k=R2.k): fails=0/250
+[V3-OPP-C4-TROP] Thm 4B.1: Sparse Tri -> 1-call Exact-Slack Tropical C4(R0.k=R2.k) (pos=201, neg_hit=34): fails=0/250
+[V3-CIRC-C4-1324a] 4-Partite 1324_4 -> 1-call Circular-Arc C4 (L=8M full): fails=0/250
+[V3-CIRC-C4-1324b] 4-Partite 1324_4 -> 1-call Circular-Arc C4 (L=8M adversarial x+y>M): fails=0/250
+[V3-CIRC-C4-TROP] Thm 4B.2: Sparse Tri -> 1-call Exact-Slack Tropical Circular-Arc C4 (L=8n+4, pos=201, neg_hit=42): fails=0/250
+[V3-V7-HHDG-FRONTIER] Depth-4 cograph + 19 representative 2-conn HHDG-free P4 7-vtx (k=7 census) & 6x7-vtx core lifts (CNT+per-shift+TROP): fails=0/140
+[V3-LOWER-GUARDS] Overflow traps (INT64_MAX/nv=214748363/8*M) & true all-empty m=0 guards across all reductions: fails=0/30
+
+[SUMMARY] total_trials=4053 total_failures=0

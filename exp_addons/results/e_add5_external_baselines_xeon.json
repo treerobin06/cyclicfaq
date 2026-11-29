@@ -1,0 +1,408 @@
+{
+  "schema_version": "e_add5_external_v1",
+  "hardware_platform": "Intel(R) Xeon(R) Platinum 8481C (1 clean pinned NUMA-0 core)",
+  "engine_v3_hpp_sha256": "c85a3449b843bb71b3fa64f3ba0ddf088c20a569681388eba3f33521705ede6c",
+  "bench_v3_cpp_sha256": "a88b5903a1e3323f54109e091ba156df755637b16f2f0ee0c5421a53d1f62308",
+  "timeout_sec": 15.0,
+  "reps": 3,
+  "provenance": {
+    "bouros_optfs": {
+      "repo": "https://github.com/pbour/ijoin",
+      "commit": "90ff10d4577bea521dfbbfb9df30aa3868528bdb",
+      "license": "MIT",
+      "upstream_ij_binary_parity": {
+        "verified": true,
+        "stdout_tail": "Indexing time        : 1.3312e-05 secs | Joining time         : 0.000147855 secs | Total time           : 0.000367121 secs",
+        "r0_size": 1236,
+        "r1_size": 3504,
+        "exact_binary_overlap_count": 1554,
+        "exact_xor_start_sum": 5675896,
+        "got_xor_start_sum": 5675896
+      }
+    },
+    "factorized_dyadic_ayz": {
+      "method": "Duplicate-free shifted-endpoint dyadic range-tree factorization + AYZ O~(M^{3/2}) 4-cycle semiring join"
+    },
+    "postgresql": {
+      "version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+      "btree_gist_loaded": true,
+      "settings": {
+        "max_parallel_workers_per_gather": 0,
+        "shared_buffers": "4GB",
+        "work_mem": "512MB",
+        "statement_timeout_ms": 15000,
+        "reps": 3
+      }
+    }
+  },
+  "workloads": {
+    "TLC-W7_1d_citywide": {
+      "gbin_sha256": "9d0b6491aaa135f4039870b97e7257cf18696c1f1469562f8f7558dbf54886cf",
+      "total_rows": 120940,
+      "num_groups": 1,
+      "cyclicfaq_hybrid_1t_ms": 151.587,
+      "cyclicfaq_pure_1t_ms": 154.388,
+      "bouros_optfs": {
+        "total_rows": 120940,
+        "status": "ECAP",
+        "timeout": false,
+        "edge_cap_abort": true,
+        "ms": 1100.616,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 120940,
+        "status": "ECAP",
+        "timeout": false,
+        "edge_cap_abort": true,
+        "ms": 3792.619,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "postgres_gist_build_ms": 2097.492,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "BTS-W6_1mo_delayed15_citywide": {
+      "gbin_sha256": "bc306d675e49c07913a8d48f7b0d1cc0300ae18e164f8a6451cdbad3ca6bcfa8",
+      "total_rows": 167818,
+      "num_groups": 1,
+      "cyclicfaq_hybrid_1t_ms": 187.58,
+      "cyclicfaq_pure_1t_ms": 189.161,
+      "bouros_optfs": {
+        "total_rows": 167818,
+        "status": "ECAP",
+        "timeout": false,
+        "edge_cap_abort": true,
+        "ms": 910.767,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 167818,
+        "status": "ECAP",
+        "timeout": false,
+        "edge_cap_abort": true,
+        "ms": 2315.281,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "postgres_gist_build_ms": 2615.347,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "BORG-W1_dyn_cellwide": {
+      "gbin_sha256": "81da77260a88f9b3f2bdcfd1c60066e88781f018a2b863d0fa92a7f78d4fa608",
+      "total_rows": 45693,
+      "num_groups": 1,
+      "cyclicfaq_hybrid_1t_ms": 14.506,
+      "cyclicfaq_pure_1t_ms": 14.731,
+      "bouros_optfs": {
+        "total_rows": 45693,
+        "status": "TIMEOUT",
+        "timeout": true,
+        "edge_cap_abort": false,
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 45693,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 4286.351,
+        "iqr_ms": 41.478,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "postgres_gist_build_ms": 449.584,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "ENCODE-W4_k562_tad500kb": {
+      "gbin_sha256": "19e1fe3e2a1426ffdd05d3a3d4685e29f5b02fa61652389939ab77d128a2d96a",
+      "total_rows": 120358,
+      "num_groups": 11,
+      "cyclicfaq_hybrid_1t_ms": 60.677,
+      "cyclicfaq_pure_1t_ms": 60.993,
+      "bouros_optfs": {
+        "total_rows": 120358,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 1038.907,
+        "iqr_ms": 4.137,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 120358,
+        "status": "TIMEOUT",
+        "timeout": true,
+        "edge_cap_abort": false,
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "postgres_gist_build_ms": 884.54,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "TLC-W1_1d_by_PU": {
+      "gbin_sha256": "3dd750180925ee441c46746a08c896d0fa8a182a71aec89b4524a3e328c6f199",
+      "total_rows": 120940,
+      "num_groups": 240,
+      "cyclicfaq_hybrid_1t_ms": 101.788,
+      "cyclicfaq_pure_1t_ms": 104.607,
+      "bouros_optfs": {
+        "total_rows": 120940,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 146.488,
+        "iqr_ms": 0.643,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 120940,
+        "status": "TIMEOUT",
+        "timeout": true,
+        "edge_cap_abort": false,
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 1,
+        "bit_exact": false
+      },
+      "postgres_gist_build_ms": 819.644,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "BTS-W4_7d_by_carrier_origin": {
+      "gbin_sha256": "4c1a26a228c3209d3e40be0c277742277674621acb7787552f0d92c094c827dd",
+      "total_rows": 125996,
+      "num_groups": 1535,
+      "cyclicfaq_hybrid_1t_ms": 14.081,
+      "cyclicfaq_pure_1t_ms": 35.196,
+      "bouros_optfs": {
+        "total_rows": 125996,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 32.713,
+        "iqr_ms": 0.021,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 125996,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 2042.955,
+        "iqr_ms": 13.885,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "postgres_gist_build_ms": 763.372,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      }
+    },
+    "ENCODE-W3_k562_cis50kb": {
+      "gbin_sha256": "66b016737618e8bab0148cce6d501cc537e73d199f0fedd0a5d4a1c6b0b5f7af",
+      "total_rows": 177556,
+      "num_groups": 11,
+      "cyclicfaq_hybrid_1t_ms": 44.876,
+      "cyclicfaq_pure_1t_ms": 73.014,
+      "bouros_optfs": {
+        "total_rows": 177556,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 86.224,
+        "iqr_ms": 0.415,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 177556,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 9102.449,
+        "iqr_ms": 59.39,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "postgres_gist_build_ms": 1638.849,
+      "postgres_gist_direct": {
+        "status": "TIMEOUT",
+        "timeout": true,
+        "timeout_source": "pg_statement_timeout",
+        "ms": 15000.0,
+        "iqr_ms": 0.0,
+        "reps": 0,
+        "bit_exact": false
+      },
+      "postgres_gist_wedge": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "ms": 10371.945,
+        "iqr_ms": 130.015,
+        "reps": 3,
+        "bit_exact": true
+      }
+    },
+    "ENCODE-W1_k562_by_chrom": {
+      "gbin_sha256": "59ed53356c0bc8a7b6a7ec6cf4b9e5d768d7dc81b7253f058718fd2166b681d7",
+      "total_rows": 177556,
+      "num_groups": 11,
+      "cyclicfaq_hybrid_1t_ms": 9.018,
+      "cyclicfaq_pure_1t_ms": 13.143,
+      "bouros_optfs": {
+        "total_rows": 177556,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 13.609,
+        "iqr_ms": 0.068,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "factorized_dyadic_ayz": {
+        "total_rows": 177556,
+        "status": "OK",
+        "timeout": false,
+        "edge_cap_abort": false,
+        "ms": 73.22,
+        "iqr_ms": 1.666,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "postgres_gist_build_ms": 1635.13,
+      "postgres_gist_direct": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "ms": 1043.894,
+        "iqr_ms": 19.205,
+        "reps": 3,
+        "bit_exact": true
+      },
+      "postgres_gist_wedge": {
+        "status": "OK",
+        "timeout": false,
+        "timeout_source": null,
+        "ms": 2661.435,
+        "iqr_ms": 8.375,
+        "reps": 3,
+        "bit_exact": true
+      }
+    }
+  }
+}

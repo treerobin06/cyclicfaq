@@ -1,0 +1,187 @@
+  [CAL BASE] BORG-W1_dyn_cellwide (N=62124) best_completed_ms=36.914 pure_1t_ms=14.248 ref_target_ms=14.248 ecap_excluded=0
+  [CAL BASE] BORG-W2_dyn_by_hw_tier (N=62124) best_completed_ms=22.823 pure_1t_ms=15.205 ref_target_ms=15.205 ecap_excluded=0
+  [CAL BASE] BORG-W3_dyn_by_job (N=62124) best_completed_ms=0.871 pure_1t_ms=1.505 ref_target_ms=0.871 ecap_excluded=0
+  [CAL BASE] BORG-W4_all_by_machine (N=184789) best_completed_ms=3.043 pure_1t_ms=11.164 ref_target_ms=3.043 ecap_excluded=0
+  [CAL BASE] BTS-W1_1d_by_carrier (N=19307) best_completed_ms=9.108 pure_1t_ms=15.066 ref_target_ms=9.108 ecap_excluded=0
+  [CAL BASE] BTS-W2_7d_by_carrier (N=129163) best_completed_ms=149.466 pure_1t_ms=111.302 ref_target_ms=111.302 ecap_excluded=0
+  [CAL BASE] BTS-W3_7d_by_origin (N=129163) best_completed_ms=35.444 pure_1t_ms=68.592 ref_target_ms=35.444 ecap_excluded=0
+  [CAL BASE] BTS-W4_7d_by_carrier_origin (N=129163) best_completed_ms=10.398 pure_1t_ms=32.296 ref_target_ms=10.398 ecap_excluded=0
+  [CAL BASE] BTS-W5_1mo_delayed15_by_carrier (N=140285) best_completed_ms=171.995 pure_1t_ms=117.656 ref_target_ms=117.656 ecap_excluded=0
+  [CAL BASE] BTS-W6_1mo_delayed15_citywide (N=140285) best_completed_ms=1758.738 pure_1t_ms=153.053 ref_target_ms=153.053 ecap_excluded=0
+  [CAL BASE] ENCODE-W1_k562_by_chrom (N=210533) best_completed_ms=11.130 pure_1t_ms=16.673 ref_target_ms=11.130 ecap_excluded=0
+  [CAL BASE] ENCODE-W2_k562_genome (N=210533) best_completed_ms=14.668 pure_1t_ms=19.863 ref_target_ms=14.668 ecap_excluded=0
+  [CAL BASE] ENCODE-W3_k562_cis50kb (N=210533) best_completed_ms=51.075 pure_1t_ms=92.631 ref_target_ms=51.075 ecap_excluded=0
+  [CAL BASE] ENCODE-W4_k562_tad500kb (N=143842) best_completed_ms=70.259 pure_1t_ms=77.452 ref_target_ms=70.259 ecap_excluded=0
+  [CAL BASE] ENCODE-W5_k562_cohesin_tad250kb (N=224802) best_completed_ms=126.897 pure_1t_ms=126.894 ref_target_ms=126.894 ecap_excluded=0
+  [CAL BASE] TLC-W1_1d_by_PU (N=110340) best_completed_ms=72.876 pure_1t_ms=98.215 ref_target_ms=72.876 ecap_excluded=0
+  [CAL BASE] TLC-W2_1d_peak_by_PU (N=24623) best_completed_ms=7.647 pure_1t_ms=19.308 ref_target_ms=7.647 ecap_excluded=0
+  [CAL BASE] TLC-W3_1d_by_PU_DO (N=110340) best_completed_ms=1.898 pure_1t_ms=3.834 ref_target_ms=1.898 ecap_excluded=0
+  [CAL BASE] TLC-W4_1d_peak_citywide (N=24623) best_completed_ms=109.217 pure_1t_ms=24.332 ref_target_ms=24.332 ecap_excluded=0
+  [CAL BASE] TLC-W5_1mo_airport_by_day (N=234984) best_completed_ms=179.429 pure_1t_ms=228.328 ref_target_ms=179.429 ecap_excluded=0
+  [CAL BASE] TLC-W6_7d_by_PU (N=679826) best_completed_ms=657.638 pure_1t_ms=637.236 ref_target_ms=637.236 ecap_excluded=0
+  [CAL BASE] TLC-W7_1d_citywide (N=110340) best_completed_ms=2528.222 pure_1t_ms=138.518 ref_target_ms=138.518 ecap_excluded=0
+  [CAL BASE] TLC-W8_3wk_by_PU (N=1965995) best_completed_ms=1772.152 pure_1t_ms=1899.593 ref_target_ms=1772.152 ecap_excluded=0
+  [CAL S1] n_min=32 c_w=0.250 c_o=0.020 c_p=2.500 (reps=1) -> min_base=0.540x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6910
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5983
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.72x score=13.6063
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.530x min_ref=0.530x (>=0.95x: 9/23), geomean_ref=0.79x score=14.5390
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.533x min_ref=0.533x (>=0.95x: 8/23), geomean_ref=0.73x score=14.2961
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 8/23), geomean_ref=0.72x score=14.3444
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 10/23), geomean_ref=0.78x score=12.3176
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.421x min_ref=0.421x (>=0.95x: 9/23), geomean_ref=0.76x score=12.1947
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 9/23), geomean_ref=0.73x score=12.0625
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.535x min_ref=0.498x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6727
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6558
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.511x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5705
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 9/23), geomean_ref=0.82x score=14.9459
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4742
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.544x min_ref=0.544x (>=0.95x: 8/23), geomean_ref=0.75x score=14.6454
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.580x min_ref=0.580x (>=0.95x: 10/23), geomean_ref=0.87x score=15.9494
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.83x score=14.9748
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 8/23), geomean_ref=0.79x score=14.6478
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.498x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7263
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.458x min_ref=0.458x (>=0.95x: 8/23), geomean_ref=0.72x score=12.7844
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.549x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6958
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.546x min_ref=0.546x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0010
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 8/23), geomean_ref=0.75x score=14.5758
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4528
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.571x min_ref=0.571x (>=0.95x: 12/23), geomean_ref=0.90x score=15.8938
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.85x score=15.0952
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 7/23), geomean_ref=0.82x score=14.9356
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.538x min_ref=0.437x (>=0.95x: 8/23), geomean_ref=0.74x score=12.4397
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.502x (>=0.95x: 7/23), geomean_ref=0.72x score=13.6406
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.541x min_ref=0.500x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5815
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.532x min_ref=0.532x (>=0.95x: 9/23), geomean_ref=0.79x score=14.6038
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.73x score=14.4211
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 8/23), geomean_ref=0.73x score=14.3387
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 10/23), geomean_ref=0.79x score=12.3474
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 9/23), geomean_ref=0.76x score=12.2549
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 9/23), geomean_ref=0.74x score=12.1118
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7798
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7105
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.548x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7043
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.545x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0076
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.75x score=14.6050
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.76x score=14.6049
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.577x min_ref=0.577x (>=0.95x: 10/23), geomean_ref=0.88x score=15.9212
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.84x score=14.9360
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.80x score=14.7606
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.548x min_ref=0.503x (>=0.95x: 8/23), geomean_ref=0.75x score=13.8276
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6490
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.550x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.73x score=13.7036
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.547x min_ref=0.547x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0612
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.547x (>=0.95x: 8/23), geomean_ref=0.75x score=14.7141
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.470x (>=0.95x: 9/23), geomean_ref=0.75x score=13.1634
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.568x min_ref=0.568x (>=0.95x: 12/23), geomean_ref=0.90x score=15.8632
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.86x score=15.1344
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 9/23), geomean_ref=0.82x score=14.9721
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.539x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7019
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.498x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5800
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.503x (>=0.95x: 7/23), geomean_ref=0.73x score=13.6856
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.523x min_ref=0.523x (>=0.95x: 9/23), geomean_ref=0.79x score=14.4322
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4116
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4353
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.413x min_ref=0.413x (>=0.95x: 10/23), geomean_ref=0.79x score=12.1875
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 9/23), geomean_ref=0.76x score=12.2197
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.419x min_ref=0.419x (>=0.95x: 9/23), geomean_ref=0.73x score=12.0485
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7934
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.546x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6511
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6676
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.81x score=14.8869
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4279
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.474x (>=0.95x: 8/23), geomean_ref=0.75x score=13.2328
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.573x min_ref=0.573x (>=0.95x: 10/23), geomean_ref=0.88x score=15.8627
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.539x (>=0.95x: 9/23), geomean_ref=0.84x score=14.9786
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.540x min_ref=0.540x (>=0.95x: 9/23), geomean_ref=0.80x score=14.8110
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.457x (>=0.95x: 8/23), geomean_ref=0.75x score=12.9022
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.546x min_ref=0.485x (>=0.95x: 8/23), geomean_ref=0.73x score=13.3663
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6599
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.505x min_ref=0.505x (>=0.95x: 9/23), geomean_ref=0.81x score=14.1503
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 8/23), geomean_ref=0.75x score=14.5467
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.76x score=14.6146
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.577x min_ref=0.577x (>=0.95x: 13/23), geomean_ref=0.90x score=16.0383
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.544x min_ref=0.544x (>=0.95x: 8/23), geomean_ref=0.86x score=15.1823
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.82x score=14.8500
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.537x min_ref=0.499x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5908
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.531x min_ref=0.498x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5359
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.497x min_ref=0.497x (>=0.95x: 8/23), geomean_ref=0.71x score=13.4699
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.533x min_ref=0.533x (>=0.95x: 9/23), geomean_ref=0.79x score=14.6057
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.72x score=14.3613
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.503x min_ref=0.503x (>=0.95x: 9/23), geomean_ref=0.73x score=13.6927
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.397x min_ref=0.397x (>=0.95x: 10/23), geomean_ref=0.78x score=11.8470
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.415x min_ref=0.415x (>=0.95x: 9/23), geomean_ref=0.76x score=12.0756
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.415x min_ref=0.415x (>=0.95x: 9/23), geomean_ref=0.74x score=11.9794
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6826
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.537x min_ref=0.485x (>=0.95x: 8/23), geomean_ref=0.70x score=13.1919
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.544x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5872
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.81x score=14.8134
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4884
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 8/23), geomean_ref=0.74x score=14.4554
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.571x min_ref=0.571x (>=0.95x: 10/23), geomean_ref=0.86x score=15.7274
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.83x score=14.8873
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.79x score=14.7391
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.542x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6902
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.548x min_ref=0.501x (>=0.95x: 7/23), geomean_ref=0.72x score=13.6401
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.516x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.72x score=13.6398
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.357x min_ref=0.357x (>=0.95x: 9/23), geomean_ref=0.79x score=11.1003
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.539x (>=0.95x: 9/23), geomean_ref=0.75x score=14.5199
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.532x min_ref=0.532x (>=0.95x: 9/23), geomean_ref=0.74x score=14.3707
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.488x min_ref=0.488x (>=0.95x: 12/23), geomean_ref=0.87x score=14.0816
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.85x score=15.0886
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.81x score=14.9170
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.511x min_ref=0.511x (>=0.95x: 12/23), geomean_ref=0.89x score=14.6798
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 10/23), geomean_ref=0.88x score=14.6486
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.505x min_ref=0.505x (>=0.95x: 10/23), geomean_ref=0.87x score=14.4425
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.636x min_ref=0.636x (>=0.95x: 12/23), geomean_ref=0.93x score=17.3780
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 11/23), geomean_ref=0.91x score=16.0735
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 11/23), geomean_ref=0.89x score=15.3197
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.732x min_ref=0.732x (>=0.95x: 11/23), geomean_ref=0.92x score=19.2475
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.616x min_ref=0.616x (>=0.95x: 11/23), geomean_ref=0.91x score=16.8534
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.574x min_ref=0.574x (>=0.95x: 10/23), geomean_ref=0.89x score=15.9425
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 10/23), geomean_ref=0.88x score=14.6592
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.511x min_ref=0.511x (>=0.95x: 10/23), geomean_ref=0.87x score=14.5770
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.579x min_ref=0.579x (>=0.95x: 13/23), geomean_ref=0.92x score=16.1659
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 13/23), geomean_ref=0.90x score=15.3732
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.615x min_ref=0.615x (>=0.95x: 12/23), geomean_ref=0.92x score=16.8864
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 12/23), geomean_ref=0.91x score=16.0963
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 10/23), geomean_ref=0.87x score=14.6418
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.545x min_ref=0.545x (>=0.95x: 14/23), geomean_ref=0.91x score=15.4303
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.577x min_ref=0.577x (>=0.95x: 12/23), geomean_ref=0.91x score=16.0688
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.508x min_ref=0.508x (>=0.95x: 12/23), geomean_ref=0.91x score=14.6876
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.508x min_ref=0.508x (>=0.95x: 11/23), geomean_ref=0.88x score=14.5765
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 11/23), geomean_ref=0.87x score=14.6018
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.640x min_ref=0.640x (>=0.95x: 12/23), geomean_ref=0.93x score=17.4718
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.91x score=16.1192
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 12/23), geomean_ref=0.90x score=15.3320
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.758x min_ref=0.758x (>=0.95x: 11/23), geomean_ref=0.92x score=19.7712
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.608x min_ref=0.608x (>=0.95x: 11/23), geomean_ref=0.90x score=16.6750
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 10/23), geomean_ref=0.89x score=15.9685
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.515x min_ref=0.515x (>=0.95x: 11/23), geomean_ref=0.88x score=14.7195
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 11/23), geomean_ref=0.88x score=14.6490
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.585x min_ref=0.585x (>=0.95x: 14/23), geomean_ref=0.93x score=16.3387
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.544x min_ref=0.544x (>=0.95x: 14/23), geomean_ref=0.91x score=15.4098
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.617x min_ref=0.617x (>=0.95x: 12/23), geomean_ref=0.92x score=16.9706
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 12/23), geomean_ref=0.92x score=16.0955
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 11/23), geomean_ref=0.88x score=14.6764
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 15/23), geomean_ref=0.91x score=15.4133
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.92x score=16.1515
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 11/23), geomean_ref=0.89x score=14.6908
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5662
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5171
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.637x min_ref=0.637x (>=0.95x: 12/23), geomean_ref=0.92x score=17.3140
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.583x min_ref=0.583x (>=0.95x: 11/23), geomean_ref=0.90x score=16.1378
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 11/23), geomean_ref=0.88x score=15.2443
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.600x min_ref=0.600x (>=0.95x: 11/23), geomean_ref=0.91x score=16.5472
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.613x min_ref=0.613x (>=0.95x: 11/23), geomean_ref=0.90x score=16.7428
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.575x min_ref=0.575x (>=0.95x: 10/23), geomean_ref=0.88x score=15.9060
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 9/23), geomean_ref=0.87x score=14.6114
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5574
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.582x min_ref=0.582x (>=0.95x: 13/23), geomean_ref=0.91x score=16.1859
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.541x min_ref=0.541x (>=0.95x: 13/23), geomean_ref=0.89x score=15.2621
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.619x min_ref=0.619x (>=0.95x: 12/23), geomean_ref=0.91x score=16.9480
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.575x min_ref=0.575x (>=0.95x: 12/23), geomean_ref=0.90x score=15.9960
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 9/23), geomean_ref=0.84x score=14.4667
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.545x min_ref=0.545x (>=0.95x: 12/23), geomean_ref=0.89x score=15.3404
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.90x score=16.0638
+
+[CAL SELECTED ON DEV] n_min=128, c_wedge=1.2000, c_opp=0.6400, c_pure=1.8750

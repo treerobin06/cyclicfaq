@@ -1,0 +1,5209 @@
+{
+  "r5_independent_bed_tracks": [
+    {
+      "role": 0,
+      "r4_map": 0,
+      "mark": "H3K4me3",
+      "accession": "ENCFF860DEC"
+    },
+    {
+      "role": 1,
+      "r4_map": 1,
+      "mark": "H3K27ac",
+      "accession": "ENCFF240QQW"
+    },
+    {
+      "role": 2,
+      "r4_map": 2,
+      "mark": "CTCF",
+      "accession": "ENCFF660GHM"
+    },
+    {
+      "role": 3,
+      "r4_map": 3,
+      "mark": "POLR2A",
+      "accession": "ENCFF634JRD"
+    },
+    {
+      "role": 4,
+      "r4_map": 1,
+      "mark": "H3K4me1",
+      "accession": "ENCFF573AQP"
+    }
+  ],
+  "r6_scope_note": "Input .gbin stores 5 genuine independent ENCODE K562 BED tracks in r5 (H3K4me3, H3K27ac, CTCF, POLR2A, H3K4me1). Any 6-role E-Add3 pattern (r6) partitions all intervals in the file into full-file duration sextiles (0..5).",
+  "dev": {
+    "split": "dev",
+    "assembly": "GRCh38",
+    "cell_line": "K562",
+    "total_rows": 210533,
+    "total_c4": "6447",
+    "total_k4_helly": "5309",
+    "total_non_helly_c4": "1138",
+    "non_helly_pct": 17.6516,
+    "top_non_helly_witnesses": [
+      {
+        "rank": 1,
+        "chrom": "chr17",
+        "total_signal_x100": 93434,
+        "total_signal_sum": 934.34223,
+        "common_intersection_empty": true,
+        "max_start_bp": 43483931,
+        "min_end_bp": 43483928,
+        "helly_disjoint_gap_bp": 3,
+        "locus_span_bp": 2099,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr17",
+            "start_bp": 43483931,
+            "end_bp": 43485719,
+            "length_bp": 1788,
+            "summit_abs_bp": 43484513,
+            "peak_name": "Peak_524",
+            "signal_value": 29.80171,
+            "w_scaled_x100": 2980,
+            "neg_log10_pval": 75.7283,
+            "neg_log10_qval": 70.98246
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr17",
+            "start_bp": 43483857,
+            "end_bp": 43484692,
+            "length_bp": 835,
+            "summit_abs_bp": 43484144,
+            "peak_name": "Peak_5823",
+            "signal_value": 25.67491,
+            "w_scaled_x100": 2567,
+            "neg_log10_pval": 67.77869,
+            "neg_log10_qval": 64.49621
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr17",
+            "start_bp": 43483620,
+            "end_bp": 43483928,
+            "length_bp": 308,
+            "summit_abs_bp": 43483774,
+            "peak_name": ".",
+            "signal_value": 542.29742,
+            "w_scaled_x100": 54230,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr17",
+            "start_bp": 43483829,
+            "end_bp": 43484240,
+            "length_bp": 411,
+            "summit_abs_bp": 43484023,
+            "peak_name": ".",
+            "signal_value": 336.56819,
+            "w_scaled_x100": 33657,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 43483931,
+            "overlap_end_bp": 43484692,
+            "overlap_bp": 761
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 43483857,
+            "overlap_end_bp": 43483928,
+            "overlap_bp": 71
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 43483829,
+            "overlap_end_bp": 43483928,
+            "overlap_bp": 99
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 43483931,
+            "overlap_end_bp": 43484240,
+            "overlap_bp": 309
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "chrom": "chr1",
+        "total_signal_x100": 81406,
+        "total_signal_sum": 814.06046,
+        "common_intersection_empty": true,
+        "max_start_bp": 156660320,
+        "min_end_bp": 156660312,
+        "helly_disjoint_gap_bp": 8,
+        "locus_span_bp": 3928,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 156660320,
+            "end_bp": 156662125,
+            "length_bp": 1805,
+            "summit_abs_bp": 156660764,
+            "peak_name": "Peak_5413",
+            "signal_value": 9.88895,
+            "w_scaled_x100": 989,
+            "neg_log10_pval": 40.59525,
+            "neg_log10_qval": 37.22795
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 156660267,
+            "end_bp": 156663854,
+            "length_bp": 3587,
+            "summit_abs_bp": 156660561,
+            "peak_name": "Peak_7",
+            "signal_value": 91.24477,
+            "w_scaled_x100": 9124,
+            "neg_log10_pval": 461.3288,
+            "neg_log10_qval": 454.41913
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 156659999,
+            "end_bp": 156660312,
+            "length_bp": 313,
+            "summit_abs_bp": 156660165,
+            "peak_name": ".",
+            "signal_value": 376.85576,
+            "w_scaled_x100": 37686,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 156659926,
+            "end_bp": 156661791,
+            "length_bp": 1865,
+            "summit_abs_bp": 156661394,
+            "peak_name": ".",
+            "signal_value": 336.07098,
+            "w_scaled_x100": 33607,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 156660320,
+            "overlap_end_bp": 156662125,
+            "overlap_bp": 1805
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 156660267,
+            "overlap_end_bp": 156660312,
+            "overlap_bp": 45
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 156659999,
+            "overlap_end_bp": 156660312,
+            "overlap_bp": 313
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 156660320,
+            "overlap_end_bp": 156661791,
+            "overlap_bp": 1471
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "chrom": "chr1",
+        "total_signal_x100": 80337,
+        "total_signal_sum": 803.36704,
+        "common_intersection_empty": true,
+        "max_start_bp": 109100187,
+        "min_end_bp": 109100172,
+        "helly_disjoint_gap_bp": 15,
+        "locus_span_bp": 1500,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 109100187,
+            "end_bp": 109101438,
+            "length_bp": 1251,
+            "summit_abs_bp": 109100375,
+            "peak_name": "Peak_3908",
+            "signal_value": 17.9915,
+            "w_scaled_x100": 1799,
+            "neg_log10_pval": 46.45102,
+            "neg_log10_qval": 42.8694
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 109100160,
+            "end_bp": 109101353,
+            "length_bp": 1193,
+            "summit_abs_bp": 109100319,
+            "peak_name": "Peak_1433",
+            "signal_value": 48.38733,
+            "w_scaled_x100": 4839,
+            "neg_log10_pval": 153.35077,
+            "neg_log10_qval": 149.26405
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 109099938,
+            "end_bp": 109100172,
+            "length_bp": 234,
+            "summit_abs_bp": 109100045,
+            "peak_name": ".",
+            "signal_value": 293.90979,
+            "w_scaled_x100": 29391,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 109099976,
+            "end_bp": 109100843,
+            "length_bp": 867,
+            "summit_abs_bp": 109100239,
+            "peak_name": ".",
+            "signal_value": 443.07842,
+            "w_scaled_x100": 44308,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 109100187,
+            "overlap_end_bp": 109101353,
+            "overlap_bp": 1166
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 109100160,
+            "overlap_end_bp": 109100172,
+            "overlap_bp": 12
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 109099976,
+            "overlap_end_bp": 109100172,
+            "overlap_bp": 196
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 109100187,
+            "overlap_end_bp": 109100843,
+            "overlap_bp": 656
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "chrom": "chr1",
+        "total_signal_x100": 76475,
+        "total_signal_sum": 764.74981,
+        "common_intersection_empty": true,
+        "max_start_bp": 29181931,
+        "min_end_bp": 29181903,
+        "helly_disjoint_gap_bp": 28,
+        "locus_span_bp": 2842,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 29179339,
+            "end_bp": 29181903,
+            "length_bp": 2564,
+            "summit_abs_bp": 29181168,
+            "peak_name": "Peak_971",
+            "signal_value": 21.10397,
+            "w_scaled_x100": 2110,
+            "neg_log10_pval": 67.64256,
+            "neg_log10_qval": 63.22144
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 29180441,
+            "end_bp": 29181956,
+            "length_bp": 1515,
+            "summit_abs_bp": 29181682,
+            "peak_name": "Peak_863",
+            "signal_value": 48.09664,
+            "w_scaled_x100": 4810,
+            "neg_log10_pval": 186.88324,
+            "neg_log10_qval": 182.5262
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 29181931,
+            "end_bp": 29182181,
+            "length_bp": 250,
+            "summit_abs_bp": 29182060,
+            "peak_name": ".",
+            "signal_value": 316.64758,
+            "w_scaled_x100": 31665,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 29181284,
+            "end_bp": 29182086,
+            "length_bp": 802,
+            "summit_abs_bp": 29181852,
+            "peak_name": ".",
+            "signal_value": 378.90162,
+            "w_scaled_x100": 37890,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 29180441,
+            "overlap_end_bp": 29181903,
+            "overlap_bp": 1462
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 29181931,
+            "overlap_end_bp": 29181956,
+            "overlap_bp": 25
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 29181931,
+            "overlap_end_bp": 29182086,
+            "overlap_bp": 155
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 29181284,
+            "overlap_end_bp": 29181903,
+            "overlap_bp": 619
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "chrom": "chr1",
+        "total_signal_x100": 71947,
+        "total_signal_sum": 719.46933,
+        "common_intersection_empty": true,
+        "max_start_bp": 29181931,
+        "min_end_bp": 29181903,
+        "helly_disjoint_gap_bp": 28,
+        "locus_span_bp": 2842,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 29179339,
+            "end_bp": 29181903,
+            "length_bp": 2564,
+            "summit_abs_bp": 29181168,
+            "peak_name": "Peak_971",
+            "signal_value": 21.10397,
+            "w_scaled_x100": 2110,
+            "neg_log10_pval": 67.64256,
+            "neg_log10_qval": 63.22144
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 29180441,
+            "end_bp": 29181956,
+            "length_bp": 1515,
+            "summit_abs_bp": 29181682,
+            "peak_name": "Peak_863",
+            "signal_value": 48.09664,
+            "w_scaled_x100": 4810,
+            "neg_log10_pval": 186.88324,
+            "neg_log10_qval": 182.5262
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 29181931,
+            "end_bp": 29182181,
+            "length_bp": 250,
+            "summit_abs_bp": 29182060,
+            "peak_name": ".",
+            "signal_value": 316.64758,
+            "w_scaled_x100": 31665,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 29181284,
+            "end_bp": 29182086,
+            "length_bp": 802,
+            "summit_abs_bp": 29181538,
+            "peak_name": ".",
+            "signal_value": 333.62114,
+            "w_scaled_x100": 33362,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 29180441,
+            "overlap_end_bp": 29181903,
+            "overlap_bp": 1462
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 29181931,
+            "overlap_end_bp": 29181956,
+            "overlap_bp": 25
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 29181931,
+            "overlap_end_bp": 29182086,
+            "overlap_bp": 155
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 29181284,
+            "overlap_end_bp": 29181903,
+            "overlap_bp": 619
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "chrom": "chr1",
+        "total_signal_x100": 70756,
+        "total_signal_sum": 707.56268,
+        "common_intersection_empty": true,
+        "max_start_bp": 203861560,
+        "min_end_bp": 203861559,
+        "helly_disjoint_gap_bp": 1,
+        "locus_span_bp": 1819,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 203861560,
+            "end_bp": 203863151,
+            "length_bp": 1591,
+            "summit_abs_bp": 203862013,
+            "peak_name": "Peak_130",
+            "signal_value": 25.1236,
+            "w_scaled_x100": 2512,
+            "neg_log10_pval": 93.59828,
+            "neg_log10_qval": 88.21142
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 203861464,
+            "end_bp": 203862378,
+            "length_bp": 914,
+            "summit_abs_bp": 203861713,
+            "peak_name": "Peak_1437",
+            "signal_value": 39.35926,
+            "w_scaled_x100": 3936,
+            "neg_log10_pval": 153.28288,
+            "neg_log10_qval": 149.19722
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 203861332,
+            "end_bp": 203861559,
+            "length_bp": 227,
+            "summit_abs_bp": 203861441,
+            "peak_name": ".",
+            "signal_value": 354.22986,
+            "w_scaled_x100": 35423,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 203861462,
+            "end_bp": 203862041,
+            "length_bp": 579,
+            "summit_abs_bp": 203861640,
+            "peak_name": ".",
+            "signal_value": 288.84996,
+            "w_scaled_x100": 28885,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 203861560,
+            "overlap_end_bp": 203862378,
+            "overlap_bp": 818
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 203861464,
+            "overlap_end_bp": 203861559,
+            "overlap_bp": 95
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 203861462,
+            "overlap_end_bp": 203861559,
+            "overlap_bp": 97
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 203861560,
+            "overlap_end_bp": 203862041,
+            "overlap_bp": 481
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "chrom": "chr17",
+        "total_signal_x100": 68389,
+        "total_signal_sum": 683.89266,
+        "common_intersection_empty": true,
+        "max_start_bp": 42998395,
+        "min_end_bp": 42998248,
+        "helly_disjoint_gap_bp": 147,
+        "locus_span_bp": 2315,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr17",
+            "start_bp": 42998395,
+            "end_bp": 43000350,
+            "length_bp": 1955,
+            "summit_abs_bp": 42999021,
+            "peak_name": "Peak_2808",
+            "signal_value": 13.631,
+            "w_scaled_x100": 1363,
+            "neg_log10_pval": 52.19071,
+            "neg_log10_qval": 48.3832
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr17",
+            "start_bp": 42998096,
+            "end_bp": 42999739,
+            "length_bp": 1643,
+            "summit_abs_bp": 42998735,
+            "peak_name": "Peak_3999",
+            "signal_value": 26.61272,
+            "w_scaled_x100": 2661,
+            "neg_log10_pval": 88.78135,
+            "neg_log10_qval": 85.2746
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr17",
+            "start_bp": 42998035,
+            "end_bp": 42998248,
+            "length_bp": 213,
+            "summit_abs_bp": 42998132,
+            "peak_name": ".",
+            "signal_value": 276.70623,
+            "w_scaled_x100": 27671,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr17",
+            "start_bp": 42998230,
+            "end_bp": 42998993,
+            "length_bp": 763,
+            "summit_abs_bp": 42998499,
+            "peak_name": ".",
+            "signal_value": 366.94271,
+            "w_scaled_x100": 36694,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 42998395,
+            "overlap_end_bp": 42999739,
+            "overlap_bp": 1344
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 42998096,
+            "overlap_end_bp": 42998248,
+            "overlap_bp": 152
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 42998230,
+            "overlap_end_bp": 42998248,
+            "overlap_bp": 18
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 42998395,
+            "overlap_end_bp": 42998993,
+            "overlap_bp": 598
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "chrom": "chr1",
+        "total_signal_x100": 68388,
+        "total_signal_sum": 683.87824,
+        "common_intersection_empty": true,
+        "max_start_bp": 85259841,
+        "min_end_bp": 85259821,
+        "helly_disjoint_gap_bp": 20,
+        "locus_span_bp": 2148,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 85258209,
+            "end_bp": 85260294,
+            "length_bp": 2085,
+            "summit_abs_bp": 85259486,
+            "peak_name": "Peak_6038",
+            "signal_value": 13.61401,
+            "w_scaled_x100": 1361,
+            "neg_log10_pval": 38.62869,
+            "neg_log10_qval": 35.3307
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr1",
+            "start_bp": 85259841,
+            "end_bp": 85260357,
+            "length_bp": 516,
+            "summit_abs_bp": 85259942,
+            "peak_name": "Peak_76271",
+            "signal_value": 5.42778,
+            "w_scaled_x100": 543,
+            "neg_log10_pval": 7.6362,
+            "neg_log10_qval": 5.40767
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 85259655,
+            "end_bp": 85259871,
+            "length_bp": 216,
+            "summit_abs_bp": 85259761,
+            "peak_name": ".",
+            "signal_value": 267.97531,
+            "w_scaled_x100": 26798,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 85259414,
+            "end_bp": 85259821,
+            "length_bp": 407,
+            "summit_abs_bp": 85259624,
+            "peak_name": ".",
+            "signal_value": 396.86114,
+            "w_scaled_x100": 39686,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 85259841,
+            "overlap_end_bp": 85260294,
+            "overlap_bp": 453
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 85259841,
+            "overlap_end_bp": 85259871,
+            "overlap_bp": 30
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 85259655,
+            "overlap_end_bp": 85259821,
+            "overlap_bp": 166
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 85259414,
+            "overlap_end_bp": 85259821,
+            "overlap_bp": 407
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "chrom": "chr1",
+        "total_signal_x100": 68289,
+        "total_signal_sum": 682.89419,
+        "common_intersection_empty": true,
+        "max_start_bp": 85259842,
+        "min_end_bp": 85259821,
+        "helly_disjoint_gap_bp": 21,
+        "locus_span_bp": 2085,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 85258209,
+            "end_bp": 85260294,
+            "length_bp": 2085,
+            "summit_abs_bp": 85259486,
+            "peak_name": "Peak_6038",
+            "signal_value": 13.61401,
+            "w_scaled_x100": 1361,
+            "neg_log10_pval": 38.62869,
+            "neg_log10_qval": 35.3307
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 85259842,
+            "end_bp": 85260017,
+            "length_bp": 175,
+            "summit_abs_bp": 85259912,
+            "peak_name": "Peak_54489",
+            "signal_value": 4.44373,
+            "w_scaled_x100": 444,
+            "neg_log10_pval": 5.86082,
+            "neg_log10_qval": 3.72751
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 85259655,
+            "end_bp": 85259871,
+            "length_bp": 216,
+            "summit_abs_bp": 85259761,
+            "peak_name": ".",
+            "signal_value": 267.97531,
+            "w_scaled_x100": 26798,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 85259414,
+            "end_bp": 85259821,
+            "length_bp": 407,
+            "summit_abs_bp": 85259624,
+            "peak_name": ".",
+            "signal_value": 396.86114,
+            "w_scaled_x100": 39686,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 85259842,
+            "overlap_end_bp": 85260017,
+            "overlap_bp": 175
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 85259842,
+            "overlap_end_bp": 85259871,
+            "overlap_bp": 29
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 85259655,
+            "overlap_end_bp": 85259821,
+            "overlap_bp": 166
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 85259414,
+            "overlap_end_bp": 85259821,
+            "overlap_bp": 407
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "chrom": "chr5",
+        "total_signal_x100": 65911,
+        "total_signal_sum": 659.10696,
+        "common_intersection_empty": true,
+        "max_start_bp": 176448379,
+        "min_end_bp": 176448359,
+        "helly_disjoint_gap_bp": 20,
+        "locus_span_bp": 1229,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr5",
+            "start_bp": 176448379,
+            "end_bp": 176449377,
+            "length_bp": 998,
+            "summit_abs_bp": 176449046,
+            "peak_name": "Peak_5544",
+            "signal_value": 11.39641,
+            "w_scaled_x100": 1140,
+            "neg_log10_pval": 40.08056,
+            "neg_log10_qval": 36.72818
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr5",
+            "start_bp": 176448356,
+            "end_bp": 176449327,
+            "length_bp": 971,
+            "summit_abs_bp": 176448745,
+            "peak_name": "Peak_1131",
+            "signal_value": 42.52206,
+            "w_scaled_x100": 4252,
+            "neg_log10_pval": 169.50095,
+            "neg_log10_qval": 165.28101
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr5",
+            "start_bp": 176448148,
+            "end_bp": 176448359,
+            "length_bp": 211,
+            "summit_abs_bp": 176448240,
+            "peak_name": ".",
+            "signal_value": 288.18808,
+            "w_scaled_x100": 28819,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr5",
+            "start_bp": 176448216,
+            "end_bp": 176448645,
+            "length_bp": 429,
+            "summit_abs_bp": 176448410,
+            "peak_name": ".",
+            "signal_value": 317.00041,
+            "w_scaled_x100": 31700,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 176448379,
+            "overlap_end_bp": 176449327,
+            "overlap_bp": 948
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 176448356,
+            "overlap_end_bp": 176448359,
+            "overlap_bp": 3
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 176448216,
+            "overlap_end_bp": 176448359,
+            "overlap_bp": 143
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 176448379,
+            "overlap_end_bp": 176448645,
+            "overlap_bp": 266
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "chrom": "chr1",
+        "total_signal_x100": 65731,
+        "total_signal_sum": 657.30651,
+        "common_intersection_empty": true,
+        "max_start_bp": 230642354,
+        "min_end_bp": 230642271,
+        "helly_disjoint_gap_bp": 83,
+        "locus_span_bp": 1176,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 230641672,
+            "end_bp": 230642368,
+            "length_bp": 696,
+            "summit_abs_bp": 230642176,
+            "peak_name": "Peak_10867",
+            "signal_value": 11.71529,
+            "w_scaled_x100": 1172,
+            "neg_log10_pval": 26.06178,
+            "neg_log10_qval": 23.21186
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr1",
+            "start_bp": 230641851,
+            "end_bp": 230642271,
+            "length_bp": 420,
+            "summit_abs_bp": 230642077,
+            "peak_name": "Peak_71650",
+            "signal_value": 5.47033,
+            "w_scaled_x100": 547,
+            "neg_log10_pval": 7.95067,
+            "neg_log10_qval": 5.68873
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 230642233,
+            "end_bp": 230642473,
+            "length_bp": 240,
+            "summit_abs_bp": 230642359,
+            "peak_name": ".",
+            "signal_value": 357.46042,
+            "w_scaled_x100": 35746,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 230642354,
+            "end_bp": 230642848,
+            "length_bp": 494,
+            "summit_abs_bp": 230642534,
+            "peak_name": ".",
+            "signal_value": 282.66047,
+            "w_scaled_x100": 28266,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 230641851,
+            "overlap_end_bp": 230642271,
+            "overlap_bp": 420
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 230642233,
+            "overlap_end_bp": 230642271,
+            "overlap_bp": 38
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 230642354,
+            "overlap_end_bp": 230642473,
+            "overlap_bp": 119
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 230642354,
+            "overlap_end_bp": 230642368,
+            "overlap_bp": 14
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "chrom": "chr1",
+        "total_signal_x100": 65578,
+        "total_signal_sum": 655.78069,
+        "common_intersection_empty": true,
+        "max_start_bp": 230642354,
+        "min_end_bp": 230642306,
+        "helly_disjoint_gap_bp": 48,
+        "locus_span_bp": 1176,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 230641672,
+            "end_bp": 230642368,
+            "length_bp": 696,
+            "summit_abs_bp": 230642176,
+            "peak_name": "Peak_10867",
+            "signal_value": 11.71529,
+            "w_scaled_x100": 1172,
+            "neg_log10_pval": 26.06178,
+            "neg_log10_qval": 23.21186
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 230642092,
+            "end_bp": 230642306,
+            "length_bp": 214,
+            "summit_abs_bp": 230642186,
+            "peak_name": "Peak_62354",
+            "signal_value": 3.94451,
+            "w_scaled_x100": 394,
+            "neg_log10_pval": 5.08769,
+            "neg_log10_qval": 2.99549
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 230642233,
+            "end_bp": 230642473,
+            "length_bp": 240,
+            "summit_abs_bp": 230642359,
+            "peak_name": ".",
+            "signal_value": 357.46042,
+            "w_scaled_x100": 35746,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 230642354,
+            "end_bp": 230642848,
+            "length_bp": 494,
+            "summit_abs_bp": 230642534,
+            "peak_name": ".",
+            "signal_value": 282.66047,
+            "w_scaled_x100": 28266,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 230642092,
+            "overlap_end_bp": 230642306,
+            "overlap_bp": 214
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 230642233,
+            "overlap_end_bp": 230642306,
+            "overlap_bp": 73
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 230642354,
+            "overlap_end_bp": 230642473,
+            "overlap_bp": 119
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 230642354,
+            "overlap_end_bp": 230642368,
+            "overlap_bp": 14
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "chrom": "chr19",
+        "total_signal_x100": 65404,
+        "total_signal_sum": 654.03716,
+        "common_intersection_empty": true,
+        "max_start_bp": 38930498,
+        "min_end_bp": 38930332,
+        "helly_disjoint_gap_bp": 166,
+        "locus_span_bp": 2432,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr19",
+            "start_bp": 38929591,
+            "end_bp": 38932023,
+            "length_bp": 2432,
+            "summit_abs_bp": 38930241,
+            "peak_name": "Peak_459",
+            "signal_value": 25.94101,
+            "w_scaled_x100": 2594,
+            "neg_log10_pval": 77.22423,
+            "neg_log10_qval": 72.41909
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr19",
+            "start_bp": 38930102,
+            "end_bp": 38930332,
+            "length_bp": 230,
+            "summit_abs_bp": 38930212,
+            "peak_name": "Peak_78044",
+            "signal_value": 5.24616,
+            "w_scaled_x100": 525,
+            "neg_log10_pval": 7.59491,
+            "neg_log10_qval": 5.37743
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr19",
+            "start_bp": 38930306,
+            "end_bp": 38930574,
+            "length_bp": 268,
+            "summit_abs_bp": 38930443,
+            "peak_name": ".",
+            "signal_value": 338.73055,
+            "w_scaled_x100": 33873,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr19",
+            "start_bp": 38930498,
+            "end_bp": 38931218,
+            "length_bp": 720,
+            "summit_abs_bp": 38930716,
+            "peak_name": ".",
+            "signal_value": 284.11944,
+            "w_scaled_x100": 28412,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 38930102,
+            "overlap_end_bp": 38930332,
+            "overlap_bp": 230
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 38930306,
+            "overlap_end_bp": 38930332,
+            "overlap_bp": 26
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 38930498,
+            "overlap_end_bp": 38930574,
+            "overlap_bp": 76
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 38930498,
+            "overlap_end_bp": 38931218,
+            "overlap_bp": 720
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "chrom": "chr1",
+        "total_signal_x100": 65350,
+        "total_signal_sum": 653.49667,
+        "common_intersection_empty": true,
+        "max_start_bp": 28518598,
+        "min_end_bp": 28518285,
+        "helly_disjoint_gap_bp": 313,
+        "locus_span_bp": 1605,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 28518598,
+            "end_bp": 28519669,
+            "length_bp": 1071,
+            "summit_abs_bp": 28519214,
+            "peak_name": "Peak_2142",
+            "signal_value": 17.3694,
+            "w_scaled_x100": 1737,
+            "neg_log10_pval": 56.36028,
+            "neg_log10_qval": 52.38868
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 28518190,
+            "end_bp": 28519605,
+            "length_bp": 1415,
+            "summit_abs_bp": 28518957,
+            "peak_name": "Peak_2626",
+            "signal_value": 24.49968,
+            "w_scaled_x100": 2450,
+            "neg_log10_pval": 113.28548,
+            "neg_log10_qval": 109.54368
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 28518064,
+            "end_bp": 28518285,
+            "length_bp": 221,
+            "summit_abs_bp": 28518177,
+            "peak_name": ".",
+            "signal_value": 344.57738,
+            "w_scaled_x100": 34458,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 28518073,
+            "end_bp": 28519087,
+            "length_bp": 1014,
+            "summit_abs_bp": 28518298,
+            "peak_name": ".",
+            "signal_value": 267.05021,
+            "w_scaled_x100": 26705,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 28518598,
+            "overlap_end_bp": 28519605,
+            "overlap_bp": 1007
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 28518190,
+            "overlap_end_bp": 28518285,
+            "overlap_bp": 95
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 28518073,
+            "overlap_end_bp": 28518285,
+            "overlap_bp": 212
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 28518598,
+            "overlap_end_bp": 28519087,
+            "overlap_bp": 489
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "chrom": "chr5",
+        "total_signal_x100": 64619,
+        "total_signal_sum": 646.18346,
+        "common_intersection_empty": true,
+        "max_start_bp": 139341688,
+        "min_end_bp": 139341680,
+        "helly_disjoint_gap_bp": 8,
+        "locus_span_bp": 1516,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr5",
+            "start_bp": 139341095,
+            "end_bp": 139341730,
+            "length_bp": 635,
+            "summit_abs_bp": 139341459,
+            "peak_name": "Peak_10393",
+            "signal_value": 10.69672,
+            "w_scaled_x100": 1070,
+            "neg_log10_pval": 27.28589,
+            "neg_log10_qval": 24.39568
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr5",
+            "start_bp": 139341386,
+            "end_bp": 139341680,
+            "length_bp": 294,
+            "summit_abs_bp": 139341538,
+            "peak_name": "Peak_29140",
+            "signal_value": 6.69823,
+            "w_scaled_x100": 670,
+            "neg_log10_pval": 12.00223,
+            "neg_log10_qval": 9.63219
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr5",
+            "start_bp": 139341650,
+            "end_bp": 139341877,
+            "length_bp": 227,
+            "summit_abs_bp": 139341761,
+            "peak_name": ".",
+            "signal_value": 298.49584,
+            "w_scaled_x100": 29850,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr5",
+            "start_bp": 139341688,
+            "end_bp": 139342611,
+            "length_bp": 923,
+            "summit_abs_bp": 139341913,
+            "peak_name": ".",
+            "signal_value": 330.29267,
+            "w_scaled_x100": 33029,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 139341386,
+            "overlap_end_bp": 139341680,
+            "overlap_bp": 294
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 139341650,
+            "overlap_end_bp": 139341680,
+            "overlap_bp": 30
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 139341688,
+            "overlap_end_bp": 139341877,
+            "overlap_bp": 189
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 139341688,
+            "overlap_end_bp": 139341730,
+            "overlap_bp": 42
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "chrom": "chr3",
+        "total_signal_x100": 64305,
+        "total_signal_sum": 643.04991,
+        "common_intersection_empty": true,
+        "max_start_bp": 47824862,
+        "min_end_bp": 47824853,
+        "helly_disjoint_gap_bp": 9,
+        "locus_span_bp": 1643,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr3",
+            "start_bp": 47824452,
+            "end_bp": 47824853,
+            "length_bp": 401,
+            "summit_abs_bp": 47824748,
+            "peak_name": "Peak_24839",
+            "signal_value": 4.69264,
+            "w_scaled_x100": 469,
+            "neg_log10_pval": 9.78323,
+            "neg_log10_qval": 7.48704
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr3",
+            "start_bp": 47824487,
+            "end_bp": 47826095,
+            "length_bp": 1608,
+            "summit_abs_bp": 47825515,
+            "peak_name": "Peak_5608",
+            "signal_value": 21.78816,
+            "w_scaled_x100": 2179,
+            "neg_log10_pval": 69.78623,
+            "neg_log10_qval": 66.48154
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr3",
+            "start_bp": 47824862,
+            "end_bp": 47825042,
+            "length_bp": 180,
+            "summit_abs_bp": 47824951,
+            "peak_name": ".",
+            "signal_value": 232.98242,
+            "w_scaled_x100": 23298,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr3",
+            "start_bp": 47824708,
+            "end_bp": 47825293,
+            "length_bp": 585,
+            "summit_abs_bp": 47825044,
+            "peak_name": ".",
+            "signal_value": 383.58669,
+            "w_scaled_x100": 38359,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 47824487,
+            "overlap_end_bp": 47824853,
+            "overlap_bp": 366
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 47824862,
+            "overlap_end_bp": 47825042,
+            "overlap_bp": 180
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 47824862,
+            "overlap_end_bp": 47825042,
+            "overlap_bp": 180
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 47824708,
+            "overlap_end_bp": 47824853,
+            "overlap_bp": 145
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "chrom": "chr1",
+        "total_signal_x100": 64249,
+        "total_signal_sum": 642.49169,
+        "common_intersection_empty": true,
+        "max_start_bp": 156660320,
+        "min_end_bp": 156660312,
+        "helly_disjoint_gap_bp": 8,
+        "locus_span_bp": 3928,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 156660320,
+            "end_bp": 156662125,
+            "length_bp": 1805,
+            "summit_abs_bp": 156660764,
+            "peak_name": "Peak_5413",
+            "signal_value": 9.88895,
+            "w_scaled_x100": 989,
+            "neg_log10_pval": 40.59525,
+            "neg_log10_qval": 37.22795
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr1",
+            "start_bp": 156660267,
+            "end_bp": 156663854,
+            "length_bp": 3587,
+            "summit_abs_bp": 156660561,
+            "peak_name": "Peak_7",
+            "signal_value": 91.24477,
+            "w_scaled_x100": 9124,
+            "neg_log10_pval": 461.3288,
+            "neg_log10_qval": 454.41913
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 156659999,
+            "end_bp": 156660312,
+            "length_bp": 313,
+            "summit_abs_bp": 156660165,
+            "peak_name": ".",
+            "signal_value": 376.85576,
+            "w_scaled_x100": 37686,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 156659926,
+            "end_bp": 156661791,
+            "length_bp": 1865,
+            "summit_abs_bp": 156660462,
+            "peak_name": ".",
+            "signal_value": 164.50221,
+            "w_scaled_x100": 16450,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 156660320,
+            "overlap_end_bp": 156662125,
+            "overlap_bp": 1805
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 156660267,
+            "overlap_end_bp": 156660312,
+            "overlap_bp": 45
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 156659999,
+            "overlap_end_bp": 156660312,
+            "overlap_bp": 313
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 156660320,
+            "overlap_end_bp": 156661791,
+            "overlap_bp": 1471
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "chrom": "chr5",
+        "total_signal_x100": 63715,
+        "total_signal_sum": 637.14485,
+        "common_intersection_empty": true,
+        "max_start_bp": 132866577,
+        "min_end_bp": 132866416,
+        "helly_disjoint_gap_bp": 161,
+        "locus_span_bp": 2336,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr5",
+            "start_bp": 132866577,
+            "end_bp": 132867991,
+            "length_bp": 1414,
+            "summit_abs_bp": 132867268,
+            "peak_name": "Peak_47",
+            "signal_value": 36.28325,
+            "w_scaled_x100": 3628,
+            "neg_log10_pval": 105.70728,
+            "neg_log10_qval": 99.9715
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr5",
+            "start_bp": 132865655,
+            "end_bp": 132867456,
+            "length_bp": 1801,
+            "summit_abs_bp": 132866957,
+            "peak_name": "Peak_4763",
+            "signal_value": 29.48717,
+            "w_scaled_x100": 2949,
+            "neg_log10_pval": 78.72149,
+            "neg_log10_qval": 75.31992
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr5",
+            "start_bp": 132866351,
+            "end_bp": 132866416,
+            "length_bp": 65,
+            "summit_abs_bp": 132866413,
+            "peak_name": ".",
+            "signal_value": 141.11678,
+            "w_scaled_x100": 14112,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr5",
+            "start_bp": 132866141,
+            "end_bp": 132867164,
+            "length_bp": 1023,
+            "summit_abs_bp": 132866673,
+            "peak_name": ".",
+            "signal_value": 430.25765,
+            "w_scaled_x100": 43026,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 132866577,
+            "overlap_end_bp": 132867456,
+            "overlap_bp": 879
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 132866351,
+            "overlap_end_bp": 132866416,
+            "overlap_bp": 65
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 132866351,
+            "overlap_end_bp": 132866416,
+            "overlap_bp": 65
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 132866577,
+            "overlap_end_bp": 132867164,
+            "overlap_bp": 587
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "chrom": "chr7",
+        "total_signal_x100": 63711,
+        "total_signal_sum": 637.11615,
+        "common_intersection_empty": true,
+        "max_start_bp": 121396299,
+        "min_end_bp": 121396293,
+        "helly_disjoint_gap_bp": 6,
+        "locus_span_bp": 1977,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr7",
+            "start_bp": 121394540,
+            "end_bp": 121396293,
+            "length_bp": 1753,
+            "summit_abs_bp": 121395638,
+            "peak_name": "Peak_553",
+            "signal_value": 24.32241,
+            "w_scaled_x100": 2432,
+            "neg_log10_pval": 75.2854,
+            "neg_log10_qval": 70.56935
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr7",
+            "start_bp": 121395508,
+            "end_bp": 121396322,
+            "length_bp": 814,
+            "summit_abs_bp": 121396201,
+            "peak_name": "Peak_21202",
+            "signal_value": 8.9578,
+            "w_scaled_x100": 896,
+            "neg_log10_pval": 18.06548,
+            "neg_log10_qval": 15.53701
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr7",
+            "start_bp": 121396299,
+            "end_bp": 121396517,
+            "length_bp": 218,
+            "summit_abs_bp": 121396406,
+            "peak_name": ".",
+            "signal_value": 248.41271,
+            "w_scaled_x100": 24841,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr7",
+            "start_bp": 121395758,
+            "end_bp": 121396510,
+            "length_bp": 752,
+            "summit_abs_bp": 121396294,
+            "peak_name": ".",
+            "signal_value": 355.42323,
+            "w_scaled_x100": 35542,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 121395508,
+            "overlap_end_bp": 121396293,
+            "overlap_bp": 785
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 121396299,
+            "overlap_end_bp": 121396322,
+            "overlap_bp": 23
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 121396299,
+            "overlap_end_bp": 121396510,
+            "overlap_bp": 211
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 121395758,
+            "overlap_end_bp": 121396293,
+            "overlap_bp": 535
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "chrom": "chr1",
+        "total_signal_x100": 62939,
+        "total_signal_sum": 629.39815,
+        "common_intersection_empty": true,
+        "max_start_bp": 171485355,
+        "min_end_bp": 171485340,
+        "helly_disjoint_gap_bp": 15,
+        "locus_span_bp": 3941,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 171484660,
+            "end_bp": 171488543,
+            "length_bp": 3883,
+            "summit_abs_bp": 171485250,
+            "peak_name": "Peak_976",
+            "signal_value": 23.43059,
+            "w_scaled_x100": 2343,
+            "neg_log10_pval": 67.43535,
+            "neg_log10_qval": 63.01729
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr1",
+            "start_bp": 171484602,
+            "end_bp": 171485340,
+            "length_bp": 738,
+            "summit_abs_bp": 171484868,
+            "peak_name": "Peak_199073",
+            "signal_value": 3.17931,
+            "w_scaled_x100": 318,
+            "neg_log10_pval": 3.73934,
+            "neg_log10_qval": 1.97037
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 171485298,
+            "end_bp": 171485503,
+            "length_bp": 205,
+            "summit_abs_bp": 171485406,
+            "peak_name": ".",
+            "signal_value": 302.56479,
+            "w_scaled_x100": 30256,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 171485355,
+            "end_bp": 171485776,
+            "length_bp": 421,
+            "summit_abs_bp": 171485583,
+            "peak_name": ".",
+            "signal_value": 300.22346,
+            "w_scaled_x100": 30022,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 171484660,
+            "overlap_end_bp": 171485340,
+            "overlap_bp": 680
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 171485298,
+            "overlap_end_bp": 171485340,
+            "overlap_bp": 42
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 171485355,
+            "overlap_end_bp": 171485503,
+            "overlap_bp": 148
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 171485355,
+            "overlap_end_bp": 171485776,
+            "overlap_bp": 421
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "chrom": "chr3",
+        "total_signal_x100": 62759,
+        "total_signal_sum": 627.59382,
+        "common_intersection_empty": true,
+        "max_start_bp": 47824862,
+        "min_end_bp": 47824853,
+        "helly_disjoint_gap_bp": 9,
+        "locus_span_bp": 1077,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr3",
+            "start_bp": 47824452,
+            "end_bp": 47824853,
+            "length_bp": 401,
+            "summit_abs_bp": 47824748,
+            "peak_name": "Peak_24839",
+            "signal_value": 4.69264,
+            "w_scaled_x100": 469,
+            "neg_log10_pval": 9.78323,
+            "neg_log10_qval": 7.48704
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr3",
+            "start_bp": 47824216,
+            "end_bp": 47824869,
+            "length_bp": 653,
+            "summit_abs_bp": 47824705,
+            "peak_name": "Peak_38059",
+            "signal_value": 6.33207,
+            "w_scaled_x100": 633,
+            "neg_log10_pval": 11.38921,
+            "neg_log10_qval": 8.79631
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr3",
+            "start_bp": 47824862,
+            "end_bp": 47825042,
+            "length_bp": 180,
+            "summit_abs_bp": 47824951,
+            "peak_name": ".",
+            "signal_value": 232.98242,
+            "w_scaled_x100": 23298,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr3",
+            "start_bp": 47824708,
+            "end_bp": 47825293,
+            "length_bp": 585,
+            "summit_abs_bp": 47825044,
+            "peak_name": ".",
+            "signal_value": 383.58669,
+            "w_scaled_x100": 38359,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 47824452,
+            "overlap_end_bp": 47824853,
+            "overlap_bp": 401
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 47824862,
+            "overlap_end_bp": 47824869,
+            "overlap_bp": 7
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 47824862,
+            "overlap_end_bp": 47825042,
+            "overlap_bp": 180
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 47824708,
+            "overlap_end_bp": 47824853,
+            "overlap_bp": 145
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "chrom": "chr19",
+        "total_signal_x100": 62696,
+        "total_signal_sum": 626.96102,
+        "common_intersection_empty": true,
+        "max_start_bp": 38930498,
+        "min_end_bp": 38930332,
+        "helly_disjoint_gap_bp": 166,
+        "locus_span_bp": 2432,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr19",
+            "start_bp": 38929591,
+            "end_bp": 38932023,
+            "length_bp": 2432,
+            "summit_abs_bp": 38930241,
+            "peak_name": "Peak_459",
+            "signal_value": 25.94101,
+            "w_scaled_x100": 2594,
+            "neg_log10_pval": 77.22423,
+            "neg_log10_qval": 72.41909
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr19",
+            "start_bp": 38930102,
+            "end_bp": 38930332,
+            "length_bp": 230,
+            "summit_abs_bp": 38930212,
+            "peak_name": "Peak_78044",
+            "signal_value": 5.24616,
+            "w_scaled_x100": 525,
+            "neg_log10_pval": 7.59491,
+            "neg_log10_qval": 5.37743
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr19",
+            "start_bp": 38930306,
+            "end_bp": 38930574,
+            "length_bp": 268,
+            "summit_abs_bp": 38930443,
+            "peak_name": ".",
+            "signal_value": 338.73055,
+            "w_scaled_x100": 33873,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr19",
+            "start_bp": 38930498,
+            "end_bp": 38931218,
+            "length_bp": 720,
+            "summit_abs_bp": 38930990,
+            "peak_name": ".",
+            "signal_value": 257.0433,
+            "w_scaled_x100": 25704,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 38930102,
+            "overlap_end_bp": 38930332,
+            "overlap_bp": 230
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 38930306,
+            "overlap_end_bp": 38930332,
+            "overlap_bp": 26
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 38930498,
+            "overlap_end_bp": 38930574,
+            "overlap_bp": 76
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 38930498,
+            "overlap_end_bp": 38931218,
+            "overlap_bp": 720
+          }
+        ]
+      },
+      {
+        "rank": 23,
+        "chrom": "chr3",
+        "total_signal_x100": 60995,
+        "total_signal_sum": 609.95612,
+        "common_intersection_empty": true,
+        "max_start_bp": 49021966,
+        "min_end_bp": 49021507,
+        "helly_disjoint_gap_bp": 459,
+        "locus_span_bp": 3712,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr3",
+            "start_bp": 49019528,
+            "end_bp": 49021507,
+            "length_bp": 1979,
+            "summit_abs_bp": 49021349,
+            "peak_name": "Peak_5552",
+            "signal_value": 18.103,
+            "w_scaled_x100": 1810,
+            "neg_log10_pval": 40.07893,
+            "neg_log10_qval": 36.72806
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr3",
+            "start_bp": 49019630,
+            "end_bp": 49023240,
+            "length_bp": 3610,
+            "summit_abs_bp": 49021365,
+            "peak_name": "Peak_4645",
+            "signal_value": 31.2724,
+            "w_scaled_x100": 3127,
+            "neg_log10_pval": 80.02218,
+            "neg_log10_qval": 76.60443
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr3",
+            "start_bp": 49021966,
+            "end_bp": 49022128,
+            "length_bp": 162,
+            "summit_abs_bp": 49022049,
+            "peak_name": ".",
+            "signal_value": 186.79255,
+            "w_scaled_x100": 18679,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr3",
+            "start_bp": 49020296,
+            "end_bp": 49022373,
+            "length_bp": 2077,
+            "summit_abs_bp": 49021473,
+            "peak_name": ".",
+            "signal_value": 373.78817,
+            "w_scaled_x100": 37379,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 49019630,
+            "overlap_end_bp": 49021507,
+            "overlap_bp": 1877
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 49021966,
+            "overlap_end_bp": 49022128,
+            "overlap_bp": 162
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 49021966,
+            "overlap_end_bp": 49022128,
+            "overlap_bp": 162
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 49020296,
+            "overlap_end_bp": 49021507,
+            "overlap_bp": 1211
+          }
+        ]
+      },
+      {
+        "rank": 24,
+        "chrom": "chr1",
+        "total_signal_x100": 60684,
+        "total_signal_sum": 606.83644,
+        "common_intersection_empty": true,
+        "max_start_bp": 112707540,
+        "min_end_bp": 112707424,
+        "helly_disjoint_gap_bp": 116,
+        "locus_span_bp": 3391,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr1",
+            "start_bp": 112705274,
+            "end_bp": 112707735,
+            "length_bp": 2461,
+            "summit_abs_bp": 112705699,
+            "peak_name": "Peak_10537",
+            "signal_value": 9.52362,
+            "w_scaled_x100": 952,
+            "neg_log10_pval": 26.75802,
+            "neg_log10_qval": 23.88528
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr1",
+            "start_bp": 112707540,
+            "end_bp": 112708665,
+            "length_bp": 1125,
+            "summit_abs_bp": 112707759,
+            "peak_name": "Peak_15031",
+            "signal_value": 9.17716,
+            "w_scaled_x100": 918,
+            "neg_log10_pval": 17.44061,
+            "neg_log10_qval": 14.34091
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr1",
+            "start_bp": 112707379,
+            "end_bp": 112707576,
+            "length_bp": 197,
+            "summit_abs_bp": 112707476,
+            "peak_name": ".",
+            "signal_value": 282.08962,
+            "w_scaled_x100": 28209,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr1",
+            "start_bp": 112706847,
+            "end_bp": 112707424,
+            "length_bp": 577,
+            "summit_abs_bp": 112707086,
+            "peak_name": ".",
+            "signal_value": 306.04604,
+            "w_scaled_x100": 30605,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 112707540,
+            "overlap_end_bp": 112707735,
+            "overlap_bp": 195
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 112707540,
+            "overlap_end_bp": 112707576,
+            "overlap_bp": 36
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 112707379,
+            "overlap_end_bp": 112707424,
+            "overlap_bp": 45
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 112706847,
+            "overlap_end_bp": 112707424,
+            "overlap_bp": 577
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "chrom": "chr19",
+        "total_signal_x100": 60348,
+        "total_signal_sum": 603.48546,
+        "common_intersection_empty": true,
+        "max_start_bp": 2051247,
+        "min_end_bp": 2051219,
+        "helly_disjoint_gap_bp": 28,
+        "locus_span_bp": 547,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr19",
+            "start_bp": 2051040,
+            "end_bp": 2051219,
+            "length_bp": 179,
+            "summit_abs_bp": 2051131,
+            "peak_name": "Peak_63787",
+            "signal_value": 3.07238,
+            "w_scaled_x100": 307,
+            "neg_log10_pval": 3.31676,
+            "neg_log10_qval": 1.34092
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr19",
+            "start_bp": 2050965,
+            "end_bp": 2051287,
+            "length_bp": 322,
+            "summit_abs_bp": 2051068,
+            "peak_name": "Peak_32486",
+            "signal_value": 6.96871,
+            "w_scaled_x100": 697,
+            "neg_log10_pval": 10.44582,
+            "neg_log10_qval": 8.12269
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr19",
+            "start_bp": 2051247,
+            "end_bp": 2051437,
+            "length_bp": 190,
+            "summit_abs_bp": 2051341,
+            "peak_name": ".",
+            "signal_value": 220.28341,
+            "w_scaled_x100": 22028,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr19",
+            "start_bp": 2050893,
+            "end_bp": 2051440,
+            "length_bp": 547,
+            "summit_abs_bp": 2051231,
+            "peak_name": ".",
+            "signal_value": 373.16096,
+            "w_scaled_x100": 37316,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 2051040,
+            "overlap_end_bp": 2051219,
+            "overlap_bp": 179
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 2051247,
+            "overlap_end_bp": 2051287,
+            "overlap_bp": 40
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 2051247,
+            "overlap_end_bp": 2051437,
+            "overlap_bp": 190
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 2051040,
+            "overlap_end_bp": 2051219,
+            "overlap_bp": 179
+          }
+        ]
+      }
+    ]
+  },
+  "frozen": {
+    "split": "frozen",
+    "assembly": "GRCh38",
+    "cell_line": "K562",
+    "total_rows": 177556,
+    "total_c4": "4509",
+    "total_k4_helly": "3735",
+    "total_non_helly_c4": "774",
+    "non_helly_pct": 17.1657,
+    "top_non_helly_witnesses": [
+      {
+        "rank": 1,
+        "chrom": "chr6",
+        "total_signal_x100": 86592,
+        "total_signal_sum": 865.90812,
+        "common_intersection_empty": true,
+        "max_start_bp": 35468393,
+        "min_end_bp": 35468387,
+        "helly_disjoint_gap_bp": 6,
+        "locus_span_bp": 3483,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 35468393,
+            "end_bp": 35471484,
+            "length_bp": 3091,
+            "summit_abs_bp": 35469795,
+            "peak_name": "Peak_1517",
+            "signal_value": 15.19521,
+            "w_scaled_x100": 1520,
+            "neg_log10_pval": 61.0955,
+            "neg_log10_qval": 56.92303
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 35468335,
+            "end_bp": 35470407,
+            "length_bp": 2072,
+            "summit_abs_bp": 35468719,
+            "peak_name": "Peak_5866",
+            "signal_value": 16.88813,
+            "w_scaled_x100": 1689,
+            "neg_log10_pval": 67.39596,
+            "neg_log10_qval": 64.11724
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 35468177,
+            "end_bp": 35468387,
+            "length_bp": 210,
+            "summit_abs_bp": 35468281,
+            "peak_name": ".",
+            "signal_value": 375.31914,
+            "w_scaled_x100": 37532,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 35468001,
+            "end_bp": 35469139,
+            "length_bp": 1138,
+            "summit_abs_bp": 35468441,
+            "peak_name": ".",
+            "signal_value": 458.50564,
+            "w_scaled_x100": 45851,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 35468393,
+            "overlap_end_bp": 35470407,
+            "overlap_bp": 2014
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 35468335,
+            "overlap_end_bp": 35468387,
+            "overlap_bp": 52
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 35468177,
+            "overlap_end_bp": 35468387,
+            "overlap_bp": 210
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 35468393,
+            "overlap_end_bp": 35469139,
+            "overlap_bp": 746
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "chrom": "chr12",
+        "total_signal_x100": 77958,
+        "total_signal_sum": 779.58687,
+        "common_intersection_empty": true,
+        "max_start_bp": 49741508,
+        "min_end_bp": 49741406,
+        "helly_disjoint_gap_bp": 102,
+        "locus_span_bp": 2273,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr12",
+            "start_bp": 49741508,
+            "end_bp": 49743455,
+            "length_bp": 1947,
+            "summit_abs_bp": 49741664,
+            "peak_name": "Peak_1918",
+            "signal_value": 18.15201,
+            "w_scaled_x100": 1815,
+            "neg_log10_pval": 57.87061,
+            "neg_log10_qval": 53.83043
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr12",
+            "start_bp": 49741378,
+            "end_bp": 49742677,
+            "length_bp": 1299,
+            "summit_abs_bp": 49741662,
+            "peak_name": "Peak_127",
+            "signal_value": 70.28439,
+            "w_scaled_x100": 7028,
+            "neg_log10_pval": 322.46765,
+            "neg_log10_qval": 317.03543
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr12",
+            "start_bp": 49741182,
+            "end_bp": 49741406,
+            "length_bp": 224,
+            "summit_abs_bp": 49741286,
+            "peak_name": ".",
+            "signal_value": 291.14634,
+            "w_scaled_x100": 29115,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr12",
+            "start_bp": 49741383,
+            "end_bp": 49741902,
+            "length_bp": 519,
+            "summit_abs_bp": 49741596,
+            "peak_name": ".",
+            "signal_value": 400.00413,
+            "w_scaled_x100": 40000,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 49741508,
+            "overlap_end_bp": 49742677,
+            "overlap_bp": 1169
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 49741378,
+            "overlap_end_bp": 49741406,
+            "overlap_bp": 28
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 49741383,
+            "overlap_end_bp": 49741406,
+            "overlap_bp": 23
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 49741508,
+            "overlap_end_bp": 49741902,
+            "overlap_bp": 394
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "chrom": "chr12",
+        "total_signal_x100": 73543,
+        "total_signal_sum": 735.42101,
+        "common_intersection_empty": true,
+        "max_start_bp": 120201242,
+        "min_end_bp": 120201097,
+        "helly_disjoint_gap_bp": 145,
+        "locus_span_bp": 3157,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr12",
+            "start_bp": 120200335,
+            "end_bp": 120201097,
+            "length_bp": 762,
+            "summit_abs_bp": 120200620,
+            "peak_name": "Peak_586",
+            "signal_value": 24.24866,
+            "w_scaled_x100": 2425,
+            "neg_log10_pval": 74.24398,
+            "neg_log10_qval": 69.5589
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr12",
+            "start_bp": 120198437,
+            "end_bp": 120201594,
+            "length_bp": 3157,
+            "summit_abs_bp": 120200722,
+            "peak_name": "Peak_2167",
+            "signal_value": 38.14961,
+            "w_scaled_x100": 3815,
+            "neg_log10_pval": 125.6825,
+            "neg_log10_qval": 121.82729
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr12",
+            "start_bp": 120201242,
+            "end_bp": 120201445,
+            "length_bp": 203,
+            "summit_abs_bp": 120201351,
+            "peak_name": ".",
+            "signal_value": 204.6155,
+            "w_scaled_x100": 20462,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr12",
+            "start_bp": 120200610,
+            "end_bp": 120201297,
+            "length_bp": 687,
+            "summit_abs_bp": 120201074,
+            "peak_name": ".",
+            "signal_value": 468.40724,
+            "w_scaled_x100": 46841,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 120200335,
+            "overlap_end_bp": 120201097,
+            "overlap_bp": 762
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 120201242,
+            "overlap_end_bp": 120201445,
+            "overlap_bp": 203
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 120201242,
+            "overlap_end_bp": 120201297,
+            "overlap_bp": 55
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 120200610,
+            "overlap_end_bp": 120201097,
+            "overlap_bp": 487
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "chrom": "chr14",
+        "total_signal_x100": 73242,
+        "total_signal_sum": 732.41991,
+        "common_intersection_empty": true,
+        "max_start_bp": 55052172,
+        "min_end_bp": 55051679,
+        "helly_disjoint_gap_bp": 493,
+        "locus_span_bp": 2347,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr14",
+            "start_bp": 55052172,
+            "end_bp": 55053573,
+            "length_bp": 1401,
+            "summit_abs_bp": 55052420,
+            "peak_name": "Peak_441",
+            "signal_value": 30.36401,
+            "w_scaled_x100": 3036,
+            "neg_log10_pval": 77.5696,
+            "neg_log10_qval": 72.75391
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr14",
+            "start_bp": 55051599,
+            "end_bp": 55053507,
+            "length_bp": 1908,
+            "summit_abs_bp": 55052437,
+            "peak_name": "Peak_1089",
+            "signal_value": 58.21649,
+            "w_scaled_x100": 5822,
+            "neg_log10_pval": 172.68269,
+            "neg_log10_qval": 168.44257
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr14",
+            "start_bp": 55051450,
+            "end_bp": 55051679,
+            "length_bp": 229,
+            "summit_abs_bp": 55051568,
+            "peak_name": ".",
+            "signal_value": 334.83227,
+            "w_scaled_x100": 33483,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr14",
+            "start_bp": 55051226,
+            "end_bp": 55052357,
+            "length_bp": 1131,
+            "summit_abs_bp": 55051728,
+            "peak_name": ".",
+            "signal_value": 309.00714,
+            "w_scaled_x100": 30901,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 55052172,
+            "overlap_end_bp": 55053507,
+            "overlap_bp": 1335
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 55051599,
+            "overlap_end_bp": 55051679,
+            "overlap_bp": 80
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 55051450,
+            "overlap_end_bp": 55051679,
+            "overlap_bp": 229
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 55052172,
+            "overlap_end_bp": 55052357,
+            "overlap_bp": 185
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "chrom": "chr10",
+        "total_signal_x100": 71886,
+        "total_signal_sum": 718.85997,
+        "common_intersection_empty": true,
+        "max_start_bp": 75235934,
+        "min_end_bp": 75235764,
+        "helly_disjoint_gap_bp": 170,
+        "locus_span_bp": 1920,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr10",
+            "start_bp": 75234330,
+            "end_bp": 75235764,
+            "length_bp": 1434,
+            "summit_abs_bp": 75235626,
+            "peak_name": "Peak_6224",
+            "signal_value": 16.53352,
+            "w_scaled_x100": 1653,
+            "neg_log10_pval": 38.10509,
+            "neg_log10_qval": 34.83025
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr10",
+            "start_bp": 75234489,
+            "end_bp": 75236007,
+            "length_bp": 1518,
+            "summit_abs_bp": 75235652,
+            "peak_name": "Peak_5920",
+            "signal_value": 25.83512,
+            "w_scaled_x100": 2584,
+            "neg_log10_pval": 67.18765,
+            "neg_log10_qval": 63.91345
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr10",
+            "start_bp": 75235934,
+            "end_bp": 75236250,
+            "length_bp": 316,
+            "summit_abs_bp": 75236087,
+            "peak_name": ".",
+            "signal_value": 542.12778,
+            "w_scaled_x100": 54213,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr10",
+            "start_bp": 75235736,
+            "end_bp": 75236117,
+            "length_bp": 381,
+            "summit_abs_bp": 75235939,
+            "peak_name": ".",
+            "signal_value": 134.36355,
+            "w_scaled_x100": 13436,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 75234489,
+            "overlap_end_bp": 75235764,
+            "overlap_bp": 1275
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 75235934,
+            "overlap_end_bp": 75236007,
+            "overlap_bp": 73
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 75235934,
+            "overlap_end_bp": 75236117,
+            "overlap_bp": 183
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 75235736,
+            "overlap_end_bp": 75235764,
+            "overlap_bp": 28
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "chrom": "chr20",
+        "total_signal_x100": 68166,
+        "total_signal_sum": 681.65712,
+        "common_intersection_empty": true,
+        "max_start_bp": 35092769,
+        "min_end_bp": 35092570,
+        "helly_disjoint_gap_bp": 199,
+        "locus_span_bp": 1976,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr20",
+            "start_bp": 35091170,
+            "end_bp": 35092570,
+            "length_bp": 1400,
+            "summit_abs_bp": 35092310,
+            "peak_name": "Peak_4775",
+            "signal_value": 16.73614,
+            "w_scaled_x100": 1674,
+            "neg_log10_pval": 42.7793,
+            "neg_log10_qval": 39.3235
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr20",
+            "start_bp": 35091427,
+            "end_bp": 35092780,
+            "length_bp": 1353,
+            "summit_abs_bp": 35092415,
+            "peak_name": "Peak_8038",
+            "signal_value": 20.38343,
+            "w_scaled_x100": 2038,
+            "neg_log10_pval": 52.10313,
+            "neg_log10_qval": 49.01253
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr20",
+            "start_bp": 35092769,
+            "end_bp": 35092984,
+            "length_bp": 215,
+            "summit_abs_bp": 35092873,
+            "peak_name": ".",
+            "signal_value": 332.36616,
+            "w_scaled_x100": 33237,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr20",
+            "start_bp": 35092555,
+            "end_bp": 35093146,
+            "length_bp": 591,
+            "summit_abs_bp": 35092773,
+            "peak_name": ".",
+            "signal_value": 312.17139,
+            "w_scaled_x100": 31217,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 35091427,
+            "overlap_end_bp": 35092570,
+            "overlap_bp": 1143
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 35092769,
+            "overlap_end_bp": 35092780,
+            "overlap_bp": 11
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 35092769,
+            "overlap_end_bp": 35092984,
+            "overlap_bp": 215
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 35092555,
+            "overlap_end_bp": 35092570,
+            "overlap_bp": 15
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "chrom": "chr6",
+        "total_signal_x100": 66264,
+        "total_signal_sum": 662.63506,
+        "common_intersection_empty": true,
+        "max_start_bp": 35297650,
+        "min_end_bp": 35297636,
+        "helly_disjoint_gap_bp": 14,
+        "locus_span_bp": 1161,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 35297304,
+            "end_bp": 35297636,
+            "length_bp": 332,
+            "summit_abs_bp": 35297516,
+            "peak_name": "Peak_66613",
+            "signal_value": 2.64545,
+            "w_scaled_x100": 265,
+            "neg_log10_pval": 3.20375,
+            "neg_log10_qval": 1.25255
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr6",
+            "start_bp": 35296900,
+            "end_bp": 35297729,
+            "length_bp": 829,
+            "summit_abs_bp": 35297386,
+            "peak_name": "Peak_20261",
+            "signal_value": 7.94826,
+            "w_scaled_x100": 795,
+            "neg_log10_pval": 15.39666,
+            "neg_log10_qval": 12.45591
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 35297650,
+            "end_bp": 35297866,
+            "length_bp": 216,
+            "summit_abs_bp": 35297755,
+            "peak_name": ".",
+            "signal_value": 402.9441,
+            "w_scaled_x100": 40294,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 35297605,
+            "end_bp": 35298061,
+            "length_bp": 456,
+            "summit_abs_bp": 35297864,
+            "peak_name": ".",
+            "signal_value": 249.09725,
+            "w_scaled_x100": 24910,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 35297304,
+            "overlap_end_bp": 35297636,
+            "overlap_bp": 332
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 35297650,
+            "overlap_end_bp": 35297729,
+            "overlap_bp": 79
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 35297650,
+            "overlap_end_bp": 35297866,
+            "overlap_bp": 216
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 35297605,
+            "overlap_end_bp": 35297636,
+            "overlap_bp": 31
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "chrom": "chr16",
+        "total_signal_x100": 66177,
+        "total_signal_sum": 661.76634,
+        "common_intersection_empty": true,
+        "max_start_bp": 18801752,
+        "min_end_bp": 18801560,
+        "helly_disjoint_gap_bp": 192,
+        "locus_span_bp": 3006,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr16",
+            "start_bp": 18799301,
+            "end_bp": 18801560,
+            "length_bp": 2259,
+            "summit_abs_bp": 18800777,
+            "peak_name": "Peak_6478",
+            "signal_value": 13.28987,
+            "w_scaled_x100": 1329,
+            "neg_log10_pval": 37.32404,
+            "neg_log10_qval": 34.07447
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr16",
+            "start_bp": 18800346,
+            "end_bp": 18802307,
+            "length_bp": 1961,
+            "summit_abs_bp": 18801422,
+            "peak_name": "Peak_8545",
+            "signal_value": 18.86048,
+            "w_scaled_x100": 1886,
+            "neg_log10_pval": 49.49905,
+            "neg_log10_qval": 46.44324
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr16",
+            "start_bp": 18801752,
+            "end_bp": 18801907,
+            "length_bp": 155,
+            "summit_abs_bp": 18801816,
+            "peak_name": ".",
+            "signal_value": 206.61738,
+            "w_scaled_x100": 20662,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr16",
+            "start_bp": 18800962,
+            "end_bp": 18802072,
+            "length_bp": 1110,
+            "summit_abs_bp": 18801516,
+            "peak_name": ".",
+            "signal_value": 422.99861,
+            "w_scaled_x100": 42300,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 18800346,
+            "overlap_end_bp": 18801560,
+            "overlap_bp": 1214
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 18801752,
+            "overlap_end_bp": 18801907,
+            "overlap_bp": 155
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 18801752,
+            "overlap_end_bp": 18801907,
+            "overlap_bp": 155
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 18800962,
+            "overlap_end_bp": 18801560,
+            "overlap_bp": 598
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "chrom": "chr6",
+        "total_signal_x100": 65834,
+        "total_signal_sum": 658.33509,
+        "common_intersection_empty": true,
+        "max_start_bp": 35297650,
+        "min_end_bp": 35297636,
+        "helly_disjoint_gap_bp": 14,
+        "locus_span_bp": 757,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 35297304,
+            "end_bp": 35297636,
+            "length_bp": 332,
+            "summit_abs_bp": 35297516,
+            "peak_name": "Peak_66613",
+            "signal_value": 2.64545,
+            "w_scaled_x100": 265,
+            "neg_log10_pval": 3.20375,
+            "neg_log10_qval": 1.25255
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 35297558,
+            "end_bp": 35297725,
+            "length_bp": 167,
+            "summit_abs_bp": 35297618,
+            "peak_name": "Peak_57867",
+            "signal_value": 3.64829,
+            "w_scaled_x100": 365,
+            "neg_log10_pval": 5.50664,
+            "neg_log10_qval": 3.39086
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 35297650,
+            "end_bp": 35297866,
+            "length_bp": 216,
+            "summit_abs_bp": 35297755,
+            "peak_name": ".",
+            "signal_value": 402.9441,
+            "w_scaled_x100": 40294,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 35297605,
+            "end_bp": 35298061,
+            "length_bp": 456,
+            "summit_abs_bp": 35297864,
+            "peak_name": ".",
+            "signal_value": 249.09725,
+            "w_scaled_x100": 24910,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 35297558,
+            "overlap_end_bp": 35297636,
+            "overlap_bp": 78
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 35297650,
+            "overlap_end_bp": 35297725,
+            "overlap_bp": 75
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 35297650,
+            "overlap_end_bp": 35297866,
+            "overlap_bp": 216
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 35297605,
+            "overlap_end_bp": 35297636,
+            "overlap_bp": 31
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "chrom": "chr14",
+        "total_signal_x100": 64846,
+        "total_signal_sum": 648.45761,
+        "common_intersection_empty": true,
+        "max_start_bp": 55271231,
+        "min_end_bp": 55271132,
+        "helly_disjoint_gap_bp": 99,
+        "locus_span_bp": 805,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr14",
+            "start_bp": 55270842,
+            "end_bp": 55271279,
+            "length_bp": 437,
+            "summit_abs_bp": 55271031,
+            "peak_name": "Peak_25385",
+            "signal_value": 6.42636,
+            "w_scaled_x100": 643,
+            "neg_log10_pval": 9.50856,
+            "neg_log10_qval": 7.22182
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr14",
+            "start_bp": 55270849,
+            "end_bp": 55271132,
+            "length_bp": 283,
+            "summit_abs_bp": 55270978,
+            "peak_name": "Peak_44001",
+            "signal_value": 7.10417,
+            "w_scaled_x100": 710,
+            "neg_log10_pval": 10.68913,
+            "neg_log10_qval": 8.17114
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr14",
+            "start_bp": 55271121,
+            "end_bp": 55271396,
+            "length_bp": 275,
+            "summit_abs_bp": 55271253,
+            "peak_name": ".",
+            "signal_value": 446.53772,
+            "w_scaled_x100": 44654,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr14",
+            "start_bp": 55271231,
+            "end_bp": 55271647,
+            "length_bp": 416,
+            "summit_abs_bp": 55271423,
+            "peak_name": ".",
+            "signal_value": 188.38936,
+            "w_scaled_x100": 18839,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 55270849,
+            "overlap_end_bp": 55271132,
+            "overlap_bp": 283
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 55271121,
+            "overlap_end_bp": 55271132,
+            "overlap_bp": 11
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 55271231,
+            "overlap_end_bp": 55271396,
+            "overlap_bp": 165
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 55271231,
+            "overlap_end_bp": 55271279,
+            "overlap_bp": 48
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "chrom": "chr2",
+        "total_signal_x100": 64250,
+        "total_signal_sum": 642.50563,
+        "common_intersection_empty": true,
+        "max_start_bp": 178414896,
+        "min_end_bp": 178414896,
+        "helly_disjoint_gap_bp": 0,
+        "locus_span_bp": 841,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr2",
+            "start_bp": 178414859,
+            "end_bp": 178415387,
+            "length_bp": 528,
+            "summit_abs_bp": 178415093,
+            "peak_name": "Peak_19773",
+            "signal_value": 4.94447,
+            "w_scaled_x100": 494,
+            "neg_log10_pval": 13.05736,
+            "neg_log10_qval": 10.64374
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr2",
+            "start_bp": 178414896,
+            "end_bp": 178415388,
+            "length_bp": 492,
+            "summit_abs_bp": 178415068,
+            "peak_name": "Peak_52671",
+            "signal_value": 5.10331,
+            "w_scaled_x100": 510,
+            "neg_log10_pval": 9.5951,
+            "neg_log10_qval": 7.17531
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr2",
+            "start_bp": 178414742,
+            "end_bp": 178414955,
+            "length_bp": 213,
+            "summit_abs_bp": 178414853,
+            "peak_name": ".",
+            "signal_value": 372.01538,
+            "w_scaled_x100": 37202,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr2",
+            "start_bp": 178414547,
+            "end_bp": 178414896,
+            "length_bp": 349,
+            "summit_abs_bp": 178414726,
+            "peak_name": ".",
+            "signal_value": 260.44247,
+            "w_scaled_x100": 26044,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 178414896,
+            "overlap_end_bp": 178415387,
+            "overlap_bp": 491
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 178414896,
+            "overlap_end_bp": 178414955,
+            "overlap_bp": 59
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 178414742,
+            "overlap_end_bp": 178414896,
+            "overlap_bp": 154
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 178414859,
+            "overlap_end_bp": 178414896,
+            "overlap_bp": 37
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "chrom": "chr20",
+        "total_signal_x100": 63271,
+        "total_signal_sum": 632.70407,
+        "common_intersection_empty": true,
+        "max_start_bp": 36605695,
+        "min_end_bp": 36605681,
+        "helly_disjoint_gap_bp": 14,
+        "locus_span_bp": 2422,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr20",
+            "start_bp": 36605695,
+            "end_bp": 36607312,
+            "length_bp": 1617,
+            "summit_abs_bp": 36606356,
+            "peak_name": "Peak_2033",
+            "signal_value": 19.94648,
+            "w_scaled_x100": 1995,
+            "neg_log10_pval": 57.04909,
+            "neg_log10_qval": 53.04829
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr20",
+            "start_bp": 36604890,
+            "end_bp": 36607172,
+            "length_bp": 2282,
+            "summit_abs_bp": 36605397,
+            "peak_name": "Peak_9672",
+            "signal_value": 15.39787,
+            "w_scaled_x100": 1540,
+            "neg_log10_pval": 44.12041,
+            "neg_log10_qval": 41.13778
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr20",
+            "start_bp": 36605469,
+            "end_bp": 36605681,
+            "length_bp": 212,
+            "summit_abs_bp": 36605566,
+            "peak_name": ".",
+            "signal_value": 342.3601,
+            "w_scaled_x100": 34236,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr20",
+            "start_bp": 36605626,
+            "end_bp": 36606041,
+            "length_bp": 415,
+            "summit_abs_bp": 36605796,
+            "peak_name": ".",
+            "signal_value": 254.99962,
+            "w_scaled_x100": 25500,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 36605695,
+            "overlap_end_bp": 36607172,
+            "overlap_bp": 1477
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 36605469,
+            "overlap_end_bp": 36605681,
+            "overlap_bp": 212
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 36605626,
+            "overlap_end_bp": 36605681,
+            "overlap_bp": 55
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 36605695,
+            "overlap_end_bp": 36606041,
+            "overlap_bp": 346
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "chrom": "chr12",
+        "total_signal_x100": 62966,
+        "total_signal_sum": 629.65486,
+        "common_intersection_empty": true,
+        "max_start_bp": 119667920,
+        "min_end_bp": 119667840,
+        "helly_disjoint_gap_bp": 80,
+        "locus_span_bp": 1705,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr12",
+            "start_bp": 119667920,
+            "end_bp": 119669308,
+            "length_bp": 1388,
+            "summit_abs_bp": 119668803,
+            "peak_name": "Peak_463",
+            "signal_value": 26.98772,
+            "w_scaled_x100": 2699,
+            "neg_log10_pval": 77.19206,
+            "neg_log10_qval": 72.39356
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr12",
+            "start_bp": 119667833,
+            "end_bp": 119669358,
+            "length_bp": 1525,
+            "summit_abs_bp": 119668497,
+            "peak_name": "Peak_702",
+            "signal_value": 56.53792,
+            "w_scaled_x100": 5654,
+            "neg_log10_pval": 204.34659,
+            "neg_log10_qval": 199.85057
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr12",
+            "start_bp": 119667653,
+            "end_bp": 119667840,
+            "length_bp": 187,
+            "summit_abs_bp": 119667738,
+            "peak_name": ".",
+            "signal_value": 255.19152,
+            "w_scaled_x100": 25519,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr12",
+            "start_bp": 119667807,
+            "end_bp": 119668413,
+            "length_bp": 606,
+            "summit_abs_bp": 119668057,
+            "peak_name": ".",
+            "signal_value": 290.9377,
+            "w_scaled_x100": 29094,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 119667920,
+            "overlap_end_bp": 119669308,
+            "overlap_bp": 1388
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 119667833,
+            "overlap_end_bp": 119667840,
+            "overlap_bp": 7
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 119667807,
+            "overlap_end_bp": 119667840,
+            "overlap_bp": 33
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 119667920,
+            "overlap_end_bp": 119668413,
+            "overlap_bp": 493
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "chrom": "chr16",
+        "total_signal_x100": 62499,
+        "total_signal_sum": 624.99068,
+        "common_intersection_empty": true,
+        "max_start_bp": 81035697,
+        "min_end_bp": 81035671,
+        "helly_disjoint_gap_bp": 26,
+        "locus_span_bp": 675,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr16",
+            "start_bp": 81035435,
+            "end_bp": 81035706,
+            "length_bp": 271,
+            "summit_abs_bp": 81035568,
+            "peak_name": "Peak_33506",
+            "signal_value": 3.7988,
+            "w_scaled_x100": 380,
+            "neg_log10_pval": 6.77193,
+            "neg_log10_qval": 4.59362
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr16",
+            "start_bp": 81035369,
+            "end_bp": 81035671,
+            "length_bp": 302,
+            "summit_abs_bp": 81035518,
+            "peak_name": "Peak_189658",
+            "signal_value": 3.48112,
+            "w_scaled_x100": 348,
+            "neg_log10_pval": 4.05092,
+            "neg_log10_qval": 2.24935
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr16",
+            "start_bp": 81035587,
+            "end_bp": 81035857,
+            "length_bp": 270,
+            "summit_abs_bp": 81035718,
+            "peak_name": ".",
+            "signal_value": 493.23602,
+            "w_scaled_x100": 49324,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr16",
+            "start_bp": 81035697,
+            "end_bp": 81036044,
+            "length_bp": 347,
+            "summit_abs_bp": 81035868,
+            "peak_name": ".",
+            "signal_value": 124.47474,
+            "w_scaled_x100": 12447,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 81035435,
+            "overlap_end_bp": 81035671,
+            "overlap_bp": 236
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 81035587,
+            "overlap_end_bp": 81035671,
+            "overlap_bp": 84
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 81035697,
+            "overlap_end_bp": 81035857,
+            "overlap_bp": 160
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 81035697,
+            "overlap_end_bp": 81035706,
+            "overlap_bp": 9
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "chrom": "chr20",
+        "total_signal_x100": 61328,
+        "total_signal_sum": 613.27617,
+        "common_intersection_empty": true,
+        "max_start_bp": 36605626,
+        "min_end_bp": 36605510,
+        "helly_disjoint_gap_bp": 116,
+        "locus_span_bp": 1052,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr20",
+            "start_bp": 36604999,
+            "end_bp": 36605644,
+            "length_bp": 645,
+            "summit_abs_bp": 36605417,
+            "peak_name": "Peak_17799",
+            "signal_value": 7.94966,
+            "w_scaled_x100": 795,
+            "neg_log10_pval": 14.94011,
+            "neg_log10_qval": 12.46068
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr20",
+            "start_bp": 36604989,
+            "end_bp": 36605510,
+            "length_bp": 521,
+            "summit_abs_bp": 36605357,
+            "peak_name": "Peak_29674",
+            "signal_value": 7.96679,
+            "w_scaled_x100": 797,
+            "neg_log10_pval": 12.93717,
+            "neg_log10_qval": 10.2073
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr20",
+            "start_bp": 36605469,
+            "end_bp": 36605681,
+            "length_bp": 212,
+            "summit_abs_bp": 36605566,
+            "peak_name": ".",
+            "signal_value": 342.3601,
+            "w_scaled_x100": 34236,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr20",
+            "start_bp": 36605626,
+            "end_bp": 36606041,
+            "length_bp": 415,
+            "summit_abs_bp": 36605796,
+            "peak_name": ".",
+            "signal_value": 254.99962,
+            "w_scaled_x100": 25500,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 36604999,
+            "overlap_end_bp": 36605510,
+            "overlap_bp": 511
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 36605469,
+            "overlap_end_bp": 36605510,
+            "overlap_bp": 41
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 36605626,
+            "overlap_end_bp": 36605681,
+            "overlap_bp": 55
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 36605626,
+            "overlap_end_bp": 36605644,
+            "overlap_bp": 18
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "chrom": "chr20",
+        "total_signal_x100": 60440,
+        "total_signal_sum": 604.40528,
+        "common_intersection_empty": true,
+        "max_start_bp": 63980964,
+        "min_end_bp": 63980925,
+        "helly_disjoint_gap_bp": 39,
+        "locus_span_bp": 2013,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr20",
+            "start_bp": 63979613,
+            "end_bp": 63981626,
+            "length_bp": 2013,
+            "summit_abs_bp": 63981476,
+            "peak_name": "Peak_4979",
+            "signal_value": 18.5222,
+            "w_scaled_x100": 1852,
+            "neg_log10_pval": 42.1675,
+            "neg_log10_qval": 38.7434
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr20",
+            "start_bp": 63980169,
+            "end_bp": 63980925,
+            "length_bp": 756,
+            "summit_abs_bp": 63980478,
+            "peak_name": "Peak_6544",
+            "signal_value": 11.09409,
+            "w_scaled_x100": 1109,
+            "neg_log10_pval": 23.2609,
+            "neg_log10_qval": 19.71214
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr20",
+            "start_bp": 63980882,
+            "end_bp": 63981104,
+            "length_bp": 222,
+            "summit_abs_bp": 63980985,
+            "peak_name": ".",
+            "signal_value": 353.96063,
+            "w_scaled_x100": 35396,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr20",
+            "start_bp": 63980964,
+            "end_bp": 63981338,
+            "length_bp": 374,
+            "summit_abs_bp": 63981154,
+            "peak_name": ".",
+            "signal_value": 220.82836,
+            "w_scaled_x100": 22083,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 63980169,
+            "overlap_end_bp": 63980925,
+            "overlap_bp": 756
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 63980882,
+            "overlap_end_bp": 63980925,
+            "overlap_bp": 43
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 63980964,
+            "overlap_end_bp": 63981104,
+            "overlap_bp": 140
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 63980964,
+            "overlap_end_bp": 63981338,
+            "overlap_bp": 374
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "chrom": "chr6",
+        "total_signal_x100": 59756,
+        "total_signal_sum": 597.56386,
+        "common_intersection_empty": true,
+        "max_start_bp": 138988427,
+        "min_end_bp": 138988416,
+        "helly_disjoint_gap_bp": 11,
+        "locus_span_bp": 1061,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 138987924,
+            "end_bp": 138988869,
+            "length_bp": 945,
+            "summit_abs_bp": 138988553,
+            "peak_name": "Peak_9741",
+            "signal_value": 14.32615,
+            "w_scaled_x100": 1433,
+            "neg_log10_pval": 28.69682,
+            "neg_log10_qval": 25.75812
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 4,
+            "mark": "H3K4me1",
+            "accession": "ENCFF573AQP",
+            "chrom": "chr6",
+            "start_bp": 138988427,
+            "end_bp": 138988985,
+            "length_bp": 558,
+            "summit_abs_bp": 138988558,
+            "peak_name": "Peak_92046",
+            "signal_value": 5.08374,
+            "w_scaled_x100": 508,
+            "neg_log10_pval": 6.87958,
+            "neg_log10_qval": 4.74166
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 138988281,
+            "end_bp": 138988468,
+            "length_bp": 187,
+            "summit_abs_bp": 138988382,
+            "peak_name": ".",
+            "signal_value": 242.83113,
+            "w_scaled_x100": 24283,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 138988005,
+            "end_bp": 138988416,
+            "length_bp": 411,
+            "summit_abs_bp": 138988207,
+            "peak_name": ".",
+            "signal_value": 335.32284,
+            "w_scaled_x100": 33532,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K4me1",
+            "overlap_start_bp": 138988427,
+            "overlap_end_bp": 138988869,
+            "overlap_bp": 442
+          },
+          {
+            "edge": "H3K4me1--CTCF",
+            "overlap_start_bp": 138988427,
+            "overlap_end_bp": 138988468,
+            "overlap_bp": 41
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 138988281,
+            "overlap_end_bp": 138988416,
+            "overlap_bp": 135
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 138988005,
+            "overlap_end_bp": 138988416,
+            "overlap_bp": 411
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "chrom": "chr6",
+        "total_signal_x100": 58371,
+        "total_signal_sum": 583.716,
+        "common_intersection_empty": true,
+        "max_start_bp": 33299742,
+        "min_end_bp": 33298619,
+        "helly_disjoint_gap_bp": 1123,
+        "locus_span_bp": 2375,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 33298078,
+            "end_bp": 33298619,
+            "length_bp": 541,
+            "summit_abs_bp": 33298275,
+            "peak_name": "Peak_7413",
+            "signal_value": 15.49359,
+            "w_scaled_x100": 1549,
+            "neg_log10_pval": 34.32475,
+            "neg_log10_qval": 31.18375
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 33298058,
+            "end_bp": 33300433,
+            "length_bp": 2375,
+            "summit_abs_bp": 33299706,
+            "peak_name": "Peak_2157",
+            "signal_value": 29.467,
+            "w_scaled_x100": 2947,
+            "neg_log10_pval": 126.21247,
+            "neg_log10_qval": 122.35291
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 33299742,
+            "end_bp": 33299944,
+            "length_bp": 202,
+            "summit_abs_bp": 33299835,
+            "peak_name": ".",
+            "signal_value": 225.29207,
+            "w_scaled_x100": 22529,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 33298607,
+            "end_bp": 33300341,
+            "length_bp": 1734,
+            "summit_abs_bp": 33299541,
+            "peak_name": ".",
+            "signal_value": 313.46334,
+            "w_scaled_x100": 31346,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 33298078,
+            "overlap_end_bp": 33298619,
+            "overlap_bp": 541
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 33299742,
+            "overlap_end_bp": 33299944,
+            "overlap_bp": 202
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 33299742,
+            "overlap_end_bp": 33299944,
+            "overlap_bp": 202
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 33298607,
+            "overlap_end_bp": 33298619,
+            "overlap_bp": 12
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "chrom": "chr6",
+        "total_signal_x100": 57934,
+        "total_signal_sum": 579.34242,
+        "common_intersection_empty": true,
+        "max_start_bp": 154733663,
+        "min_end_bp": 154733444,
+        "helly_disjoint_gap_bp": 219,
+        "locus_span_bp": 1918,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 154733663,
+            "end_bp": 154734921,
+            "length_bp": 1258,
+            "summit_abs_bp": 154734455,
+            "peak_name": "Peak_412",
+            "signal_value": 24.10723,
+            "w_scaled_x100": 2411,
+            "neg_log10_pval": 78.5573,
+            "neg_log10_qval": 73.71218
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 154733375,
+            "end_bp": 154734160,
+            "length_bp": 785,
+            "summit_abs_bp": 154733792,
+            "peak_name": "Peak_2540",
+            "signal_value": 38.42257,
+            "w_scaled_x100": 3842,
+            "neg_log10_pval": 115.53235,
+            "neg_log10_qval": 111.76886
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 154733286,
+            "end_bp": 154733444,
+            "length_bp": 158,
+            "summit_abs_bp": 154733351,
+            "peak_name": ".",
+            "signal_value": 207.86948,
+            "w_scaled_x100": 20787,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 154733003,
+            "end_bp": 154734225,
+            "length_bp": 1222,
+            "summit_abs_bp": 154733452,
+            "peak_name": ".",
+            "signal_value": 308.94314,
+            "w_scaled_x100": 30894,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 154733663,
+            "overlap_end_bp": 154734160,
+            "overlap_bp": 497
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 154733375,
+            "overlap_end_bp": 154733444,
+            "overlap_bp": 69
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 154733286,
+            "overlap_end_bp": 154733444,
+            "overlap_bp": 158
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 154733663,
+            "overlap_end_bp": 154734225,
+            "overlap_bp": 562
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "chrom": "chr6",
+        "total_signal_x100": 56941,
+        "total_signal_sum": 569.40036,
+        "common_intersection_empty": true,
+        "max_start_bp": 3157544,
+        "min_end_bp": 3157433,
+        "helly_disjoint_gap_bp": 111,
+        "locus_span_bp": 1318,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 3156630,
+            "end_bp": 3157433,
+            "length_bp": 803,
+            "summit_abs_bp": 3157117,
+            "peak_name": "Peak_6557",
+            "signal_value": 17.21589,
+            "w_scaled_x100": 1722,
+            "neg_log10_pval": 37.24482,
+            "neg_log10_qval": 34.00606
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 3157354,
+            "end_bp": 3157553,
+            "length_bp": 199,
+            "summit_abs_bp": 3157477,
+            "peak_name": "Peak_46796",
+            "signal_value": 4.44827,
+            "w_scaled_x100": 445,
+            "neg_log10_pval": 6.87555,
+            "neg_log10_qval": 4.68939
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 3157544,
+            "end_bp": 3157755,
+            "length_bp": 211,
+            "summit_abs_bp": 3157657,
+            "peak_name": ".",
+            "signal_value": 215.54717,
+            "w_scaled_x100": 21555,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 3157301,
+            "end_bp": 3157948,
+            "length_bp": 647,
+            "summit_abs_bp": 3157519,
+            "peak_name": ".",
+            "signal_value": 332.18903,
+            "w_scaled_x100": 33219,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 3157354,
+            "overlap_end_bp": 3157433,
+            "overlap_bp": 79
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 3157544,
+            "overlap_end_bp": 3157553,
+            "overlap_bp": 9
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 3157544,
+            "overlap_end_bp": 3157755,
+            "overlap_bp": 211
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 3157301,
+            "overlap_end_bp": 3157433,
+            "overlap_bp": 132
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "chrom": "chr8",
+        "total_signal_x100": 56554,
+        "total_signal_sum": 565.54142,
+        "common_intersection_empty": true,
+        "max_start_bp": 95025014,
+        "min_end_bp": 95024984,
+        "helly_disjoint_gap_bp": 30,
+        "locus_span_bp": 1853,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr8",
+            "start_bp": 95025014,
+            "end_bp": 95026642,
+            "length_bp": 1628,
+            "summit_abs_bp": 95025469,
+            "peak_name": "Peak_1222",
+            "signal_value": 22.80601,
+            "w_scaled_x100": 2281,
+            "neg_log10_pval": 64.60123,
+            "neg_log10_qval": 60.30323
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr8",
+            "start_bp": 95024936,
+            "end_bp": 95026158,
+            "length_bp": 1222,
+            "summit_abs_bp": 95025333,
+            "peak_name": "Peak_15465",
+            "signal_value": 9.82233,
+            "w_scaled_x100": 982,
+            "neg_log10_pval": 26.78742,
+            "neg_log10_qval": 24.08213
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr8",
+            "start_bp": 95024789,
+            "end_bp": 95024984,
+            "length_bp": 195,
+            "summit_abs_bp": 95024885,
+            "peak_name": ".",
+            "signal_value": 255.25156,
+            "w_scaled_x100": 25525,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr8",
+            "start_bp": 95024820,
+            "end_bp": 95025290,
+            "length_bp": 470,
+            "summit_abs_bp": 95025036,
+            "peak_name": ".",
+            "signal_value": 277.66152,
+            "w_scaled_x100": 27766,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 95025014,
+            "overlap_end_bp": 95026158,
+            "overlap_bp": 1144
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 95024936,
+            "overlap_end_bp": 95024984,
+            "overlap_bp": 48
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 95024820,
+            "overlap_end_bp": 95024984,
+            "overlap_bp": 164
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 95025014,
+            "overlap_end_bp": 95025290,
+            "overlap_bp": 276
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "chrom": "chr20",
+        "total_signal_x100": 55641,
+        "total_signal_sum": 556.4019,
+        "common_intersection_empty": true,
+        "max_start_bp": 45363125,
+        "min_end_bp": 45363083,
+        "helly_disjoint_gap_bp": 42,
+        "locus_span_bp": 1588,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr20",
+            "start_bp": 45363125,
+            "end_bp": 45364466,
+            "length_bp": 1341,
+            "summit_abs_bp": 45363820,
+            "peak_name": "Peak_4410",
+            "signal_value": 17.15454,
+            "w_scaled_x100": 1715,
+            "neg_log10_pval": 44.24941,
+            "neg_log10_qval": 40.73988
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr20",
+            "start_bp": 45363039,
+            "end_bp": 45363703,
+            "length_bp": 664,
+            "summit_abs_bp": 45363323,
+            "peak_name": "Peak_2257",
+            "signal_value": 28.90572,
+            "w_scaled_x100": 2891,
+            "neg_log10_pval": 122.99166,
+            "neg_log10_qval": 119.16106
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr20",
+            "start_bp": 45362878,
+            "end_bp": 45363083,
+            "length_bp": 205,
+            "summit_abs_bp": 45362988,
+            "peak_name": ".",
+            "signal_value": 298.02558,
+            "w_scaled_x100": 29803,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr20",
+            "start_bp": 45363041,
+            "end_bp": 45363540,
+            "length_bp": 499,
+            "summit_abs_bp": 45363224,
+            "peak_name": ".",
+            "signal_value": 212.31606,
+            "w_scaled_x100": 21232,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 45363125,
+            "overlap_end_bp": 45363703,
+            "overlap_bp": 578
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 45363039,
+            "overlap_end_bp": 45363083,
+            "overlap_bp": 44
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 45363041,
+            "overlap_end_bp": 45363083,
+            "overlap_bp": 42
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 45363125,
+            "overlap_end_bp": 45363540,
+            "overlap_bp": 415
+          }
+        ]
+      },
+      {
+        "rank": 23,
+        "chrom": "chr12",
+        "total_signal_x100": 55118,
+        "total_signal_sum": 551.17234,
+        "common_intersection_empty": true,
+        "max_start_bp": 6753665,
+        "min_end_bp": 6753661,
+        "helly_disjoint_gap_bp": 4,
+        "locus_span_bp": 1829,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr12",
+            "start_bp": 6752043,
+            "end_bp": 6753661,
+            "length_bp": 1618,
+            "summit_abs_bp": 6753455,
+            "peak_name": "Peak_8061",
+            "signal_value": 15.34697,
+            "w_scaled_x100": 1535,
+            "neg_log10_pval": 32.79285,
+            "neg_log10_qval": 29.71222
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr12",
+            "start_bp": 6753185,
+            "end_bp": 6753787,
+            "length_bp": 602,
+            "summit_abs_bp": 6753386,
+            "peak_name": "Peak_1793",
+            "signal_value": 47.24603,
+            "w_scaled_x100": 4725,
+            "neg_log10_pval": 138.13663,
+            "neg_log10_qval": 134.17407
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr12",
+            "start_bp": 6753665,
+            "end_bp": 6753872,
+            "length_bp": 207,
+            "summit_abs_bp": 6753776,
+            "peak_name": ".",
+            "signal_value": 277.7601,
+            "w_scaled_x100": 27776,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr12",
+            "start_bp": 6752890,
+            "end_bp": 6753745,
+            "length_bp": 855,
+            "summit_abs_bp": 6753234,
+            "peak_name": ".",
+            "signal_value": 210.81924,
+            "w_scaled_x100": 21082,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 6753185,
+            "overlap_end_bp": 6753661,
+            "overlap_bp": 476
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 6753665,
+            "overlap_end_bp": 6753787,
+            "overlap_bp": 122
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 6753665,
+            "overlap_end_bp": 6753745,
+            "overlap_bp": 80
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 6752890,
+            "overlap_end_bp": 6753661,
+            "overlap_bp": 771
+          }
+        ]
+      },
+      {
+        "rank": 24,
+        "chrom": "chr12",
+        "total_signal_x100": 55072,
+        "total_signal_sum": 550.71964,
+        "common_intersection_empty": true,
+        "max_start_bp": 45990650,
+        "min_end_bp": 45990618,
+        "helly_disjoint_gap_bp": 32,
+        "locus_span_bp": 2504,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr12",
+            "start_bp": 45988361,
+            "end_bp": 45990618,
+            "length_bp": 2257,
+            "summit_abs_bp": 45989361,
+            "peak_name": "Peak_8220",
+            "signal_value": 11.9933,
+            "w_scaled_x100": 1199,
+            "neg_log10_pval": 32.21243,
+            "neg_log10_qval": 29.14687
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr12",
+            "start_bp": 45989542,
+            "end_bp": 45990653,
+            "length_bp": 1111,
+            "summit_abs_bp": 45990430,
+            "peak_name": "Peak_2971",
+            "signal_value": 35.07772,
+            "w_scaled_x100": 3508,
+            "neg_log10_pval": 105.66854,
+            "neg_log10_qval": 101.99577
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr12",
+            "start_bp": 45990650,
+            "end_bp": 45990865,
+            "length_bp": 215,
+            "summit_abs_bp": 45990756,
+            "peak_name": ".",
+            "signal_value": 316.2591,
+            "w_scaled_x100": 31626,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr12",
+            "start_bp": 45990206,
+            "end_bp": 45990719,
+            "length_bp": 513,
+            "summit_abs_bp": 45990535,
+            "peak_name": ".",
+            "signal_value": 187.38952,
+            "w_scaled_x100": 18739,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 45989542,
+            "overlap_end_bp": 45990618,
+            "overlap_bp": 1076
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 45990650,
+            "overlap_end_bp": 45990653,
+            "overlap_bp": 3
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 45990650,
+            "overlap_end_bp": 45990719,
+            "overlap_bp": 69
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 45990206,
+            "overlap_end_bp": 45990618,
+            "overlap_bp": 412
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "chrom": "chr6",
+        "total_signal_x100": 54999,
+        "total_signal_sum": 549.9858,
+        "common_intersection_empty": true,
+        "max_start_bp": 34392761,
+        "min_end_bp": 34392608,
+        "helly_disjoint_gap_bp": 153,
+        "locus_span_bp": 2244,
+        "nodes": [
+          {
+            "role_id": 0,
+            "rel5_id": 0,
+            "mark": "H3K4me3",
+            "accession": "ENCFF860DEC",
+            "chrom": "chr6",
+            "start_bp": 34390707,
+            "end_bp": 34392608,
+            "length_bp": 1901,
+            "summit_abs_bp": 34391335,
+            "peak_name": "Peak_1939",
+            "signal_value": 16.13724,
+            "w_scaled_x100": 1614,
+            "neg_log10_pval": 57.80549,
+            "neg_log10_qval": 53.77193
+          },
+          {
+            "role_id": 1,
+            "rel5_id": 1,
+            "mark": "H3K27ac",
+            "accession": "ENCFF240QQW",
+            "chrom": "chr6",
+            "start_bp": 34391541,
+            "end_bp": 34392777,
+            "length_bp": 1236,
+            "summit_abs_bp": 34392270,
+            "peak_name": "Peak_7546",
+            "signal_value": 21.30995,
+            "w_scaled_x100": 2131,
+            "neg_log10_pval": 55.29171,
+            "neg_log10_qval": 52.1616
+          },
+          {
+            "role_id": 2,
+            "rel5_id": 2,
+            "mark": "CTCF",
+            "accession": "ENCFF660GHM",
+            "chrom": "chr6",
+            "start_bp": 34392761,
+            "end_bp": 34392951,
+            "length_bp": 190,
+            "summit_abs_bp": 34392870,
+            "peak_name": ".",
+            "signal_value": 252.98017,
+            "w_scaled_x100": 25298,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.97158
+          },
+          {
+            "role_id": 3,
+            "rel5_id": 3,
+            "mark": "POLR2A",
+            "accession": "ENCFF634JRD",
+            "chrom": "chr6",
+            "start_bp": 34392333,
+            "end_bp": 34392835,
+            "length_bp": 502,
+            "summit_abs_bp": 34392624,
+            "peak_name": ".",
+            "signal_value": 259.55844,
+            "w_scaled_x100": 25956,
+            "neg_log10_pval": -1.0,
+            "neg_log10_qval": 4.78067
+          }
+        ],
+        "cycle_edges": [
+          {
+            "edge": "H3K4me3--H3K27ac",
+            "overlap_start_bp": 34391541,
+            "overlap_end_bp": 34392608,
+            "overlap_bp": 1067
+          },
+          {
+            "edge": "H3K27ac--CTCF",
+            "overlap_start_bp": 34392761,
+            "overlap_end_bp": 34392777,
+            "overlap_bp": 16
+          },
+          {
+            "edge": "CTCF--POLR2A",
+            "overlap_start_bp": 34392761,
+            "overlap_end_bp": 34392835,
+            "overlap_bp": 74
+          },
+          {
+            "edge": "POLR2A--H3K4me3",
+            "overlap_start_bp": 34392333,
+            "overlap_end_bp": 34392608,
+            "overlap_bp": 275
+          }
+        ]
+      }
+    ]
+  }
+}

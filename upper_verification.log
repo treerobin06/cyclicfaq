@@ -1,0 +1,10 @@
+[UNIT-TIE-NEG] Identical [0,2) + -2e17 BigInt/Trop/Nat/PCM: fails=0/340
+[UNIT-ADVERSARIAL] Adversarial counterexamples + empty/skewed/INT32_MIN: fails=0/87
+[V3-OPEN1..5] Open #1..#5 O(N log N) BigInt+Trop+Nat+PCM: fails=0/2590
+[V3-MARG1..4] Cut-vertex marginalizers (K3..K5, C4, K4-e): fails=0/1660
+[V3-BCT1..4] Block-cut tree composites (incl 10v 4-block): fails=0/900
+[V3-BCT-MULTIHOP-CIRCUIT] Depth-3 chain BCT + Theorem 3A CircuitSR K_{2,3}+K2/W4+K2/Open4: fails=0/484
+[V3-COGR1..4] Canonical cotree edge-depth 5/5/4/4 O(N log N) cographs: fails=0/1240
+[V3-GEN-COGR] Conditional Cograph CDQ Solver (k<=19, 10 depth 3..7 + tiny): fails=0/1960
+[V3-CDQ-K24-REPRO] Adversarial K24 fallback exactness (fallbacks=28): fails=0/4
+[SUMMARY] total_trials=9265 total_failures=0 half_split_fallbacks=0

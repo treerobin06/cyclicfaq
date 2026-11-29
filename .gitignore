@@ -1,0 +1,7 @@
+*.o
+build/
+*.gbin
+*.dylib
+*.bed.gz
+__pycache__/
+*.pyc

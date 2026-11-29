@@ -1,0 +1,33 @@
+{
+  "hardware_platform": "Intel(R) Xeon(R) Platinum 8481C (16 pinned NUMA-0 physical cores)",
+  "cpu_brand": "Intel(R) Xeon(R) Platinum 8481C",
+  "l3_cache": "210 MiB (2 instances)",
+  "numa_node": 0,
+  "num_cores": 16,
+  "numa_memory_policy": "container_first_touch_local",
+  "selected_cores": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+  "pin_command": "taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+  "core_idle_pct": {
+    "1": 99.5,
+    "2": 99.5,
+    "3": 99.5,
+    "4": 100.0,
+    "5": 99.5,
+    "6": 99.5,
+    "7": 100.0,
+    "8": 100.0,
+    "9": 100.0,
+    "10": 100.0,
+    "11": 100.0,
+    "12": 100.0,
+    "13": 100.0,
+    "14": 99.5,
+    "15": 99.5,
+    "16": 100.0
+  },
+  "min_selected_idle_pct": 99.5,
+  "all_selected_ge_95_idle": true,
+  "clean_for_timed_benchmarks": true,
+  "available_mem_mib": 700772,
+  "ts_epoch_s": 1795917660.4906533
+}

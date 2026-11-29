@@ -1,0 +1,1110 @@
+{
+  "mode": "cwedge_sensitivity_xeon_1t",
+  "hardware_platform": "Intel(R) Xeon(R) Platinum 8481C (16 pinned NUMA-0 physical cores)",
+  "pinned_core": 2,
+  "fixed_params": {
+    "n_min": 128,
+    "c_opp": 0.64,
+    "c_pure": 1.875
+  },
+  "c_wedge_grid": [
+    0.5,
+    1.0,
+    1.2,
+    2.0,
+    3.0
+  ],
+  "captured_utc": "2026-11-29T04:06:45Z",
+  "runs": {
+    "0.5": {
+      "c_wedge": 0.5,
+      "physical_monotonic_le_c_pure": true,
+      "geomean_vs_best10": 1.2807,
+      "wins_vs_best10": 10,
+      "geomean_vs_opprank_gs": 1.4848,
+      "wins_vs_opprank_gs": 13,
+      "total_workloads": 23,
+      "per_workload": {
+        "BORG-W1_dyn_cellwide": {
+          "wall_ms_per_iter": 9.897,
+          "best10_1t_ms": 17.792,
+          "opp_rank_gs_1t_ms": 17.927,
+          "speedup_vs_best10": 1.7977,
+          "speedup_vs_opprank_gs": 1.8114,
+          "c4_hash": "13927823972403099088",
+          "trop_hash": "11115268712725750677"
+        },
+        "BORG-W2_dyn_by_hw_tier": {
+          "wall_ms_per_iter": 10.103,
+          "best10_1t_ms": 11.807,
+          "opp_rank_gs_1t_ms": 11.899,
+          "speedup_vs_best10": 1.1687,
+          "speedup_vs_opprank_gs": 1.1778,
+          "c4_hash": "17224040790885358667",
+          "trop_hash": "9070426467829603814"
+        },
+        "BORG-W3_dyn_by_job": {
+          "wall_ms_per_iter": 1.22,
+          "best10_1t_ms": 0.713,
+          "opp_rank_gs_1t_ms": 0.938,
+          "speedup_vs_best10": 0.5844,
+          "speedup_vs_opprank_gs": 0.7689,
+          "c4_hash": "7787491393276662968",
+          "trop_hash": "1634751482225239733"
+        },
+        "BORG-W4_all_by_machine": {
+          "wall_ms_per_iter": 2.164,
+          "best10_1t_ms": 2.536,
+          "opp_rank_gs_1t_ms": 4.948,
+          "speedup_vs_best10": 1.1719,
+          "speedup_vs_opprank_gs": 2.2865,
+          "c4_hash": "4028429986499394206",
+          "trop_hash": "9141182117068506658"
+        },
+        "BTS-W1_1d_by_carrier": {
+          "wall_ms_per_iter": 11.499,
+          "best10_1t_ms": 10.169,
+          "opp_rank_gs_1t_ms": 10.742,
+          "speedup_vs_best10": 0.8843,
+          "speedup_vs_opprank_gs": 0.9342,
+          "c4_hash": "7691295959228387801",
+          "trop_hash": "7440270395607199027"
+        },
+        "BTS-W2_7d_by_carrier": {
+          "wall_ms_per_iter": 94.738,
+          "best10_1t_ms": 177.911,
+          "opp_rank_gs_1t_ms": 177.911,
+          "speedup_vs_best10": 1.8779,
+          "speedup_vs_opprank_gs": 1.8779,
+          "c4_hash": "7658181017924983900",
+          "trop_hash": "14952670230350887319"
+        },
+        "BTS-W3_7d_by_origin": {
+          "wall_ms_per_iter": 46.014,
+          "best10_1t_ms": 36.192,
+          "opp_rank_gs_1t_ms": 38.346,
+          "speedup_vs_best10": 0.7865,
+          "speedup_vs_opprank_gs": 0.8334,
+          "c4_hash": "10811531301638766716",
+          "trop_hash": "11215815498602882536"
+        },
+        "BTS-W4_7d_by_carrier_origin": {
+          "wall_ms_per_iter": 14.92,
+          "best10_1t_ms": 11.791,
+          "opp_rank_gs_1t_ms": 16.684,
+          "speedup_vs_best10": 0.7903,
+          "speedup_vs_opprank_gs": 1.1182,
+          "c4_hash": "9012659301269161633",
+          "trop_hash": "1921734752465708410"
+        },
+        "BTS-W5_1mo_delayed15_by_carrier": {
+          "wall_ms_per_iter": 134.337,
+          "best10_1t_ms": 302.527,
+          "opp_rank_gs_1t_ms": 302.527,
+          "speedup_vs_best10": 2.252,
+          "speedup_vs_opprank_gs": 2.252,
+          "c4_hash": "15798246787207874631",
+          "trop_hash": "1892969285699019674"
+        },
+        "BTS-W6_1mo_delayed15_citywide": {
+          "wall_ms_per_iter": 189.796,
+          "best10_1t_ms": 2455.408,
+          "opp_rank_gs_1t_ms": 2463.272,
+          "speedup_vs_best10": 12.9371,
+          "speedup_vs_opprank_gs": 12.9785,
+          "c4_hash": "12779322710556818218",
+          "trop_hash": "11122809163472021715"
+        },
+        "ENCODE-W1_k562_by_chrom": {
+          "wall_ms_per_iter": 8.955,
+          "best10_1t_ms": 9.258,
+          "opp_rank_gs_1t_ms": 10.709,
+          "speedup_vs_best10": 1.0338,
+          "speedup_vs_opprank_gs": 1.1959,
+          "c4_hash": "16618355694498102610",
+          "trop_hash": "17146043230652614779"
+        },
+        "ENCODE-W2_k562_genome": {
+          "wall_ms_per_iter": 13.741,
+          "best10_1t_ms": 12.187,
+          "opp_rank_gs_1t_ms": 13.733,
+          "speedup_vs_best10": 0.8869,
+          "speedup_vs_opprank_gs": 0.9994,
+          "c4_hash": "7307416190209468595",
+          "trop_hash": "11160313505110298925"
+        },
+        "ENCODE-W3_k562_cis50kb": {
+          "wall_ms_per_iter": 64.268,
+          "best10_1t_ms": 32.768,
+          "opp_rank_gs_1t_ms": 42.684,
+          "speedup_vs_best10": 0.5099,
+          "speedup_vs_opprank_gs": 0.6642,
+          "c4_hash": "10175703863912986288",
+          "trop_hash": "7038427735517272103"
+        },
+        "ENCODE-W4_k562_tad500kb": {
+          "wall_ms_per_iter": 59.593,
+          "best10_1t_ms": 45.561,
+          "opp_rank_gs_1t_ms": 45.561,
+          "speedup_vs_best10": 0.7645,
+          "speedup_vs_opprank_gs": 0.7645,
+          "c4_hash": "6940504548071034802",
+          "trop_hash": "12940801780063394394"
+        },
+        "ENCODE-W5_k562_cohesin_tad250kb": {
+          "wall_ms_per_iter": 104.051,
+          "best10_1t_ms": 92.514,
+          "opp_rank_gs_1t_ms": 92.514,
+          "speedup_vs_best10": 0.8891,
+          "speedup_vs_opprank_gs": 0.8891,
+          "c4_hash": "13666603095502154214",
+          "trop_hash": "4162822977396328626"
+        },
+        "TLC-W1_1d_by_PU": {
+          "wall_ms_per_iter": 120.825,
+          "best10_1t_ms": 70.583,
+          "opp_rank_gs_1t_ms": 70.583,
+          "speedup_vs_best10": 0.5842,
+          "speedup_vs_opprank_gs": 0.5842,
+          "c4_hash": "14654646707917560084",
+          "trop_hash": "12587484615670150505"
+        },
+        "TLC-W2_1d_peak_by_PU": {
+          "wall_ms_per_iter": 12.655,
+          "best10_1t_ms": 7.732,
+          "opp_rank_gs_1t_ms": 9.384,
+          "speedup_vs_best10": 0.611,
+          "speedup_vs_opprank_gs": 0.7415,
+          "c4_hash": "16024561544630240942",
+          "trop_hash": "13600547335526287094"
+        },
+        "TLC-W3_1d_by_PU_DO": {
+          "wall_ms_per_iter": 1.649,
+          "best10_1t_ms": 1.361,
+          "opp_rank_gs_1t_ms": 2.525,
+          "speedup_vs_best10": 0.8253,
+          "speedup_vs_opprank_gs": 1.5312,
+          "c4_hash": "114967982467626878",
+          "trop_hash": "10547343520803671833"
+        },
+        "TLC-W4_1d_peak_citywide": {
+          "wall_ms_per_iter": 26.947,
+          "best10_1t_ms": 130.753,
+          "opp_rank_gs_1t_ms": 131.529,
+          "speedup_vs_best10": 4.8522,
+          "speedup_vs_opprank_gs": 4.881,
+          "c4_hash": "1767317553801743063",
+          "trop_hash": "11067452051526482498"
+        },
+        "TLC-W5_1mo_airport_by_day": {
+          "wall_ms_per_iter": 226.091,
+          "best10_1t_ms": 173.158,
+          "opp_rank_gs_1t_ms": 173.158,
+          "speedup_vs_best10": 0.7659,
+          "speedup_vs_opprank_gs": 0.7659,
+          "c4_hash": "15962359574258203160",
+          "trop_hash": "13558958986739031052"
+        },
+        "TLC-W6_7d_by_PU": {
+          "wall_ms_per_iter": 814.498,
+          "best10_1t_ms": 877.344,
+          "opp_rank_gs_1t_ms": 1062.051,
+          "speedup_vs_best10": 1.0772,
+          "speedup_vs_opprank_gs": 1.3039,
+          "c4_hash": "10353289281037152187",
+          "trop_hash": "10277584196392687625"
+        },
+        "TLC-W7_1d_citywide": {
+          "wall_ms_per_iter": 152.04,
+          "best10_1t_ms": 2940.243,
+          "opp_rank_gs_1t_ms": 2951.893,
+          "speedup_vs_best10": 19.3386,
+          "speedup_vs_opprank_gs": 19.4152,
+          "c4_hash": "556848160169984155",
+          "trop_hash": "11187136091280506270"
+        },
+        "TLC-W8_3wk_by_PU": {
+          "wall_ms_per_iter": 2306.938,
+          "best10_1t_ms": 2176.327,
+          "opp_rank_gs_1t_ms": 3377.199,
+          "speedup_vs_best10": 0.9434,
+          "speedup_vs_opprank_gs": 1.4639,
+          "c4_hash": "4666551711453918347",
+          "trop_hash": "5445998278964792532"
+        }
+      }
+    },
+    "1.0": {
+      "c_wedge": 1.0,
+      "physical_monotonic_le_c_pure": true,
+      "geomean_vs_best10": 1.3537,
+      "wins_vs_best10": 11,
+      "geomean_vs_opprank_gs": 1.5695,
+      "wins_vs_opprank_gs": 15,
+      "total_workloads": 23,
+      "per_workload": {
+        "BORG-W1_dyn_cellwide": {
+          "wall_ms_per_iter": 10.23,
+          "best10_1t_ms": 17.792,
+          "opp_rank_gs_1t_ms": 17.927,
+          "speedup_vs_best10": 1.7392,
+          "speedup_vs_opprank_gs": 1.7524,
+          "c4_hash": "13927823972403099088",
+          "trop_hash": "11115268712725750677"
+        },
+        "BORG-W2_dyn_by_hw_tier": {
+          "wall_ms_per_iter": 10.125,
+          "best10_1t_ms": 11.807,
+          "opp_rank_gs_1t_ms": 11.899,
+          "speedup_vs_best10": 1.1661,
+          "speedup_vs_opprank_gs": 1.1752,
+          "c4_hash": "17224040790885358667",
+          "trop_hash": "9070426467829603814"
+        },
+        "BORG-W3_dyn_by_job": {
+          "wall_ms_per_iter": 0.901,
+          "best10_1t_ms": 0.713,
+          "opp_rank_gs_1t_ms": 0.938,
+          "speedup_vs_best10": 0.7913,
+          "speedup_vs_opprank_gs": 1.0411,
+          "c4_hash": "7787491393276662968",
+          "trop_hash": "1634751482225239733"
+        },
+        "BORG-W4_all_by_machine": {
+          "wall_ms_per_iter": 2.226,
+          "best10_1t_ms": 2.536,
+          "opp_rank_gs_1t_ms": 4.948,
+          "speedup_vs_best10": 1.1393,
+          "speedup_vs_opprank_gs": 2.2228,
+          "c4_hash": "4028429986499394206",
+          "trop_hash": "9141182117068506658"
+        },
+        "BTS-W1_1d_by_carrier": {
+          "wall_ms_per_iter": 11.463,
+          "best10_1t_ms": 10.169,
+          "opp_rank_gs_1t_ms": 10.742,
+          "speedup_vs_best10": 0.8871,
+          "speedup_vs_opprank_gs": 0.9371,
+          "c4_hash": "7691295959228387801",
+          "trop_hash": "7440270395607199027"
+        },
+        "BTS-W2_7d_by_carrier": {
+          "wall_ms_per_iter": 93.848,
+          "best10_1t_ms": 177.911,
+          "opp_rank_gs_1t_ms": 177.911,
+          "speedup_vs_best10": 1.8957,
+          "speedup_vs_opprank_gs": 1.8957,
+          "c4_hash": "7658181017924983900",
+          "trop_hash": "14952670230350887319"
+        },
+        "BTS-W3_7d_by_origin": {
+          "wall_ms_per_iter": 42.18,
+          "best10_1t_ms": 36.192,
+          "opp_rank_gs_1t_ms": 38.346,
+          "speedup_vs_best10": 0.858,
+          "speedup_vs_opprank_gs": 0.9091,
+          "c4_hash": "10811531301638766716",
+          "trop_hash": "11215815498602882536"
+        },
+        "BTS-W4_7d_by_carrier_origin": {
+          "wall_ms_per_iter": 14.044,
+          "best10_1t_ms": 11.791,
+          "opp_rank_gs_1t_ms": 16.684,
+          "speedup_vs_best10": 0.8396,
+          "speedup_vs_opprank_gs": 1.188,
+          "c4_hash": "9012659301269161633",
+          "trop_hash": "1921734752465708410"
+        },
+        "BTS-W5_1mo_delayed15_by_carrier": {
+          "wall_ms_per_iter": 130.093,
+          "best10_1t_ms": 302.527,
+          "opp_rank_gs_1t_ms": 302.527,
+          "speedup_vs_best10": 2.3255,
+          "speedup_vs_opprank_gs": 2.3255,
+          "c4_hash": "15798246787207874631",
+          "trop_hash": "1892969285699019674"
+        },
+        "BTS-W6_1mo_delayed15_citywide": {
+          "wall_ms_per_iter": 186.71,
+          "best10_1t_ms": 2455.408,
+          "opp_rank_gs_1t_ms": 2463.272,
+          "speedup_vs_best10": 13.1509,
+          "speedup_vs_opprank_gs": 13.193,
+          "c4_hash": "12779322710556818218",
+          "trop_hash": "11122809163472021715"
+        },
+        "ENCODE-W1_k562_by_chrom": {
+          "wall_ms_per_iter": 8.952,
+          "best10_1t_ms": 9.258,
+          "opp_rank_gs_1t_ms": 10.709,
+          "speedup_vs_best10": 1.0342,
+          "speedup_vs_opprank_gs": 1.1963,
+          "c4_hash": "16618355694498102610",
+          "trop_hash": "17146043230652614779"
+        },
+        "ENCODE-W2_k562_genome": {
+          "wall_ms_per_iter": 15.495,
+          "best10_1t_ms": 12.187,
+          "opp_rank_gs_1t_ms": 13.733,
+          "speedup_vs_best10": 0.7865,
+          "speedup_vs_opprank_gs": 0.8863,
+          "c4_hash": "7307416190209468595",
+          "trop_hash": "11160313505110298925"
+        },
+        "ENCODE-W3_k562_cis50kb": {
+          "wall_ms_per_iter": 44.913,
+          "best10_1t_ms": 32.768,
+          "opp_rank_gs_1t_ms": 42.684,
+          "speedup_vs_best10": 0.7296,
+          "speedup_vs_opprank_gs": 0.9504,
+          "c4_hash": "10175703863912986288",
+          "trop_hash": "7038427735517272103"
+        },
+        "ENCODE-W4_k562_tad500kb": {
+          "wall_ms_per_iter": 71.562,
+          "best10_1t_ms": 45.561,
+          "opp_rank_gs_1t_ms": 45.561,
+          "speedup_vs_best10": 0.6367,
+          "speedup_vs_opprank_gs": 0.6367,
+          "c4_hash": "6940504548071034802",
+          "trop_hash": "12940801780063394394"
+        },
+        "ENCODE-W5_k562_cohesin_tad250kb": {
+          "wall_ms_per_iter": 103.269,
+          "best10_1t_ms": 92.514,
+          "opp_rank_gs_1t_ms": 92.514,
+          "speedup_vs_best10": 0.8959,
+          "speedup_vs_opprank_gs": 0.8959,
+          "c4_hash": "13666603095502154214",
+          "trop_hash": "4162822977396328626"
+        },
+        "TLC-W1_1d_by_PU": {
+          "wall_ms_per_iter": 103.993,
+          "best10_1t_ms": 70.583,
+          "opp_rank_gs_1t_ms": 70.583,
+          "speedup_vs_best10": 0.6787,
+          "speedup_vs_opprank_gs": 0.6787,
+          "c4_hash": "14654646707917560084",
+          "trop_hash": "12587484615670150505"
+        },
+        "TLC-W2_1d_peak_by_PU": {
+          "wall_ms_per_iter": 9.241,
+          "best10_1t_ms": 7.732,
+          "opp_rank_gs_1t_ms": 9.384,
+          "speedup_vs_best10": 0.8367,
+          "speedup_vs_opprank_gs": 1.0155,
+          "c4_hash": "16024561544630240942",
+          "trop_hash": "13600547335526287094"
+        },
+        "TLC-W3_1d_by_PU_DO": {
+          "wall_ms_per_iter": 1.625,
+          "best10_1t_ms": 1.361,
+          "opp_rank_gs_1t_ms": 2.525,
+          "speedup_vs_best10": 0.8375,
+          "speedup_vs_opprank_gs": 1.5538,
+          "c4_hash": "114967982467626878",
+          "trop_hash": "10547343520803671833"
+        },
+        "TLC-W4_1d_peak_citywide": {
+          "wall_ms_per_iter": 27.265,
+          "best10_1t_ms": 130.753,
+          "opp_rank_gs_1t_ms": 131.529,
+          "speedup_vs_best10": 4.7956,
+          "speedup_vs_opprank_gs": 4.8241,
+          "c4_hash": "1767317553801743063",
+          "trop_hash": "11067452051526482498"
+        },
+        "TLC-W5_1mo_airport_by_day": {
+          "wall_ms_per_iter": 222.293,
+          "best10_1t_ms": 173.158,
+          "opp_rank_gs_1t_ms": 173.158,
+          "speedup_vs_best10": 0.779,
+          "speedup_vs_opprank_gs": 0.779,
+          "c4_hash": "15962359574258203160",
+          "trop_hash": "13558958986739031052"
+        },
+        "TLC-W6_7d_by_PU": {
+          "wall_ms_per_iter": 727.222,
+          "best10_1t_ms": 877.344,
+          "opp_rank_gs_1t_ms": 1062.051,
+          "speedup_vs_best10": 1.2064,
+          "speedup_vs_opprank_gs": 1.4604,
+          "c4_hash": "10353289281037152187",
+          "trop_hash": "10277584196392687625"
+        },
+        "TLC-W7_1d_citywide": {
+          "wall_ms_per_iter": 150.472,
+          "best10_1t_ms": 2940.243,
+          "opp_rank_gs_1t_ms": 2951.893,
+          "speedup_vs_best10": 19.5401,
+          "speedup_vs_opprank_gs": 19.6176,
+          "c4_hash": "556848160169984155",
+          "trop_hash": "11187136091280506270"
+        },
+        "TLC-W8_3wk_by_PU": {
+          "wall_ms_per_iter": 1973.682,
+          "best10_1t_ms": 2176.327,
+          "opp_rank_gs_1t_ms": 3377.199,
+          "speedup_vs_best10": 1.1027,
+          "speedup_vs_opprank_gs": 1.7111,
+          "c4_hash": "4666551711453918347",
+          "trop_hash": "5445998278964792532"
+        }
+      }
+    },
+    "1.2": {
+      "c_wedge": 1.2,
+      "physical_monotonic_le_c_pure": true,
+      "geomean_vs_best10": 1.3867,
+      "wins_vs_best10": 11,
+      "geomean_vs_opprank_gs": 1.6077,
+      "wins_vs_opprank_gs": 16,
+      "total_workloads": 23,
+      "per_workload": {
+        "BORG-W1_dyn_cellwide": {
+          "wall_ms_per_iter": 9.734,
+          "best10_1t_ms": 17.792,
+          "opp_rank_gs_1t_ms": 17.927,
+          "speedup_vs_best10": 1.8278,
+          "speedup_vs_opprank_gs": 1.8417,
+          "c4_hash": "13927823972403099088",
+          "trop_hash": "11115268712725750677"
+        },
+        "BORG-W2_dyn_by_hw_tier": {
+          "wall_ms_per_iter": 10.079,
+          "best10_1t_ms": 11.807,
+          "opp_rank_gs_1t_ms": 11.899,
+          "speedup_vs_best10": 1.1714,
+          "speedup_vs_opprank_gs": 1.1806,
+          "c4_hash": "17224040790885358667",
+          "trop_hash": "9070426467829603814"
+        },
+        "BORG-W3_dyn_by_job": {
+          "wall_ms_per_iter": 0.887,
+          "best10_1t_ms": 0.713,
+          "opp_rank_gs_1t_ms": 0.938,
+          "speedup_vs_best10": 0.8038,
+          "speedup_vs_opprank_gs": 1.0575,
+          "c4_hash": "7787491393276662968",
+          "trop_hash": "1634751482225239733"
+        },
+        "BORG-W4_all_by_machine": {
+          "wall_ms_per_iter": 2.132,
+          "best10_1t_ms": 2.536,
+          "opp_rank_gs_1t_ms": 4.948,
+          "speedup_vs_best10": 1.1895,
+          "speedup_vs_opprank_gs": 2.3208,
+          "c4_hash": "4028429986499394206",
+          "trop_hash": "9141182117068506658"
+        },
+        "BTS-W1_1d_by_carrier": {
+          "wall_ms_per_iter": 11.459,
+          "best10_1t_ms": 10.169,
+          "opp_rank_gs_1t_ms": 10.742,
+          "speedup_vs_best10": 0.8874,
+          "speedup_vs_opprank_gs": 0.9374,
+          "c4_hash": "7691295959228387801",
+          "trop_hash": "7440270395607199027"
+        },
+        "BTS-W2_7d_by_carrier": {
+          "wall_ms_per_iter": 93.128,
+          "best10_1t_ms": 177.911,
+          "opp_rank_gs_1t_ms": 177.911,
+          "speedup_vs_best10": 1.9104,
+          "speedup_vs_opprank_gs": 1.9104,
+          "c4_hash": "7658181017924983900",
+          "trop_hash": "14952670230350887319"
+        },
+        "BTS-W3_7d_by_origin": {
+          "wall_ms_per_iter": 41.48,
+          "best10_1t_ms": 36.192,
+          "opp_rank_gs_1t_ms": 38.346,
+          "speedup_vs_best10": 0.8725,
+          "speedup_vs_opprank_gs": 0.9244,
+          "c4_hash": "10811531301638766716",
+          "trop_hash": "11215815498602882536"
+        },
+        "BTS-W4_7d_by_carrier_origin": {
+          "wall_ms_per_iter": 14.387,
+          "best10_1t_ms": 11.791,
+          "opp_rank_gs_1t_ms": 16.684,
+          "speedup_vs_best10": 0.8196,
+          "speedup_vs_opprank_gs": 1.1597,
+          "c4_hash": "9012659301269161633",
+          "trop_hash": "1921734752465708410"
+        },
+        "BTS-W5_1mo_delayed15_by_carrier": {
+          "wall_ms_per_iter": 128.784,
+          "best10_1t_ms": 302.527,
+          "opp_rank_gs_1t_ms": 302.527,
+          "speedup_vs_best10": 2.3491,
+          "speedup_vs_opprank_gs": 2.3491,
+          "c4_hash": "15798246787207874631",
+          "trop_hash": "1892969285699019674"
+        },
+        "BTS-W6_1mo_delayed15_citywide": {
+          "wall_ms_per_iter": 188.603,
+          "best10_1t_ms": 2455.408,
+          "opp_rank_gs_1t_ms": 2463.272,
+          "speedup_vs_best10": 13.0189,
+          "speedup_vs_opprank_gs": 13.0606,
+          "c4_hash": "12779322710556818218",
+          "trop_hash": "11122809163472021715"
+        },
+        "ENCODE-W1_k562_by_chrom": {
+          "wall_ms_per_iter": 9.113,
+          "best10_1t_ms": 9.258,
+          "opp_rank_gs_1t_ms": 10.709,
+          "speedup_vs_best10": 1.0159,
+          "speedup_vs_opprank_gs": 1.1751,
+          "c4_hash": "16618355694498102610",
+          "trop_hash": "17146043230652614779"
+        },
+        "ENCODE-W2_k562_genome": {
+          "wall_ms_per_iter": 13.691,
+          "best10_1t_ms": 12.187,
+          "opp_rank_gs_1t_ms": 13.733,
+          "speedup_vs_best10": 0.8901,
+          "speedup_vs_opprank_gs": 1.0031,
+          "c4_hash": "7307416190209468595",
+          "trop_hash": "11160313505110298925"
+        },
+        "ENCODE-W3_k562_cis50kb": {
+          "wall_ms_per_iter": 44.408,
+          "best10_1t_ms": 32.768,
+          "opp_rank_gs_1t_ms": 42.684,
+          "speedup_vs_best10": 0.7379,
+          "speedup_vs_opprank_gs": 0.9612,
+          "c4_hash": "10175703863912986288",
+          "trop_hash": "7038427735517272103"
+        },
+        "ENCODE-W4_k562_tad500kb": {
+          "wall_ms_per_iter": 58.514,
+          "best10_1t_ms": 45.561,
+          "opp_rank_gs_1t_ms": 45.561,
+          "speedup_vs_best10": 0.7786,
+          "speedup_vs_opprank_gs": 0.7786,
+          "c4_hash": "6940504548071034802",
+          "trop_hash": "12940801780063394394"
+        },
+        "ENCODE-W5_k562_cohesin_tad250kb": {
+          "wall_ms_per_iter": 102.28,
+          "best10_1t_ms": 92.514,
+          "opp_rank_gs_1t_ms": 92.514,
+          "speedup_vs_best10": 0.9045,
+          "speedup_vs_opprank_gs": 0.9045,
+          "c4_hash": "13666603095502154214",
+          "trop_hash": "4162822977396328626"
+        },
+        "TLC-W1_1d_by_PU": {
+          "wall_ms_per_iter": 98.136,
+          "best10_1t_ms": 70.583,
+          "opp_rank_gs_1t_ms": 70.583,
+          "speedup_vs_best10": 0.7192,
+          "speedup_vs_opprank_gs": 0.7192,
+          "c4_hash": "14654646707917560084",
+          "trop_hash": "12587484615670150505"
+        },
+        "TLC-W2_1d_peak_by_PU": {
+          "wall_ms_per_iter": 9.103,
+          "best10_1t_ms": 7.732,
+          "opp_rank_gs_1t_ms": 9.384,
+          "speedup_vs_best10": 0.8494,
+          "speedup_vs_opprank_gs": 1.0309,
+          "c4_hash": "16024561544630240942",
+          "trop_hash": "13600547335526287094"
+        },
+        "TLC-W3_1d_by_PU_DO": {
+          "wall_ms_per_iter": 1.677,
+          "best10_1t_ms": 1.361,
+          "opp_rank_gs_1t_ms": 2.525,
+          "speedup_vs_best10": 0.8116,
+          "speedup_vs_opprank_gs": 1.5057,
+          "c4_hash": "114967982467626878",
+          "trop_hash": "10547343520803671833"
+        },
+        "TLC-W4_1d_peak_citywide": {
+          "wall_ms_per_iter": 28.238,
+          "best10_1t_ms": 130.753,
+          "opp_rank_gs_1t_ms": 131.529,
+          "speedup_vs_best10": 4.6304,
+          "speedup_vs_opprank_gs": 4.6579,
+          "c4_hash": "1767317553801743063",
+          "trop_hash": "11067452051526482498"
+        },
+        "TLC-W5_1mo_airport_by_day": {
+          "wall_ms_per_iter": 222.543,
+          "best10_1t_ms": 173.158,
+          "opp_rank_gs_1t_ms": 173.158,
+          "speedup_vs_best10": 0.7781,
+          "speedup_vs_opprank_gs": 0.7781,
+          "c4_hash": "15962359574258203160",
+          "trop_hash": "13558958986739031052"
+        },
+        "TLC-W6_7d_by_PU": {
+          "wall_ms_per_iter": 682.788,
+          "best10_1t_ms": 877.344,
+          "opp_rank_gs_1t_ms": 1062.051,
+          "speedup_vs_best10": 1.2849,
+          "speedup_vs_opprank_gs": 1.5555,
+          "c4_hash": "10353289281037152187",
+          "trop_hash": "10277584196392687625"
+        },
+        "TLC-W7_1d_citywide": {
+          "wall_ms_per_iter": 150.348,
+          "best10_1t_ms": 2940.243,
+          "opp_rank_gs_1t_ms": 2951.893,
+          "speedup_vs_best10": 19.5562,
+          "speedup_vs_opprank_gs": 19.6337,
+          "c4_hash": "556848160169984155",
+          "trop_hash": "11187136091280506270"
+        },
+        "TLC-W8_3wk_by_PU": {
+          "wall_ms_per_iter": 1891.461,
+          "best10_1t_ms": 2176.327,
+          "opp_rank_gs_1t_ms": 3377.199,
+          "speedup_vs_best10": 1.1506,
+          "speedup_vs_opprank_gs": 1.7855,
+          "c4_hash": "4666551711453918347",
+          "trop_hash": "5445998278964792532"
+        }
+      }
+    },
+    "2.0": {
+      "c_wedge": 2.0,
+      "physical_monotonic_le_c_pure": false,
+      "geomean_vs_best10": 1.4163,
+      "wins_vs_best10": 11,
+      "geomean_vs_opprank_gs": 1.6421,
+      "wins_vs_opprank_gs": 17,
+      "total_workloads": 23,
+      "per_workload": {
+        "BORG-W1_dyn_cellwide": {
+          "wall_ms_per_iter": 9.72,
+          "best10_1t_ms": 17.792,
+          "opp_rank_gs_1t_ms": 17.927,
+          "speedup_vs_best10": 1.8305,
+          "speedup_vs_opprank_gs": 1.8443,
+          "c4_hash": "13927823972403099088",
+          "trop_hash": "11115268712725750677"
+        },
+        "BORG-W2_dyn_by_hw_tier": {
+          "wall_ms_per_iter": 10.057,
+          "best10_1t_ms": 11.807,
+          "opp_rank_gs_1t_ms": 11.899,
+          "speedup_vs_best10": 1.174,
+          "speedup_vs_opprank_gs": 1.1832,
+          "c4_hash": "17224040790885358667",
+          "trop_hash": "9070426467829603814"
+        },
+        "BORG-W3_dyn_by_job": {
+          "wall_ms_per_iter": 0.842,
+          "best10_1t_ms": 0.713,
+          "opp_rank_gs_1t_ms": 0.938,
+          "speedup_vs_best10": 0.8468,
+          "speedup_vs_opprank_gs": 1.114,
+          "c4_hash": "7787491393276662968",
+          "trop_hash": "1634751482225239733"
+        },
+        "BORG-W4_all_by_machine": {
+          "wall_ms_per_iter": 2.177,
+          "best10_1t_ms": 2.536,
+          "opp_rank_gs_1t_ms": 4.948,
+          "speedup_vs_best10": 1.1649,
+          "speedup_vs_opprank_gs": 2.2729,
+          "c4_hash": "4028429986499394206",
+          "trop_hash": "9141182117068506658"
+        },
+        "BTS-W1_1d_by_carrier": {
+          "wall_ms_per_iter": 11.369,
+          "best10_1t_ms": 10.169,
+          "opp_rank_gs_1t_ms": 10.742,
+          "speedup_vs_best10": 0.8944,
+          "speedup_vs_opprank_gs": 0.9449,
+          "c4_hash": "7691295959228387801",
+          "trop_hash": "7440270395607199027"
+        },
+        "BTS-W2_7d_by_carrier": {
+          "wall_ms_per_iter": 92.339,
+          "best10_1t_ms": 177.911,
+          "opp_rank_gs_1t_ms": 177.911,
+          "speedup_vs_best10": 1.9267,
+          "speedup_vs_opprank_gs": 1.9267,
+          "c4_hash": "7658181017924983900",
+          "trop_hash": "14952670230350887319"
+        },
+        "BTS-W3_7d_by_origin": {
+          "wall_ms_per_iter": 40.471,
+          "best10_1t_ms": 36.192,
+          "opp_rank_gs_1t_ms": 38.346,
+          "speedup_vs_best10": 0.8943,
+          "speedup_vs_opprank_gs": 0.9475,
+          "c4_hash": "10811531301638766716",
+          "trop_hash": "11215815498602882536"
+        },
+        "BTS-W4_7d_by_carrier_origin": {
+          "wall_ms_per_iter": 13.95,
+          "best10_1t_ms": 11.791,
+          "opp_rank_gs_1t_ms": 16.684,
+          "speedup_vs_best10": 0.8452,
+          "speedup_vs_opprank_gs": 1.196,
+          "c4_hash": "9012659301269161633",
+          "trop_hash": "1921734752465708410"
+        },
+        "BTS-W5_1mo_delayed15_by_carrier": {
+          "wall_ms_per_iter": 127.648,
+          "best10_1t_ms": 302.527,
+          "opp_rank_gs_1t_ms": 302.527,
+          "speedup_vs_best10": 2.37,
+          "speedup_vs_opprank_gs": 2.37,
+          "c4_hash": "15798246787207874631",
+          "trop_hash": "1892969285699019674"
+        },
+        "BTS-W6_1mo_delayed15_citywide": {
+          "wall_ms_per_iter": 185.401,
+          "best10_1t_ms": 2455.408,
+          "opp_rank_gs_1t_ms": 2463.272,
+          "speedup_vs_best10": 13.2438,
+          "speedup_vs_opprank_gs": 13.2862,
+          "c4_hash": "12779322710556818218",
+          "trop_hash": "11122809163472021715"
+        },
+        "ENCODE-W1_k562_by_chrom": {
+          "wall_ms_per_iter": 9.041,
+          "best10_1t_ms": 9.258,
+          "opp_rank_gs_1t_ms": 10.709,
+          "speedup_vs_best10": 1.024,
+          "speedup_vs_opprank_gs": 1.1845,
+          "c4_hash": "16618355694498102610",
+          "trop_hash": "17146043230652614779"
+        },
+        "ENCODE-W2_k562_genome": {
+          "wall_ms_per_iter": 13.65,
+          "best10_1t_ms": 12.187,
+          "opp_rank_gs_1t_ms": 13.733,
+          "speedup_vs_best10": 0.8928,
+          "speedup_vs_opprank_gs": 1.0061,
+          "c4_hash": "7307416190209468595",
+          "trop_hash": "11160313505110298925"
+        },
+        "ENCODE-W3_k562_cis50kb": {
+          "wall_ms_per_iter": 42.321,
+          "best10_1t_ms": 32.768,
+          "opp_rank_gs_1t_ms": 42.684,
+          "speedup_vs_best10": 0.7743,
+          "speedup_vs_opprank_gs": 1.0086,
+          "c4_hash": "10175703863912986288",
+          "trop_hash": "7038427735517272103"
+        },
+        "ENCODE-W4_k562_tad500kb": {
+          "wall_ms_per_iter": 58.762,
+          "best10_1t_ms": 45.561,
+          "opp_rank_gs_1t_ms": 45.561,
+          "speedup_vs_best10": 0.7753,
+          "speedup_vs_opprank_gs": 0.7753,
+          "c4_hash": "6940504548071034802",
+          "trop_hash": "12940801780063394394"
+        },
+        "ENCODE-W5_k562_cohesin_tad250kb": {
+          "wall_ms_per_iter": 101.028,
+          "best10_1t_ms": 92.514,
+          "opp_rank_gs_1t_ms": 92.514,
+          "speedup_vs_best10": 0.9157,
+          "speedup_vs_opprank_gs": 0.9157,
+          "c4_hash": "13666603095502154214",
+          "trop_hash": "4162822977396328626"
+        },
+        "TLC-W1_1d_by_PU": {
+          "wall_ms_per_iter": 91.064,
+          "best10_1t_ms": 70.583,
+          "opp_rank_gs_1t_ms": 70.583,
+          "speedup_vs_best10": 0.7751,
+          "speedup_vs_opprank_gs": 0.7751,
+          "c4_hash": "14654646707917560084",
+          "trop_hash": "12587484615670150505"
+        },
+        "TLC-W2_1d_peak_by_PU": {
+          "wall_ms_per_iter": 8.794,
+          "best10_1t_ms": 7.732,
+          "opp_rank_gs_1t_ms": 9.384,
+          "speedup_vs_best10": 0.8792,
+          "speedup_vs_opprank_gs": 1.0671,
+          "c4_hash": "16024561544630240942",
+          "trop_hash": "13600547335526287094"
+        },
+        "TLC-W3_1d_by_PU_DO": {
+          "wall_ms_per_iter": 1.636,
+          "best10_1t_ms": 1.361,
+          "opp_rank_gs_1t_ms": 2.525,
+          "speedup_vs_best10": 0.8319,
+          "speedup_vs_opprank_gs": 1.5434,
+          "c4_hash": "114967982467626878",
+          "trop_hash": "10547343520803671833"
+        },
+        "TLC-W4_1d_peak_citywide": {
+          "wall_ms_per_iter": 26.941,
+          "best10_1t_ms": 130.753,
+          "opp_rank_gs_1t_ms": 131.529,
+          "speedup_vs_best10": 4.8533,
+          "speedup_vs_opprank_gs": 4.8821,
+          "c4_hash": "1767317553801743063",
+          "trop_hash": "11067452051526482498"
+        },
+        "TLC-W5_1mo_airport_by_day": {
+          "wall_ms_per_iter": 219.788,
+          "best10_1t_ms": 173.158,
+          "opp_rank_gs_1t_ms": 173.158,
+          "speedup_vs_best10": 0.7878,
+          "speedup_vs_opprank_gs": 0.7878,
+          "c4_hash": "15962359574258203160",
+          "trop_hash": "13558958986739031052"
+        },
+        "TLC-W6_7d_by_PU": {
+          "wall_ms_per_iter": 657.824,
+          "best10_1t_ms": 877.344,
+          "opp_rank_gs_1t_ms": 1062.051,
+          "speedup_vs_best10": 1.3337,
+          "speedup_vs_opprank_gs": 1.6145,
+          "c4_hash": "10353289281037152187",
+          "trop_hash": "10277584196392687625"
+        },
+        "TLC-W7_1d_citywide": {
+          "wall_ms_per_iter": 149.948,
+          "best10_1t_ms": 2940.243,
+          "opp_rank_gs_1t_ms": 2951.893,
+          "speedup_vs_best10": 19.6084,
+          "speedup_vs_opprank_gs": 19.6861,
+          "c4_hash": "556848160169984155",
+          "trop_hash": "11187136091280506270"
+        },
+        "TLC-W8_3wk_by_PU": {
+          "wall_ms_per_iter": 1794.321,
+          "best10_1t_ms": 2176.327,
+          "opp_rank_gs_1t_ms": 3377.199,
+          "speedup_vs_best10": 1.2129,
+          "speedup_vs_opprank_gs": 1.8822,
+          "c4_hash": "4666551711453918347",
+          "trop_hash": "5445998278964792532"
+        }
+      }
+    },
+    "3.0": {
+      "c_wedge": 3.0,
+      "physical_monotonic_le_c_pure": false,
+      "geomean_vs_best10": 1.4232,
+      "wins_vs_best10": 11,
+      "geomean_vs_opprank_gs": 1.6501,
+      "wins_vs_opprank_gs": 17,
+      "total_workloads": 23,
+      "per_workload": {
+        "BORG-W1_dyn_cellwide": {
+          "wall_ms_per_iter": 9.713,
+          "best10_1t_ms": 17.792,
+          "opp_rank_gs_1t_ms": 17.927,
+          "speedup_vs_best10": 1.8318,
+          "speedup_vs_opprank_gs": 1.8457,
+          "c4_hash": "13927823972403099088",
+          "trop_hash": "11115268712725750677"
+        },
+        "BORG-W2_dyn_by_hw_tier": {
+          "wall_ms_per_iter": 10.047,
+          "best10_1t_ms": 11.807,
+          "opp_rank_gs_1t_ms": 11.899,
+          "speedup_vs_best10": 1.1752,
+          "speedup_vs_opprank_gs": 1.1843,
+          "c4_hash": "17224040790885358667",
+          "trop_hash": "9070426467829603814"
+        },
+        "BORG-W3_dyn_by_job": {
+          "wall_ms_per_iter": 0.838,
+          "best10_1t_ms": 0.713,
+          "opp_rank_gs_1t_ms": 0.938,
+          "speedup_vs_best10": 0.8508,
+          "speedup_vs_opprank_gs": 1.1193,
+          "c4_hash": "7787491393276662968",
+          "trop_hash": "1634751482225239733"
+        },
+        "BORG-W4_all_by_machine": {
+          "wall_ms_per_iter": 2.12,
+          "best10_1t_ms": 2.536,
+          "opp_rank_gs_1t_ms": 4.948,
+          "speedup_vs_best10": 1.1962,
+          "speedup_vs_opprank_gs": 2.334,
+          "c4_hash": "4028429986499394206",
+          "trop_hash": "9141182117068506658"
+        },
+        "BTS-W1_1d_by_carrier": {
+          "wall_ms_per_iter": 11.329,
+          "best10_1t_ms": 10.169,
+          "opp_rank_gs_1t_ms": 10.742,
+          "speedup_vs_best10": 0.8976,
+          "speedup_vs_opprank_gs": 0.9482,
+          "c4_hash": "7691295959228387801",
+          "trop_hash": "7440270395607199027"
+        },
+        "BTS-W2_7d_by_carrier": {
+          "wall_ms_per_iter": 92.199,
+          "best10_1t_ms": 177.911,
+          "opp_rank_gs_1t_ms": 177.911,
+          "speedup_vs_best10": 1.9296,
+          "speedup_vs_opprank_gs": 1.9296,
+          "c4_hash": "7658181017924983900",
+          "trop_hash": "14952670230350887319"
+        },
+        "BTS-W3_7d_by_origin": {
+          "wall_ms_per_iter": 40.069,
+          "best10_1t_ms": 36.192,
+          "opp_rank_gs_1t_ms": 38.346,
+          "speedup_vs_best10": 0.9032,
+          "speedup_vs_opprank_gs": 0.957,
+          "c4_hash": "10811531301638766716",
+          "trop_hash": "11215815498602882536"
+        },
+        "BTS-W4_7d_by_carrier_origin": {
+          "wall_ms_per_iter": 13.734,
+          "best10_1t_ms": 11.791,
+          "opp_rank_gs_1t_ms": 16.684,
+          "speedup_vs_best10": 0.8585,
+          "speedup_vs_opprank_gs": 1.2148,
+          "c4_hash": "9012659301269161633",
+          "trop_hash": "1921734752465708410"
+        },
+        "BTS-W5_1mo_delayed15_by_carrier": {
+          "wall_ms_per_iter": 127.334,
+          "best10_1t_ms": 302.527,
+          "opp_rank_gs_1t_ms": 302.527,
+          "speedup_vs_best10": 2.3759,
+          "speedup_vs_opprank_gs": 2.3759,
+          "c4_hash": "15798246787207874631",
+          "trop_hash": "1892969285699019674"
+        },
+        "BTS-W6_1mo_delayed15_citywide": {
+          "wall_ms_per_iter": 185.833,
+          "best10_1t_ms": 2455.408,
+          "opp_rank_gs_1t_ms": 2463.272,
+          "speedup_vs_best10": 13.213,
+          "speedup_vs_opprank_gs": 13.2553,
+          "c4_hash": "12779322710556818218",
+          "trop_hash": "11122809163472021715"
+        },
+        "ENCODE-W1_k562_by_chrom": {
+          "wall_ms_per_iter": 8.968,
+          "best10_1t_ms": 9.258,
+          "opp_rank_gs_1t_ms": 10.709,
+          "speedup_vs_best10": 1.0323,
+          "speedup_vs_opprank_gs": 1.1941,
+          "c4_hash": "16618355694498102610",
+          "trop_hash": "17146043230652614779"
+        },
+        "ENCODE-W2_k562_genome": {
+          "wall_ms_per_iter": 13.607,
+          "best10_1t_ms": 12.187,
+          "opp_rank_gs_1t_ms": 13.733,
+          "speedup_vs_best10": 0.8956,
+          "speedup_vs_opprank_gs": 1.0093,
+          "c4_hash": "7307416190209468595",
+          "trop_hash": "11160313505110298925"
+        },
+        "ENCODE-W3_k562_cis50kb": {
+          "wall_ms_per_iter": 41.729,
+          "best10_1t_ms": 32.768,
+          "opp_rank_gs_1t_ms": 42.684,
+          "speedup_vs_best10": 0.7853,
+          "speedup_vs_opprank_gs": 1.0229,
+          "c4_hash": "10175703863912986288",
+          "trop_hash": "7038427735517272103"
+        },
+        "ENCODE-W4_k562_tad500kb": {
+          "wall_ms_per_iter": 58.161,
+          "best10_1t_ms": 45.561,
+          "opp_rank_gs_1t_ms": 45.561,
+          "speedup_vs_best10": 0.7834,
+          "speedup_vs_opprank_gs": 0.7834,
+          "c4_hash": "6940504548071034802",
+          "trop_hash": "12940801780063394394"
+        },
+        "ENCODE-W5_k562_cohesin_tad250kb": {
+          "wall_ms_per_iter": 99.99,
+          "best10_1t_ms": 92.514,
+          "opp_rank_gs_1t_ms": 92.514,
+          "speedup_vs_best10": 0.9252,
+          "speedup_vs_opprank_gs": 0.9252,
+          "c4_hash": "13666603095502154214",
+          "trop_hash": "4162822977396328626"
+        },
+        "TLC-W1_1d_by_PU": {
+          "wall_ms_per_iter": 90.476,
+          "best10_1t_ms": 70.583,
+          "opp_rank_gs_1t_ms": 70.583,
+          "speedup_vs_best10": 0.7801,
+          "speedup_vs_opprank_gs": 0.7801,
+          "c4_hash": "14654646707917560084",
+          "trop_hash": "12587484615670150505"
+        },
+        "TLC-W2_1d_peak_by_PU": {
+          "wall_ms_per_iter": 8.72,
+          "best10_1t_ms": 7.732,
+          "opp_rank_gs_1t_ms": 9.384,
+          "speedup_vs_best10": 0.8867,
+          "speedup_vs_opprank_gs": 1.0761,
+          "c4_hash": "16024561544630240942",
+          "trop_hash": "13600547335526287094"
+        },
+        "TLC-W3_1d_by_PU_DO": {
+          "wall_ms_per_iter": 1.643,
+          "best10_1t_ms": 1.361,
+          "opp_rank_gs_1t_ms": 2.525,
+          "speedup_vs_best10": 0.8284,
+          "speedup_vs_opprank_gs": 1.5368,
+          "c4_hash": "114967982467626878",
+          "trop_hash": "10547343520803671833"
+        },
+        "TLC-W4_1d_peak_citywide": {
+          "wall_ms_per_iter": 26.877,
+          "best10_1t_ms": 130.753,
+          "opp_rank_gs_1t_ms": 131.529,
+          "speedup_vs_best10": 4.8649,
+          "speedup_vs_opprank_gs": 4.8937,
+          "c4_hash": "1767317553801743063",
+          "trop_hash": "11067452051526482498"
+        },
+        "TLC-W5_1mo_airport_by_day": {
+          "wall_ms_per_iter": 219.29,
+          "best10_1t_ms": 173.158,
+          "opp_rank_gs_1t_ms": 173.158,
+          "speedup_vs_best10": 0.7896,
+          "speedup_vs_opprank_gs": 0.7896,
+          "c4_hash": "15962359574258203160",
+          "trop_hash": "13558958986739031052"
+        },
+        "TLC-W6_7d_by_PU": {
+          "wall_ms_per_iter": 665.803,
+          "best10_1t_ms": 877.344,
+          "opp_rank_gs_1t_ms": 1062.051,
+          "speedup_vs_best10": 1.3177,
+          "speedup_vs_opprank_gs": 1.5951,
+          "c4_hash": "10353289281037152187",
+          "trop_hash": "10277584196392687625"
+        },
+        "TLC-W7_1d_citywide": {
+          "wall_ms_per_iter": 150.814,
+          "best10_1t_ms": 2940.243,
+          "opp_rank_gs_1t_ms": 2951.893,
+          "speedup_vs_best10": 19.4958,
+          "speedup_vs_opprank_gs": 19.5731,
+          "c4_hash": "556848160169984155",
+          "trop_hash": "11187136091280506270"
+        },
+        "TLC-W8_3wk_by_PU": {
+          "wall_ms_per_iter": 1786.188,
+          "best10_1t_ms": 2176.327,
+          "opp_rank_gs_1t_ms": 3377.199,
+          "speedup_vs_best10": 1.2184,
+          "speedup_vs_opprank_gs": 1.8907,
+          "c4_hash": "4666551711453918347",
+          "trop_hash": "5445998278964792532"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,485 @@
+=== CyclicFAQ-v3.1 Platform A (Intel(R) Xeon(R) Platinum 8481C (16 pinned NUMA-0 physical cores)) Clean Session ===
+UTC_START: 2026-11-29T02:25:05Z
+PIN_CMD: taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 (numa_memory_policy=container_first_touch_local)
+COMPILER: g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0
+SRC_SHA256:
+c85a3449b843bb71b3fa64f3ba0ddf088c20a569681388eba3f33521705ede6c  src/engine_v3.hpp
+a88b5903a1e3323f54109e091ba156df755637b16f2f0ee0c5421a53d1f62308  src/bench_v3.cpp
+2708174b422984ef24d419a56fcbf473f65fafae7427ced5db3bbb4cda8ca396  src/test_engine_v3.cpp
+
+=== [1/5] taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 ./bin/test_engine_v3 data_dev ===
+[V3-T01] Shared-leaf prefix deletion + staggered weights + -2e17 ties: PASS
+[V3-T02] Sentinel 1e15/1e15+1/-2e17, INT32_MIN..MAX radix, __int128 mult: PASS
+[V3-T03] 400 random adversarial multi-group trials (all 12 engines + 1T/2T/4T/8T vs O(N^4) BF): PASS
+[V3-T04] Snapshot-Seeded Parallel Sweep (P=1,2,4,8,16 + 12k single-group 2T/4T/8T/16T + MT Baselines): PASS
+[V3-T05] Multi-pattern (Diamond, W4, K23, K23+e, K5-P3, K33, (K2+K2)vK2, Open#1-#5) + Quantile + Witness vs BF: PASS
+[V3-T06] v3.1 Adversarial (INT32_MIN..MAX, [x,x), +/-3e18, 100|qN Quantiles, count_only, 4 Trop Multi-Patterns): PASS
+[V3-T07] Concurrent Large-Group Multi-Query Stress (6 Callers x 8 Rounds, PathA/B + parallel_for(1)): PASS
+[V3-T08] CSR 60M Edge-Cap Abort vs Clock Timeout Separation (1T & 4T): PASS
+[V3-T09] PersistentWorkerPool Exception Safety, No-Exit Guards & OppRank Fallback: PASS
+[V3-T10] Full 64-Bit Bottleneck Quantiles ([INT32_MIN, INT32_MAX) == 4294967295): PASS
+[V3-T11] Checked __int128 Overflow Guards (K33 3e6^6 + K13/Br/K14/Asym23/Chain23/Z3B2/Helly/C4): PASS
+[V3-T12] Low-avg-deg (deg=0.75) Hub Routing & Work-Budget Fallback (Pure-v3 vs Hybrid-v3.1 O(N log N)): PASS
+[V3-T13] Adversarial OppPair Work-Budget Circuit Breaker (1T & 4T Parity): PASS
+[V3-T14] FS-Wedge Empty-Probe & Binary-Search Budget Breaker (1T & 8T Parity): PASS
+  [DEV PARITY] BORG-W1_dyn_cellwide.gbin N=62124 Pure1T=14.504ms Pure8T=13.5912ms Hyb1T=14.194ms Hyb8T=8.39045ms c4=919666190661368
+  [DEV PARITY] BORG-W2_dyn_by_hw_tier.gbin N=62124 Pure1T=15.3543ms Pure8T=10.7824ms Hyb1T=14.6523ms Hyb8T=11.7532ms c4=85110889001273
+  [DEV PARITY] BORG-W3_dyn_by_job.gbin N=62124 Pure1T=1.52008ms Pure8T=1.03759ms Hyb1T=0.940928ms Hyb8T=0.937334ms c4=787682848
+  [DEV PARITY] BORG-W4_all_by_machine.gbin N=184789 Pure1T=11.3773ms Pure8T=4.30607ms Hyb1T=2.58806ms Hyb8T=1.2796ms c4=80110
+  [DEV PARITY] TLC-W4_1d_peak_citywide.gbin N=24623 Pure1T=24.2551ms Pure8T=21.5482ms Hyb1T=24.2749ms Hyb8T=23.8001ms c4=3790906419658
+  [DEV PARITY] BTS-W1_1d_by_carrier.gbin N=19307 Pure1T=15.3024ms Pure8T=7.42883ms Hyb1T=16.0366ms Hyb8T=12.2986ms c4=7834265344
+  [DEV PARITY] ENCODE-W1_k562_by_chrom.gbin N=210533 Pure1T=16.8395ms Pure8T=7.2938ms Hyb1T=10.8107ms Hyb8T=5.37228ms c4=6447
+ALL CYCLICFAQ-V3 ENGINE UNIT & DIFFERENTIAL TESTS PASSED (0 FAILURES)!
+
+=== [2/5] taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 ./bin/bench_v3 calibrate --src-dir src --split dev raw_data/dev_calibration.json data_dev/*.gbin ===
+  [CAL BASE] BORG-W1_dyn_cellwide (N=62124) best_completed_ms=36.914 pure_1t_ms=14.248 ref_target_ms=14.248 ecap_excluded=0
+  [CAL BASE] BORG-W2_dyn_by_hw_tier (N=62124) best_completed_ms=22.823 pure_1t_ms=15.205 ref_target_ms=15.205 ecap_excluded=0
+  [CAL BASE] BORG-W3_dyn_by_job (N=62124) best_completed_ms=0.871 pure_1t_ms=1.505 ref_target_ms=0.871 ecap_excluded=0
+  [CAL BASE] BORG-W4_all_by_machine (N=184789) best_completed_ms=3.043 pure_1t_ms=11.164 ref_target_ms=3.043 ecap_excluded=0
+  [CAL BASE] BTS-W1_1d_by_carrier (N=19307) best_completed_ms=9.108 pure_1t_ms=15.066 ref_target_ms=9.108 ecap_excluded=0
+  [CAL BASE] BTS-W2_7d_by_carrier (N=129163) best_completed_ms=149.466 pure_1t_ms=111.302 ref_target_ms=111.302 ecap_excluded=0
+  [CAL BASE] BTS-W3_7d_by_origin (N=129163) best_completed_ms=35.444 pure_1t_ms=68.592 ref_target_ms=35.444 ecap_excluded=0
+  [CAL BASE] BTS-W4_7d_by_carrier_origin (N=129163) best_completed_ms=10.398 pure_1t_ms=32.296 ref_target_ms=10.398 ecap_excluded=0
+  [CAL BASE] BTS-W5_1mo_delayed15_by_carrier (N=140285) best_completed_ms=171.995 pure_1t_ms=117.656 ref_target_ms=117.656 ecap_excluded=0
+  [CAL BASE] BTS-W6_1mo_delayed15_citywide (N=140285) best_completed_ms=1758.738 pure_1t_ms=153.053 ref_target_ms=153.053 ecap_excluded=0
+  [CAL BASE] ENCODE-W1_k562_by_chrom (N=210533) best_completed_ms=11.130 pure_1t_ms=16.673 ref_target_ms=11.130 ecap_excluded=0
+  [CAL BASE] ENCODE-W2_k562_genome (N=210533) best_completed_ms=14.668 pure_1t_ms=19.863 ref_target_ms=14.668 ecap_excluded=0
+  [CAL BASE] ENCODE-W3_k562_cis50kb (N=210533) best_completed_ms=51.075 pure_1t_ms=92.631 ref_target_ms=51.075 ecap_excluded=0
+  [CAL BASE] ENCODE-W4_k562_tad500kb (N=143842) best_completed_ms=70.259 pure_1t_ms=77.452 ref_target_ms=70.259 ecap_excluded=0
+  [CAL BASE] ENCODE-W5_k562_cohesin_tad250kb (N=224802) best_completed_ms=126.897 pure_1t_ms=126.894 ref_target_ms=126.894 ecap_excluded=0
+  [CAL BASE] TLC-W1_1d_by_PU (N=110340) best_completed_ms=72.876 pure_1t_ms=98.215 ref_target_ms=72.876 ecap_excluded=0
+  [CAL BASE] TLC-W2_1d_peak_by_PU (N=24623) best_completed_ms=7.647 pure_1t_ms=19.308 ref_target_ms=7.647 ecap_excluded=0
+  [CAL BASE] TLC-W3_1d_by_PU_DO (N=110340) best_completed_ms=1.898 pure_1t_ms=3.834 ref_target_ms=1.898 ecap_excluded=0
+  [CAL BASE] TLC-W4_1d_peak_citywide (N=24623) best_completed_ms=109.217 pure_1t_ms=24.332 ref_target_ms=24.332 ecap_excluded=0
+  [CAL BASE] TLC-W5_1mo_airport_by_day (N=234984) best_completed_ms=179.429 pure_1t_ms=228.328 ref_target_ms=179.429 ecap_excluded=0
+  [CAL BASE] TLC-W6_7d_by_PU (N=679826) best_completed_ms=657.638 pure_1t_ms=637.236 ref_target_ms=637.236 ecap_excluded=0
+  [CAL BASE] TLC-W7_1d_citywide (N=110340) best_completed_ms=2528.222 pure_1t_ms=138.518 ref_target_ms=138.518 ecap_excluded=0
+  [CAL BASE] TLC-W8_3wk_by_PU (N=1965995) best_completed_ms=1772.152 pure_1t_ms=1899.593 ref_target_ms=1772.152 ecap_excluded=0
+  [CAL S1] n_min=32 c_w=0.250 c_o=0.020 c_p=2.500 (reps=1) -> min_base=0.540x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6910
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5983
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.72x score=13.6063
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.530x min_ref=0.530x (>=0.95x: 9/23), geomean_ref=0.79x score=14.5390
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.533x min_ref=0.533x (>=0.95x: 8/23), geomean_ref=0.73x score=14.2961
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 8/23), geomean_ref=0.72x score=14.3444
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 10/23), geomean_ref=0.78x score=12.3176
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.421x min_ref=0.421x (>=0.95x: 9/23), geomean_ref=0.76x score=12.1947
+  [CAL S1] n_min=32 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 9/23), geomean_ref=0.73x score=12.0625
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.535x min_ref=0.498x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6727
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6558
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.511x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5705
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 9/23), geomean_ref=0.82x score=14.9459
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4742
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.544x min_ref=0.544x (>=0.95x: 8/23), geomean_ref=0.75x score=14.6454
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.580x min_ref=0.580x (>=0.95x: 10/23), geomean_ref=0.87x score=15.9494
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.83x score=14.9748
+  [CAL S1] n_min=32 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 8/23), geomean_ref=0.79x score=14.6478
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.498x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7263
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.458x min_ref=0.458x (>=0.95x: 8/23), geomean_ref=0.72x score=12.7844
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.549x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6958
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.546x min_ref=0.546x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0010
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 8/23), geomean_ref=0.75x score=14.5758
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4528
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.571x min_ref=0.571x (>=0.95x: 12/23), geomean_ref=0.90x score=15.8938
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.85x score=15.0952
+  [CAL S1] n_min=32 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 7/23), geomean_ref=0.82x score=14.9356
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.538x min_ref=0.437x (>=0.95x: 8/23), geomean_ref=0.74x score=12.4397
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.502x (>=0.95x: 7/23), geomean_ref=0.72x score=13.6406
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.541x min_ref=0.500x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5815
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.532x min_ref=0.532x (>=0.95x: 9/23), geomean_ref=0.79x score=14.6038
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.73x score=14.4211
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 8/23), geomean_ref=0.73x score=14.3387
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 10/23), geomean_ref=0.79x score=12.3474
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 9/23), geomean_ref=0.76x score=12.2549
+  [CAL S1] n_min=64 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.422x min_ref=0.422x (>=0.95x: 9/23), geomean_ref=0.74x score=12.1118
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7798
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7105
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.548x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7043
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.545x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0076
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.75x score=14.6050
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.76x score=14.6049
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.577x min_ref=0.577x (>=0.95x: 10/23), geomean_ref=0.88x score=15.9212
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.84x score=14.9360
+  [CAL S1] n_min=64 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.80x score=14.7606
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.548x min_ref=0.503x (>=0.95x: 8/23), geomean_ref=0.75x score=13.8276
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6490
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.550x min_ref=0.502x (>=0.95x: 8/23), geomean_ref=0.73x score=13.7036
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.547x min_ref=0.547x (>=0.95x: 9/23), geomean_ref=0.82x score=15.0612
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.547x min_ref=0.547x (>=0.95x: 8/23), geomean_ref=0.75x score=14.7141
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.470x (>=0.95x: 9/23), geomean_ref=0.75x score=13.1634
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.568x min_ref=0.568x (>=0.95x: 12/23), geomean_ref=0.90x score=15.8632
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.86x score=15.1344
+  [CAL S1] n_min=64 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.543x (>=0.95x: 9/23), geomean_ref=0.82x score=14.9721
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.539x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.7019
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.498x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5800
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.503x (>=0.95x: 7/23), geomean_ref=0.73x score=13.6856
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.523x min_ref=0.523x (>=0.95x: 9/23), geomean_ref=0.79x score=14.4322
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.536x min_ref=0.536x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4116
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4353
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.413x min_ref=0.413x (>=0.95x: 10/23), geomean_ref=0.79x score=12.1875
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.420x min_ref=0.420x (>=0.95x: 9/23), geomean_ref=0.76x score=12.2197
+  [CAL S1] n_min=128 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.419x min_ref=0.419x (>=0.95x: 9/23), geomean_ref=0.73x score=12.0485
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.543x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.75x score=13.7934
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.546x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6511
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.543x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6676
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 9/23), geomean_ref=0.81x score=14.8869
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.534x min_ref=0.534x (>=0.95x: 9/23), geomean_ref=0.75x score=14.4279
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.536x min_ref=0.474x (>=0.95x: 8/23), geomean_ref=0.75x score=13.2328
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.573x min_ref=0.573x (>=0.95x: 10/23), geomean_ref=0.88x score=15.8627
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.539x (>=0.95x: 9/23), geomean_ref=0.84x score=14.9786
+  [CAL S1] n_min=128 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.540x min_ref=0.540x (>=0.95x: 9/23), geomean_ref=0.80x score=14.8110
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.457x (>=0.95x: 8/23), geomean_ref=0.75x score=12.9022
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.546x min_ref=0.485x (>=0.95x: 8/23), geomean_ref=0.73x score=13.3663
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.500x (>=0.95x: 8/23), geomean_ref=0.73x score=13.6599
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.505x min_ref=0.505x (>=0.95x: 9/23), geomean_ref=0.81x score=14.1503
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.541x min_ref=0.541x (>=0.95x: 8/23), geomean_ref=0.75x score=14.5467
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.76x score=14.6146
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.577x min_ref=0.577x (>=0.95x: 13/23), geomean_ref=0.90x score=16.0383
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.544x min_ref=0.544x (>=0.95x: 8/23), geomean_ref=0.86x score=15.1823
+  [CAL S1] n_min=128 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.537x min_ref=0.537x (>=0.95x: 9/23), geomean_ref=0.82x score=14.8500
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.537x min_ref=0.499x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5908
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.531x min_ref=0.498x (>=0.95x: 7/23), geomean_ref=0.72x score=13.5359
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.497x min_ref=0.497x (>=0.95x: 8/23), geomean_ref=0.71x score=13.4699
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.533x min_ref=0.533x (>=0.95x: 9/23), geomean_ref=0.79x score=14.6057
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.72x score=14.3613
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.503x min_ref=0.503x (>=0.95x: 9/23), geomean_ref=0.73x score=13.6927
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.397x min_ref=0.397x (>=0.95x: 10/23), geomean_ref=0.78x score=11.8470
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.415x min_ref=0.415x (>=0.95x: 9/23), geomean_ref=0.76x score=12.0756
+  [CAL S1] n_min=256 c_w=0.2500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.415x min_ref=0.415x (>=0.95x: 9/23), geomean_ref=0.74x score=11.9794
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.545x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6826
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.537x min_ref=0.485x (>=0.95x: 8/23), geomean_ref=0.70x score=13.1919
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.544x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.72x score=13.5872
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.81x score=14.8134
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.74x score=14.4884
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 8/23), geomean_ref=0.74x score=14.4554
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.571x min_ref=0.571x (>=0.95x: 10/23), geomean_ref=0.86x score=15.7274
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.83x score=14.8873
+  [CAL S1] n_min=256 c_w=0.7500 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.538x min_ref=0.538x (>=0.95x: 9/23), geomean_ref=0.79x score=14.7391
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=2.5000 (reps=1) -> min_base=0.542x min_ref=0.499x (>=0.95x: 8/23), geomean_ref=0.74x score=13.6902
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=5.5000 (reps=1) -> min_base=0.548x min_ref=0.501x (>=0.95x: 7/23), geomean_ref=0.72x score=13.6401
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.0200 c_p=10.0000 (reps=1) -> min_base=0.516x min_ref=0.501x (>=0.95x: 8/23), geomean_ref=0.72x score=13.6398
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=2.5000 (reps=1) -> min_base=0.357x min_ref=0.357x (>=0.95x: 9/23), geomean_ref=0.79x score=11.1003
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=5.5000 (reps=1) -> min_base=0.539x min_ref=0.539x (>=0.95x: 9/23), geomean_ref=0.75x score=14.5199
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.1000 c_p=10.0000 (reps=1) -> min_base=0.532x min_ref=0.532x (>=0.95x: 9/23), geomean_ref=0.74x score=14.3707
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=1) -> min_base=0.488x min_ref=0.488x (>=0.95x: 12/23), geomean_ref=0.87x score=14.0816
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=5.5000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 9/23), geomean_ref=0.85x score=15.0886
+  [CAL S1] n_min=256 c_w=2.0000 c_o=0.4000 c_p=10.0000 (reps=1) -> min_base=0.542x min_ref=0.542x (>=0.95x: 8/23), geomean_ref=0.81x score=14.9170
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.511x min_ref=0.511x (>=0.95x: 12/23), geomean_ref=0.89x score=14.6798
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 10/23), geomean_ref=0.88x score=14.6486
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.505x min_ref=0.505x (>=0.95x: 10/23), geomean_ref=0.87x score=14.4425
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.636x min_ref=0.636x (>=0.95x: 12/23), geomean_ref=0.93x score=17.3780
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 11/23), geomean_ref=0.91x score=16.0735
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 11/23), geomean_ref=0.89x score=15.3197
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.732x min_ref=0.732x (>=0.95x: 11/23), geomean_ref=0.92x score=19.2475
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.616x min_ref=0.616x (>=0.95x: 11/23), geomean_ref=0.91x score=16.8534
+  [CAL S2] n_min=64 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.574x min_ref=0.574x (>=0.95x: 10/23), geomean_ref=0.89x score=15.9425
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 10/23), geomean_ref=0.88x score=14.6592
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.511x min_ref=0.511x (>=0.95x: 10/23), geomean_ref=0.87x score=14.5770
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.579x min_ref=0.579x (>=0.95x: 13/23), geomean_ref=0.92x score=16.1659
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 13/23), geomean_ref=0.90x score=15.3732
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.615x min_ref=0.615x (>=0.95x: 12/23), geomean_ref=0.92x score=16.8864
+  [CAL S2] n_min=64 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 12/23), geomean_ref=0.91x score=16.0963
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 10/23), geomean_ref=0.87x score=14.6418
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.545x min_ref=0.545x (>=0.95x: 14/23), geomean_ref=0.91x score=15.4303
+  [CAL S2] n_min=64 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.577x min_ref=0.577x (>=0.95x: 12/23), geomean_ref=0.91x score=16.0688
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.508x min_ref=0.508x (>=0.95x: 12/23), geomean_ref=0.91x score=14.6876
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.508x min_ref=0.508x (>=0.95x: 11/23), geomean_ref=0.88x score=14.5765
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 11/23), geomean_ref=0.87x score=14.6018
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.640x min_ref=0.640x (>=0.95x: 12/23), geomean_ref=0.93x score=17.4718
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.91x score=16.1192
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 12/23), geomean_ref=0.90x score=15.3320
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.758x min_ref=0.758x (>=0.95x: 11/23), geomean_ref=0.92x score=19.7712
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.608x min_ref=0.608x (>=0.95x: 11/23), geomean_ref=0.90x score=16.6750
+  [CAL S2] n_min=128 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 10/23), geomean_ref=0.89x score=15.9685
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.515x min_ref=0.515x (>=0.95x: 11/23), geomean_ref=0.88x score=14.7195
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 11/23), geomean_ref=0.88x score=14.6490
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.585x min_ref=0.585x (>=0.95x: 14/23), geomean_ref=0.93x score=16.3387
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.544x min_ref=0.544x (>=0.95x: 14/23), geomean_ref=0.91x score=15.4098
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.617x min_ref=0.617x (>=0.95x: 12/23), geomean_ref=0.92x score=16.9706
+  [CAL S2] n_min=128 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.576x min_ref=0.576x (>=0.95x: 12/23), geomean_ref=0.92x score=16.0955
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 11/23), geomean_ref=0.88x score=14.6764
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 15/23), geomean_ref=0.91x score=15.4133
+  [CAL S2] n_min=128 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.92x score=16.1515
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=1.8750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 11/23), geomean_ref=0.89x score=14.6908
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5662
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.512x min_ref=0.512x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5171
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=1.8750 (reps=3) -> min_base=0.637x min_ref=0.637x (>=0.95x: 12/23), geomean_ref=0.92x score=17.3140
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.583x min_ref=0.583x (>=0.95x: 11/23), geomean_ref=0.90x score=16.1378
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.543x min_ref=0.543x (>=0.95x: 11/23), geomean_ref=0.88x score=15.2443
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=1.8750 (reps=3) -> min_base=0.600x min_ref=0.600x (>=0.95x: 11/23), geomean_ref=0.91x score=16.5472
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.613x min_ref=0.613x (>=0.95x: 11/23), geomean_ref=0.90x score=16.7428
+  [CAL S2] n_min=256 c_w=1.2000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.575x min_ref=0.575x (>=0.95x: 10/23), geomean_ref=0.88x score=15.9060
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.2000 c_p=2.5000 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 9/23), geomean_ref=0.87x score=14.6114
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.513x min_ref=0.513x (>=0.95x: 9/23), geomean_ref=0.86x score=14.5574
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.4000 c_p=2.5000 (reps=3) -> min_base=0.582x min_ref=0.582x (>=0.95x: 13/23), geomean_ref=0.91x score=16.1859
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.541x min_ref=0.541x (>=0.95x: 13/23), geomean_ref=0.89x score=15.2621
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.6400 c_p=2.5000 (reps=3) -> min_base=0.619x min_ref=0.619x (>=0.95x: 12/23), geomean_ref=0.91x score=16.9480
+  [CAL S2] n_min=256 c_w=2.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.575x min_ref=0.575x (>=0.95x: 12/23), geomean_ref=0.90x score=15.9960
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.2000 c_p=3.3750 (reps=3) -> min_base=0.514x min_ref=0.514x (>=0.95x: 9/23), geomean_ref=0.84x score=14.4667
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.4000 c_p=3.3750 (reps=3) -> min_base=0.545x min_ref=0.545x (>=0.95x: 12/23), geomean_ref=0.89x score=15.3404
+  [CAL S2] n_min=256 c_w=3.0000 c_o=0.6400 c_p=3.3750 (reps=3) -> min_base=0.578x min_ref=0.578x (>=0.95x: 12/23), geomean_ref=0.90x score=16.0638
+
+[CAL SELECTED ON DEV] n_min=128, c_wedge=1.2000, c_opp=0.6400, c_pure=1.8750
+
+=== [3/5] taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 ./bin/bench_v3 run --src-dir src 128 1.2000 0.6400 1.8750 raw_data/cpp_v3_dev.json data_dev/*.gbin ===
+
+=== BORG-W1_dyn_cellwide (N=62124, N_dist=23416, grps=1, act4=1, nonHelly=10.8%) ===
+  Pure-v3: 1T=21.83ms 8T=13.98ms 16T=13.58ms (1.61x) | Mem=3.88MB
+  Hyb-v3:  1T=21.79ms 2T=12.58ms 4T=10.86ms 8T=12.76ms 16T=13.58ms (1.61x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10789.92 LW+GS=>13141.26 FS=>11150.61 FS+GS=>11154.70 Opp=71.29 Opp+GS=71.05 OppR=36.96 OppR+GS=37.07 SweepCSR=>11053.33 SweepCSR+GS=>11064.28
+
+=== BORG-W2_dyn_by_hw_tier (N=62124, N_dist=32690, grps=8, act4=6, nonHelly=11.5%) ===
+  Pure-v3: 1T=15.23ms 8T=11.03ms 16T=10.00ms (1.52x) | Mem=2.73MB
+  Hyb-v3:  1T=15.27ms 2T=13.31ms 4T=11.17ms 8T=10.37ms 16T=10.62ms (1.44x) | W/O/C=2/1/4
+  Baselines(ms): LW=>10254.38 LW+GS=>10273.97 FS=>10544.18 FS+GS=>10538.00 Opp=48.39 Opp+GS=48.47 OppR=22.88 OppR+GS=23.00 SweepCSR=>10856.70 SweepCSR+GS=>10868.16
+
+=== BORG-W3_dyn_by_job (N=62124, N_dist=26366, grps=1148, act4=18, nonHelly=12.3%) ===
+  Pure-v3: 1T=1.46ms 8T=0.40ms 16T=0.95ms (1.54x) | Mem=0.37MB
+  Hyb-v3:  1T=0.98ms 2T=0.63ms 4T=0.37ms 8T=0.30ms 16T=0.41ms (2.36x) | W/O/C=15/10/0
+  Baselines(ms): LW=64.29 LW+GS=64.50 FS=30.86 FS+GS=30.87 Opp=0.88 Opp+GS=0.89 OppR=1.26 OppR+GS=1.28 SweepCSR=30.49 SweepCSR+GS=30.28
+
+=== BORG-W4_all_by_machine (N=184789, N_dist=74575, grps=12478, act4=2303, nonHelly=35.7%) ===
+  Pure-v3: 1T=11.20ms 8T=4.11ms 16T=2.62ms (4.28x) | Mem=0.39MB
+  Hyb-v3:  1T=2.48ms 2T=2.33ms 4T=1.79ms 8T=1.25ms 16T=0.85ms (2.91x) | W/O/C=4393/0/0
+  Baselines(ms): LW=3.43 LW+GS=4.21 FS=3.04 FS+GS=3.81 Opp=4.02 Opp+GS=4.91 OppR=5.47 OppR+GS=6.45 SweepCSR=6.67 SweepCSR+GS=7.53
+
+=== BTS-W1_1d_by_carrier (N=19307, N_dist=19187, grps=17, act4=16, nonHelly=23.7%) ===
+  Pure-v3: 1T=15.12ms 8T=6.71ms 16T=7.25ms (2.09x) | Mem=0.75MB
+  Hyb-v3:  1T=11.40ms 2T=8.97ms 4T=7.40ms 8T=7.18ms 16T=7.55ms (1.51x) | W/O/C=0/12/4
+  Baselines(ms): LW=897.96 LW+GS=892.86 FS=534.39 FS+GS=533.78 Opp=9.09 Opp+GS=9.24 OppR=9.81 OppR+GS=9.97 SweepCSR=393.34 SweepCSR+GS=392.99
+
+=== BTS-W2_7d_by_carrier (N=129163, N_dist=128471, grps=17, act4=17, nonHelly=23.5%) ===
+  Pure-v3: 1T=110.99ms 8T=46.35ms 16T=55.16ms (2.01x) | Mem=3.81MB
+  Hyb-v3:  1T=94.62ms 2T=64.36ms 4T=40.12ms 8T=35.09ms 16T=37.36ms (2.53x) | W/O/C=2/51/15
+  Baselines(ms): LW=5794.37 LW+GS=5796.75 FS=3400.00 FS+GS=3368.81 Opp=248.67 Opp+GS=175.63 OppR=207.74 OppR+GS=149.54 SweepCSR=2483.31 SweepCSR+GS=2476.77
+
+=== BTS-W3_7d_by_origin (N=129163, N_dist=128993, grps=358, act4=99, nonHelly=22.2%) ===
+  Pure-v3: 1T=67.91ms 8T=17.66ms 16T=12.39ms (5.48x) | Mem=1.43MB
+  Hyb-v3:  1T=41.08ms 2T=25.86ms 4T=18.71ms 8T=13.20ms 16T=13.40ms (3.07x) | W/O/C=322/161/8
+  Baselines(ms): LW=196.09 LW+GS=193.02 FS=125.49 FS+GS=120.48 Opp=56.01 Opp+GS=34.75 OppR=52.46 OppR+GS=37.43 SweepCSR=101.69 SweepCSR+GS=102.52
+
+=== BTS-W4_7d_by_carrier_origin (N=129163, N_dist=129092, grps=1667, act4=146, nonHelly=21.3%) ===
+  Pure-v3: 1T=32.14ms 8T=8.89ms 16T=5.63ms (5.70x) | Mem=0.55MB
+  Hyb-v3:  1T=12.60ms 2T=9.76ms 4T=5.93ms 8T=3.64ms 16T=4.69ms (2.69x) | W/O/C=692/121/2
+  Baselines(ms): LW=24.92 LW+GS=22.88 FS=18.23 FS+GS=17.22 Opp=17.70 Opp+GS=10.68 OppR=23.41 OppR+GS=15.50 SweepCSR=19.09 SweepCSR+GS=18.91
+
+=== BTS-W5_1mo_delayed15_by_carrier (N=140285, N_dist=140007, grps=17, act4=17, nonHelly=22.7%) ===
+  Pure-v3: 1T=118.07ms 8T=49.11ms 16T=98.00ms (1.20x) | Mem=5.85MB
+  Hyb-v3:  1T=96.71ms 2T=59.45ms 4T=63.38ms 8T=58.89ms 16T=80.86ms (1.20x) | W/O/C=140/113/11
+  Baselines(ms): LW=1298.55 LW+GS=1273.42 FS=851.10 FS+GS=788.94 Opp=427.12 Opp+GS=231.55 OppR=317.77 OppR+GS=171.07 SweepCSR=580.66 SweepCSR+GS=583.39
+
+=== BTS-W6_1mo_delayed15_citywide (N=140285, N_dist=138649, grps=1, act4=1, nonHelly=23.1%) ===
+  Pure-v3: 1T=148.27ms 8T=113.57ms 16T=112.33ms (1.32x) | Mem=19.23MB
+  Hyb-v3:  1T=150.10ms 2T=133.70ms 4T=108.49ms 8T=105.98ms 16T=111.19ms (1.35x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10021.57 LW+GS=>10042.69 FS=>10036.46 FS+GS=>10031.47 Opp=2492.32 Opp+GS=2495.02 OppR=1752.32 OppR+GS=1770.38 SweepCSR=>10036.23 SweepCSR+GS=>10042.16
+
+=== ENCODE-W1_k562_by_chrom (N=210533, N_dist=207475, grps=11, act4=11, nonHelly=17.7%) ===
+  Pure-v3: 1T=16.77ms 8T=6.94ms 16T=7.23ms (2.32x) | Mem=2.13MB
+  Hyb-v3:  1T=10.99ms 2T=6.71ms 4T=6.86ms 8T=4.87ms 16T=5.36ms (2.05x) | W/O/C=3698/0/0
+  Baselines(ms): LW=14.56 LW+GS=11.59 FS=12.21 FS+GS=11.19 Opp=654.26 Opp+GS=12.08 OppR=459.59 OppR+GS=13.39 SweepCSR=20.20 SweepCSR+GS=14.24
+
+=== ENCODE-W2_k562_genome (N=210533, N_dist=207475, grps=1, act4=1, nonHelly=17.7%) ===
+  Pure-v3: 1T=20.02ms 8T=23.54ms 16T=24.45ms (0.82x) | Mem=10.54MB
+  Hyb-v3:  1T=14.48ms 2T=25.29ms 4T=18.87ms 8T=19.22ms 16T=21.47ms (0.67x) | W/O/C=3698/0/0
+  Baselines(ms): LW=18.77 LW+GS=15.86 FS=16.28 FS+GS=14.70 Opp=>10010.42 Opp+GS=15.67 OppR=4595.83 OppR+GS=16.88 SweepCSR=23.05 SweepCSR+GS=17.53
+
+=== ENCODE-W3_k562_cis50kb (N=210533, N_dist=207475, grps=11, act4=11, nonHelly=17.9%) ===
+  Pure-v3: 1T=94.76ms 8T=29.60ms 16T=43.88ms (2.16x) | Mem=2.89MB
+  Hyb-v3:  1T=67.39ms 2T=47.56ms 4T=37.78ms 8T=38.79ms 16T=31.15ms (2.16x) | W/O/C=361/263/13
+  Baselines(ms): LW=267.49 LW+GS=241.20 FS=175.31 FS+GS=163.11 Opp=440.61 Opp+GS=51.52 OppR=209.76 OppR+GS=57.78 SweepCSR=141.93 SweepCSR+GS=141.05
+
+=== ENCODE-W4_k562_tad500kb (N=143842, N_dist=140784, grps=11, act4=11, nonHelly=19.3%) ===
+  Pure-v3: 1T=76.52ms 8T=32.22ms 16T=25.15ms (3.04x) | Mem=2.98MB
+  Hyb-v3:  1T=77.17ms 2T=55.73ms 4T=36.87ms 8T=41.27ms 16T=25.35ms (3.04x) | W/O/C=9/8/21
+  Baselines(ms): LW=4838.63 LW+GS=4897.10 FS=2690.49 FS+GS=2671.59 Opp=315.65 Opp+GS=185.08 OppR=99.24 OppR+GS=69.79 SweepCSR=2333.28 SweepCSR+GS=2324.42
+
+=== ENCODE-W5_k562_cohesin_tad250kb (N=224802, N_dist=224784, grps=11, act4=11, nonHelly=19.9%) ===
+  Pure-v3: 1T=126.79ms 8T=38.82ms 16T=36.49ms (3.48x) | Mem=4.38MB
+  Hyb-v3:  1T=127.48ms 2T=67.73ms 4T=58.00ms 8T=54.93ms 16T=49.18ms (2.59x) | W/O/C=5/13/27
+  Baselines(ms): LW=2431.64 LW+GS=2714.73 FS=1881.94 FS+GS=1450.73 Opp=451.11 Opp+GS=200.92 OppR=230.15 OppR+GS=127.55 SweepCSR=1151.49 SweepCSR+GS=1154.05
+
+=== TLC-W1_1d_by_PU (N=110340, N_dist=109170, grps=230, act4=64, nonHelly=24.3%) ===
+  Pure-v3: 1T=97.72ms 8T=21.10ms 16T=14.22ms (6.87x) | Mem=1.68MB
+  Hyb-v3:  1T=93.74ms 2T=56.13ms 4T=41.77ms 8T=29.26ms 16T=24.27ms (3.86x) | W/O/C=154/3/25
+  Baselines(ms): LW=278.81 LW+GS=279.54 FS=190.99 FS+GS=192.17 Opp=89.80 Opp+GS=87.73 OppR=73.28 OppR+GS=72.27 SweepCSR=140.31 SweepCSR+GS=141.20
+
+=== TLC-W2_1d_peak_by_PU (N=24623, N_dist=24361, grps=138, act4=58, nonHelly=24.0%) ===
+  Pure-v3: 1T=19.45ms 8T=6.47ms 16T=3.88ms (5.01x) | Mem=0.46MB
+  Hyb-v3:  1T=9.29ms 2T=7.62ms 4T=5.17ms 8T=3.17ms 16T=2.20ms (4.23x) | W/O/C=23/42/1
+  Baselines(ms): LW=78.65 LW+GS=78.77 FS=49.96 FS+GS=50.22 Opp=7.45 Opp+GS=7.71 OppR=8.55 OppR+GS=8.83 SweepCSR=40.68 SweepCSR+GS=40.84
+
+=== TLC-W3_1d_by_PU_DO (N=110340, N_dist=109308, grps=7057, act4=65, nonHelly=26.4%) ===
+  Pure-v3: 1T=3.85ms 8T=1.40ms 16T=1.25ms (3.07x) | Mem=0.37MB
+  Hyb-v3:  1T=2.37ms 2T=1.44ms 4T=1.20ms 8T=0.77ms 16T=0.52ms (4.56x) | W/O/C=296/0/0
+  Baselines(ms): LW=2.16 LW+GS=2.38 FS=1.93 FS+GS=2.24 Opp=4.99 Opp+GS=2.93 OppR=8.69 OppR+GS=3.64 SweepCSR=4.76 SweepCSR+GS=3.01
+
+=== TLC-W4_1d_peak_citywide (N=24623, N_dist=24345, grps=1, act4=1, nonHelly=24.2%) ===
+  Pure-v3: 1T=24.39ms 8T=28.15ms 16T=22.25ms (1.10x) | Mem=3.89MB
+  Hyb-v3:  1T=24.27ms 2T=25.06ms 4T=25.88ms 8T=25.59ms 16T=24.00ms (1.01x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10457.71 LW+GS=>10457.16 FS=>10058.62 FS+GS=>10061.68 Opp=136.50 Opp+GS=136.40 OppR=109.84 OppR+GS=110.16 SweepCSR=>10349.30 SweepCSR+GS=>10340.55
+
+=== TLC-W5_1mo_airport_by_day (N=234984, N_dist=229962, grps=31, act4=31, nonHelly=27.7%) ===
+  Pure-v3: 1T=228.33ms 8T=42.31ms 16T=25.81ms (8.85x) | Mem=2.70MB
+  Hyb-v3:  1T=219.69ms 2T=130.71ms 4T=80.25ms 8T=73.15ms 16T=109.39ms (2.01x) | W/O/C=3/19/21
+  Baselines(ms): LW=1459.21 LW+GS=1456.72 FS=805.35 FS+GS=810.12 Opp=200.00 Opp+GS=197.30 OppR=182.71 OppR+GS=184.14 SweepCSR=725.10 SweepCSR+GS=726.74
+
+=== TLC-W6_7d_by_PU (N=679826, N_dist=672046, grps=246, act4=70, nonHelly=24.2%) ===
+  Pure-v3: 1T=630.55ms 8T=108.10ms 16T=60.35ms (10.45x) | Mem=10.84MB
+  Hyb-v3:  1T=630.71ms 2T=372.57ms 4T=206.08ms 8T=110.50ms 16T=86.64ms (7.28x) | W/O/C=758/6/42
+  Baselines(ms): LW=1338.20 LW+GS=1335.37 FS=965.00 FS+GS=954.78 Opp=2580.29 Opp+GS=1582.67 OppR=1626.19 OppR+GS=1039.59 SweepCSR=655.78 SweepCSR+GS=663.86
+
+=== TLC-W7_1d_citywide (N=110340, N_dist=109112, grps=1, act4=1, nonHelly=24.4%) ===
+  Pure-v3: 1T=138.41ms 8T=107.86ms 16T=108.07ms (1.28x) | Mem=20.55MB
+  Hyb-v3:  1T=137.74ms 2T=128.15ms 4T=104.20ms 8T=103.55ms 16T=110.32ms (1.25x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10148.25 LW+GS=>10226.04 FS=>10142.87 FS+GS=>10140.23 Opp=5280.14 Opp+GS=5288.72 OppR=2561.10 OppR+GS=2520.37 SweepCSR=>10197.04 SweepCSR+GS=>10145.15
+
+=== TLC-W8_3wk_by_PU (N=1965995, N_dist=1942104, grps=258, act4=91, nonHelly=24.1%) ===
+  Pure-v3: 1T=1879.19ms 8T=276.74ms 16T=176.32ms (10.66x) | Mem=24.48MB
+  Hyb-v3:  1T=1879.23ms 2T=1288.04ms 4T=547.75ms 8T=277.19ms 16T=221.73ms (8.48x) | W/O/C=2077/29/92
+  Baselines(ms): LW=3628.89 LW+GS=3591.89 FS=2662.67 FS+GS=2592.77 Opp=>10007.95 Opp+GS=7360.44 OppR=>10001.77 OppR+GS=4121.68 SweepCSR=1742.47 SweepCSR+GS=1763.44
+
+Wrote v3 benchmark JSON to raw_data/cpp_v3_dev.json
+
+=== [4/5] taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 ./bin/bench_v3 run --src-dir src 128 1.2000 0.6400 1.8750 raw_data/cpp_v3_frozen.json data_frozen/*.gbin ===
+
+=== BORG-W1_dyn_cellwide (N=45693, N_dist=17155, grps=1, act4=1, nonHelly=13.3%) ===
+  Pure-v3: 1T=14.73ms 8T=9.44ms 16T=11.14ms (1.32x) | Mem=2.50MB
+  Hyb-v3:  1T=14.51ms 2T=7.99ms 4T=7.46ms 8T=9.12ms 16T=11.04ms (1.31x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10748.56 LW+GS=>10636.49 FS=>10050.41 FS+GS=>10045.58 Opp=38.51 Opp+GS=38.32 OppR=17.79 OppR+GS=17.93 SweepCSR=>10204.38 SweepCSR+GS=>10120.62
+
+=== BORG-W2_dyn_by_hw_tier (N=45693, N_dist=22866, grps=9, act4=8, nonHelly=13.1%) ===
+  Pure-v3: 1T=10.11ms 8T=8.81ms 16T=11.36ms (0.89x) | Mem=1.76MB
+  Hyb-v3:  1T=10.19ms 2T=7.36ms 4T=11.14ms 8T=9.06ms 16T=11.68ms (0.87x) | W/O/C=3/1/4
+  Baselines(ms): LW=>10096.77 LW+GS=>10096.09 FS=>10044.26 FS+GS=>10294.23 Opp=26.73 Opp+GS=26.74 OppR=11.81 OppR+GS=11.90 SweepCSR=>10076.77 SweepCSR+GS=>10149.80
+
+=== BORG-W3_dyn_by_job (N=45693, N_dist=18837, grps=1103, act4=8, nonHelly=7.4%) ===
+  Pure-v3: 1T=0.99ms 8T=0.44ms 16T=0.67ms (1.48x) | Mem=0.41MB
+  Hyb-v3:  1T=0.85ms 2T=0.64ms 4T=0.49ms 8T=0.37ms 16T=0.56ms (1.53x) | W/O/C=15/5/0
+  Baselines(ms): LW=8.90 LW+GS=8.93 FS=4.33 FS+GS=4.33 Opp=0.71 Opp+GS=0.72 OppR=0.91 OppR+GS=0.94 SweepCSR=5.97 SweepCSR+GS=5.92
+
+=== BORG-W4_all_by_machine (N=149891, N_dist=60711, grps=12487, act4=1534, nonHelly=43.2%) ===
+  Pure-v3: 1T=6.60ms 8T=2.43ms 16T=1.57ms (4.19x) | Mem=0.39MB
+  Hyb-v3:  1T=1.99ms 2T=1.91ms 4T=1.48ms 8T=1.00ms 16T=0.73ms (2.72x) | W/O/C=4295/0/0
+  Baselines(ms): LW=2.83 LW+GS=3.48 FS=2.54 FS+GS=3.15 Opp=3.22 Opp+GS=3.92 OppR=4.19 OppR+GS=4.95 SweepCSR=5.20 SweepCSR+GS=5.87
+
+=== BTS-W1_1d_by_carrier (N=18929, N_dist=18807, grps=15, act4=15, nonHelly=23.4%) ===
+  Pure-v3: 1T=14.96ms 8T=8.00ms 16T=7.99ms (1.87x) | Mem=0.78MB
+  Hyb-v3:  1T=11.70ms 2T=9.33ms 4T=8.11ms 8T=8.31ms 16T=8.12ms (1.44x) | W/O/C=0/11/4
+  Baselines(ms): LW=1175.61 LW+GS=1175.96 FS=672.57 FS+GS=672.55 Opp=10.17 Opp+GS=10.37 OppR=10.56 OppR+GS=10.74 SweepCSR=524.89 SweepCSR+GS=523.27
+
+=== BTS-W2_7d_by_carrier (N=125996, N_dist=125231, grps=15, act4=15, nonHelly=23.5%) ===
+  Pure-v3: 1T=109.62ms 8T=36.03ms 16T=39.18ms (2.80x) | Mem=4.15MB
+  Hyb-v3:  1T=95.29ms 2T=63.05ms 4T=61.12ms 8T=34.03ms 16T=30.92ms (3.08x) | W/O/C=2/41/12
+  Baselines(ms): LW=7870.25 LW+GS=7835.17 FS=4740.82 FS+GS=4725.19 Opp=275.16 Opp+GS=211.58 OppR=231.49 OppR+GS=177.91 SweepCSR=3565.31 SweepCSR+GS=3555.98
+
+=== BTS-W3_7d_by_origin (N=125996, N_dist=125833, grps=336, act4=103, nonHelly=22.4%) ===
+  Pure-v3: 1T=70.64ms 8T=18.14ms 16T=11.94ms (5.92x) | Mem=1.44MB
+  Hyb-v3:  1T=42.22ms 2T=32.97ms 4T=18.86ms 8T=13.18ms 16T=11.64ms (3.63x) | W/O/C=333/158/8
+  Baselines(ms): LW=202.14 LW+GS=193.51 FS=129.04 FS+GS=119.94 Opp=58.98 Opp+GS=36.19 OppR=54.03 OppR+GS=38.35 SweepCSR=105.48 SweepCSR+GS=102.64
+
+=== BTS-W4_7d_by_carrier_origin (N=125996, N_dist=125926, grps=1535, act4=156, nonHelly=22.2%) ===
+  Pure-v3: 1T=35.20ms 8T=10.39ms 16T=6.42ms (5.48x) | Mem=0.56MB
+  Hyb-v3:  1T=14.08ms 2T=10.97ms 4T=7.12ms 8T=5.31ms 16T=4.67ms (3.01x) | W/O/C=717/111/2
+  Baselines(ms): LW=32.30 LW+GS=29.94 FS=22.99 FS+GS=21.48 Opp=21.14 Opp+GS=11.79 OppR=26.01 OppR+GS=16.68 SweepCSR=22.41 SweepCSR+GS=22.77
+
+=== BTS-W5_1mo_delayed15_by_carrier (N=167818, N_dist=167503, grps=15, act4=15, nonHelly=22.8%) ===
+  Pure-v3: 1T=146.64ms 8T=56.10ms 16T=70.66ms (2.08x) | Mem=6.38MB
+  Hyb-v3:  1T=131.39ms 2T=78.79ms 4T=66.25ms 8T=73.10ms 16T=63.03ms (2.08x) | W/O/C=84/112/17
+  Baselines(ms): LW=2089.73 LW+GS=2065.63 FS=1335.85 FS+GS=1270.23 Opp=663.95 Opp+GS=423.94 OppR=474.22 OppR+GS=302.53 SweepCSR=967.83 SweepCSR+GS=969.86
+
+=== BTS-W6_1mo_delayed15_citywide (N=167818, N_dist=165695, grps=1, act4=1, nonHelly=23.1%) ===
+  Pure-v3: 1T=189.16ms 8T=130.33ms 16T=117.57ms (1.61x) | Mem=21.62MB
+  Hyb-v3:  1T=187.58ms 2T=153.19ms 4T=119.30ms 8T=123.41ms 16T=115.87ms (1.62x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10024.19 LW+GS=>10044.34 FS=>10011.71 FS+GS=>10008.88 Opp=3432.50 Opp+GS=3449.48 OppR=2455.41 OppR+GS=2463.27 SweepCSR=>10090.15 SweepCSR+GS=>10013.99
+
+=== ENCODE-W1_k562_by_chrom (N=177556, N_dist=175439, grps=11, act4=11, nonHelly=17.2%) ===
+  Pure-v3: 1T=13.14ms 8T=5.58ms 16T=7.43ms (1.77x) | Mem=1.45MB
+  Hyb-v3:  1T=9.02ms 2T=5.88ms 4T=5.44ms 8T=3.80ms 16T=5.61ms (1.61x) | W/O/C=2755/0/0
+  Baselines(ms): LW=12.08 LW+GS=9.48 FS=10.16 FS+GS=9.26 Opp=419.08 Opp+GS=9.82 OppR=305.15 OppR+GS=10.71 SweepCSR=16.55 SweepCSR+GS=11.50
+
+=== ENCODE-W2_k562_genome (N=177556, N_dist=175439, grps=1, act4=1, nonHelly=17.2%) ===
+  Pure-v3: 1T=15.89ms 8T=17.50ms 16T=17.36ms (0.92x) | Mem=8.97MB
+  Hyb-v3:  1T=12.16ms 2T=11.35ms 4T=13.69ms 8T=15.04ms 16T=16.26ms (0.75x) | W/O/C=2755/0/0
+  Baselines(ms): LW=15.42 LW+GS=12.38 FS=13.19 FS+GS=12.19 Opp=7108.77 Opp+GS=12.93 OppR=3003.87 OppR+GS=13.73 SweepCSR=19.12 SweepCSR+GS=14.27
+
+=== ENCODE-W3_k562_cis50kb (N=177556, N_dist=175439, grps=11, act4=11, nonHelly=17.4%) ===
+  Pure-v3: 1T=73.01ms 8T=25.76ms 16T=39.55ms (1.85x) | Mem=1.78MB
+  Hyb-v3:  1T=44.88ms 2T=30.78ms 4T=23.90ms 8T=22.97ms 16T=24.56ms (1.83x) | W/O/C=447/277/3
+  Baselines(ms): LW=179.36 LW+GS=155.39 FS=117.72 FS+GS=102.36 Opp=287.71 Opp+GS=32.77 OppR=139.61 OppR+GS=42.68 SweepCSR=98.07 SweepCSR+GS=95.42
+
+=== ENCODE-W4_k562_tad500kb (N=120358, N_dist=118241, grps=11, act4=11, nonHelly=18.6%) ===
+  Pure-v3: 1T=60.99ms 8T=21.89ms 16T=20.52ms (2.97x) | Mem=2.18MB
+  Hyb-v3:  1T=60.68ms 2T=42.27ms 4T=32.26ms 8T=24.95ms 16T=20.90ms (2.90x) | W/O/C=2/8/23
+  Baselines(ms): LW=2571.68 LW+GS=2564.13 FS=1431.11 FS+GS=1421.37 Opp=187.15 Opp+GS=104.37 OppR=64.72 OppR+GS=45.56 SweepCSR=1215.72 SweepCSR+GS=1217.87
+
+=== ENCODE-W5_k562_cohesin_tad250kb (N=194016, N_dist=193999, grps=11, act4=11, nonHelly=18.1%) ===
+  Pure-v3: 1T=106.11ms 8T=36.44ms 16T=38.11ms (2.78x) | Mem=3.45MB
+  Hyb-v3:  1T=105.64ms 2T=65.13ms 4T=50.81ms 8T=40.48ms 16T=37.27ms (2.83x) | W/O/C=4/15/29
+  Baselines(ms): LW=1661.18 LW+GS=1640.78 FS=1034.66 FS+GS=1005.17 Opp=315.60 Opp+GS=137.73 OppR=162.81 OppR+GS=92.51 SweepCSR=783.27 SweepCSR+GS=789.03
+
+=== TLC-W1_1d_by_PU (N=120940, N_dist=118891, grps=240, act4=76, nonHelly=23.7%) ===
+  Pure-v3: 1T=104.61ms 8T=23.92ms 16T=14.98ms (6.98x) | Mem=1.60MB
+  Hyb-v3:  1T=101.79ms 2T=61.56ms 4T=44.71ms 8T=26.32ms 16T=17.02ms (5.98x) | W/O/C=247/9/25
+  Baselines(ms): LW=236.72 LW+GS=238.02 FS=165.10 FS+GS=166.10 Opp=85.53 Opp+GS=82.29 OppR=73.45 OppR+GS=70.58 SweepCSR=121.93 SweepCSR+GS=123.19
+
+=== TLC-W2_1d_peak_by_PU (N=27583, N_dist=27148, grps=188, act4=64, nonHelly=23.5%) ===
+  Pure-v3: 1T=21.69ms 8T=7.06ms 16T=4.18ms (5.20x) | Mem=0.39MB
+  Hyb-v3:  1T=9.10ms 2T=7.48ms 4T=5.07ms 8T=3.10ms 16T=2.53ms (3.60x) | W/O/C=36/46/0
+  Baselines(ms): LW=67.01 LW+GS=67.15 FS=43.35 FS+GS=43.72 Opp=7.73 Opp+GS=8.01 OppR=9.13 OppR+GS=9.38 SweepCSR=35.27 SweepCSR+GS=35.47
+
+=== TLC-W3_1d_by_PU_DO (N=120940, N_dist=119173, grps=9133, act4=41, nonHelly=23.1%) ===
+  Pure-v3: 1T=2.07ms 8T=0.92ms 16T=0.59ms (3.48x) | Mem=0.37MB
+  Hyb-v3:  1T=1.60ms 2T=1.26ms 4T=0.97ms 8T=0.63ms 16T=0.42ms (3.82x) | W/O/C=184/0/0
+  Baselines(ms): LW=1.50 LW+GS=1.63 FS=1.36 FS+GS=1.58 Opp=3.51 Opp+GS=2.08 OppR=6.21 OppR+GS=2.53 SweepCSR=3.32 SweepCSR+GS=2.02
+
+=== TLC-W4_1d_peak_citywide (N=27583, N_dist=27098, grps=1, act4=1, nonHelly=24.2%) ===
+  Pure-v3: 1T=27.12ms 8T=27.62ms 16T=25.26ms (1.07x) | Mem=4.14MB
+  Hyb-v3:  1T=27.00ms 2T=26.77ms 4T=26.79ms 8T=27.71ms 16T=24.68ms (1.09x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10697.30 LW+GS=>10651.33 FS=>10163.29 FS+GS=>10157.87 Opp=161.08 Opp+GS=161.21 OppR=130.75 OppR+GS=131.53 SweepCSR=>10575.75 SweepCSR+GS=>10673.60
+
+=== TLC-W5_1mo_airport_by_day (N=236107, N_dist=225228, grps=31, act4=31, nonHelly=28.7%) ===
+  Pure-v3: 1T=222.63ms 8T=40.95ms 16T=25.18ms (8.84x) | Mem=2.74MB
+  Hyb-v3:  1T=230.41ms 2T=137.78ms 4T=83.34ms 8T=78.70ms 16T=121.12ms (1.90x) | W/O/C=1/26/17
+  Baselines(ms): LW=1308.57 LW+GS=1310.71 FS=726.02 FS+GS=727.92 Opp=193.65 Opp+GS=189.73 OppR=175.42 OppR+GS=173.16 SweepCSR=651.40 SweepCSR+GS=653.51
+
+=== TLC-W6_7d_by_PU (N=830470, N_dist=816936, grps=257, act4=108, nonHelly=23.9%) ===
+  Pure-v3: 1T=752.30ms 8T=121.05ms 16T=71.93ms (10.46x) | Mem=10.88MB
+  Hyb-v3:  1T=705.53ms 2T=374.12ms 4T=206.35ms 8T=114.66ms 16T=101.25ms (6.97x) | W/O/C=1274/10/74
+  Baselines(ms): LW=1773.73 LW+GS=1774.74 FS=1234.53 FS+GS=1221.17 Opp=3472.01 Opp+GS=1554.49 OppR=2152.91 OppR+GS=1062.05 SweepCSR=877.34 SweepCSR+GS=886.57
+
+=== TLC-W7_1d_citywide (N=120940, N_dist=118760, grps=1, act4=1, nonHelly=24.5%) ===
+  Pure-v3: 1T=154.39ms 8T=116.82ms 16T=117.32ms (1.32x) | Mem=21.64MB
+  Hyb-v3:  1T=151.59ms 2T=119.14ms 4T=124.07ms 8T=114.15ms 16T=124.08ms (1.22x) | W/O/C=0/0/1
+  Baselines(ms): LW=>10248.66 LW+GS=>10165.40 FS=>10186.49 FS+GS=>10165.15 Opp=6054.82 Opp+GS=6048.08 OppR=2940.24 OppR+GS=2951.89 SweepCSR=>10023.19 SweepCSR+GS=>10133.62
+
+=== TLC-W8_3wk_by_PU (N=2245738, N_dist=2205300, grps=260, act4=119, nonHelly=24.0%) ===
+  Pure-v3: 1T=2082.22ms 8T=302.90ms 16T=192.89ms (10.80x) | Mem=25.75MB
+  Hyb-v3:  1T=1960.17ms 2T=979.01ms 4T=577.67ms 8T=291.50ms 16T=216.77ms (9.04x) | W/O/C=3159/43/158
+  Baselines(ms): LW=4433.78 LW+GS=4353.23 FS=3184.01 FS+GS=3059.53 Opp=>10001.02 Opp+GS=5132.12 OppR=>10000.40 OppR+GS=3377.20 SweepCSR=2176.33 SweepCSR+GS=2189.46
+
+Wrote v3 benchmark JSON to raw_data/cpp_v3_frozen.json
+
+=== [5/5] taskset -c 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 ./bin/bench_v3 synth --src-dir src 128 1.2000 0.6400 1.8750 raw_data/cpp_v3_synth.json ===
+[SYNTH] N=10000 d_tgt=5 avg_deg=10.1 | Pure1T=22.31ms Pure8T=11.10ms Pure16T=10.55ms | Hyb1T=19.48ms Hyb8T=11.81ms Hyb16T=10.43ms | LW+GS=12.38 FS+GS=10.30 Opp+GS=40.89 OppR+GS=26.82 SweepCSR+GS=6.29
+[SYNTH] N=10000 d_tgt=50 avg_deg=101.3 | Pure1T=28.78ms Pure8T=10.54ms Pure16T=10.43ms | Hyb1T=20.52ms Hyb8T=10.93ms Hyb16T=11.40ms | LW+GS=565.32 FS+GS=311.37 Opp+GS=49.14 OppR+GS=31.42 SweepCSR+GS=246.70
+[SYNTH] N=10000 d_tgt=500 avg_deg=1085.5 | Pure1T=27.07ms Pure8T=12.24ms Pure16T=12.02ms | Hyb1T=24.98ms Hyb8T=13.22ms Hyb16T=11.73ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=46.72 OppR+GS=29.77 SweepCSR+GS=>5000.00
+[SYNTH] N=50000 d_tgt=5 avg_deg=10.1 | Pure1T=57.34ms Pure8T=26.07ms Pure16T=42.67ms | Hyb1T=58.58ms Hyb8T=50.70ms Hyb16T=46.45ms | LW+GS=63.81 FS+GS=36.69 Opp+GS=997.61 OppR+GS=412.75 SweepCSR+GS=21.88
+[SYNTH] N=50000 d_tgt=50 avg_deg=100.0 | Pure1T=94.56ms Pure8T=51.57ms Pure16T=49.91ms | Hyb1T=61.08ms Hyb8T=55.09ms Hyb16T=49.65ms | LW+GS=1881.59 FS+GS=1111.16 Opp+GS=1013.50 OppR+GS=439.31 SweepCSR+GS=847.28
+[SYNTH] N=50000 d_tgt=500 avg_deg=1014.2 | Pure1T=74.93ms Pure8T=40.59ms Pure16T=44.12ms | Hyb1T=63.56ms Hyb8T=52.42ms Hyb16T=48.56ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=1170.22 OppR+GS=517.09 SweepCSR+GS=>5000.00
+[SYNTH] N=50000 d_tgt=5000 avg_deg=10635.0 | Pure1T=43.75ms Pure8T=21.16ms Pure16T=30.39ms | Hyb1T=41.99ms Hyb8T=37.22ms Hyb16T=35.12ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=1143.18 OppR+GS=287.45 SweepCSR+GS=ECAP@51.75
+[SYNTH] N=100000 d_tgt=5 avg_deg=10.0 | Pure1T=182.86ms Pure8T=101.83ms Pure16T=83.92ms | Hyb1T=180.35ms Hyb8T=95.11ms Hyb16T=96.92ms | LW+GS=120.89 FS+GS=107.15 Opp+GS=>5000.00 OppR+GS=2092.16 SweepCSR+GS=44.34
+[SYNTH] N=100000 d_tgt=50 avg_deg=100.2 | Pure1T=167.89ms Pure8T=101.39ms Pure16T=100.42ms | Hyb1T=134.65ms Hyb8T=102.89ms Hyb16T=98.44ms | LW+GS=3752.45 FS+GS=2253.94 Opp+GS=>5000.00 OppR+GS=2189.38 SweepCSR+GS=1689.77
+[SYNTH] N=100000 d_tgt=500 avg_deg=1010.2 | Pure1T=143.52ms Pure8T=73.72ms Pure16T=83.95ms | Hyb1T=140.80ms Hyb8T=93.29ms Hyb16T=101.97ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=2548.41 SweepCSR+GS=>5000.00
+[SYNTH] N=100000 d_tgt=5000 avg_deg=10796.7 | Pure1T=156.71ms Pure8T=87.11ms Pure16T=98.24ms | Hyb1T=153.18ms Hyb8T=114.34ms Hyb16T=118.01ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=3676.03 SweepCSR+GS=ECAP@54.41
+[SYNTH] N=500000 d_tgt=5 avg_deg=10.0 | Pure1T=811.83ms Pure8T=379.10ms Pure16T=324.16ms | Hyb1T=841.88ms Hyb8T=350.43ms Hyb16T=351.72ms | LW+GS=445.76 FS+GS=411.53 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=229.25
+[SYNTH] N=500000 d_tgt=50 avg_deg=100.1 | Pure1T=870.23ms Pure8T=346.56ms Pure16T=293.50ms | Hyb1T=864.88ms Hyb8T=311.32ms Hyb16T=313.43ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=>5000.00
+[SYNTH] N=500000 d_tgt=500 avg_deg=1002.0 | Pure1T=924.34ms Pure8T=363.10ms Pure16T=310.93ms | Hyb1T=920.14ms Hyb8T=331.86ms Hyb16T=329.88ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@94.87
+[SYNTH] N=500000 d_tgt=5000 avg_deg=10177.2 | Pure1T=983.92ms Pure8T=359.74ms Pure16T=354.41ms | Hyb1T=994.70ms Hyb8T=355.49ms Hyb16T=353.42ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@86.18
+[SYNTH] N=1000000 d_tgt=5 avg_deg=10.0 | Pure1T=1731.63ms Pure8T=723.96ms Pure16T=623.17ms | Hyb1T=1772.48ms Hyb8T=667.86ms Hyb16T=644.44ms | LW+GS=910.19 FS+GS=850.20 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=458.58
+[SYNTH] N=1000000 d_tgt=50 avg_deg=100.0 | Pure1T=1877.80ms Pure8T=709.62ms Pure16T=671.72ms | Hyb1T=1855.72ms Hyb8T=674.96ms Hyb16T=710.45ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=>5000.00
+[SYNTH] N=1000000 d_tgt=500 avg_deg=1001.2 | Pure1T=1953.52ms Pure8T=728.18ms Pure16T=691.83ms | Hyb1T=1937.26ms Hyb8T=708.58ms Hyb16T=704.16ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@126.30
+[SYNTH] N=1000000 d_tgt=5000 avg_deg=10091.6 | Pure1T=2131.49ms Pure8T=822.93ms Pure16T=773.78ms | Hyb1T=2151.75ms Hyb8T=789.60ms Hyb16T=765.57ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@123.47
+[SYNTH] N=2000000 d_tgt=5 avg_deg=10.0 | Pure1T=3789.68ms Pure8T=1841.26ms Pure16T=1630.90ms | Hyb1T=1885.56ms Hyb8T=555.46ms Hyb16T=416.04ms | LW+GS=1849.43 FS+GS=1746.63 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=924.14
+[SYNTH] N=2000000 d_tgt=50 avg_deg=100.0 | Pure1T=3993.97ms Pure8T=1790.13ms Pure16T=1730.08ms | Hyb1T=3929.36ms Hyb8T=1728.28ms Hyb16T=1536.59ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=>5000.00
+[SYNTH] N=2000000 d_tgt=500 avg_deg=1000.9 | Pure1T=4142.85ms Pure8T=1564.52ms Pure16T=1536.31ms | Hyb1T=4225.93ms Hyb8T=1546.59ms Hyb16T=1569.73ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@203.41
+[SYNTH] N=2000000 d_tgt=5000 avg_deg=10045.6 | Pure1T=4628.59ms Pure8T=2015.80ms Pure16T=1971.51ms | Hyb1T=4650.22ms Hyb8T=1937.07ms Hyb16T=1832.81ms | LW+GS=>5000.00 FS+GS=>5000.00 Opp+GS=>5000.00 OppR+GS=>5000.00 SweepCSR+GS=ECAP@194.25
+Wrote synthetic scaling JSON to raw_data/cpp_v3_synth.json
